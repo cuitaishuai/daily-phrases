@@ -114,6 +114,15 @@
     </header>
 
     <section class="controls" aria-label="筛选与听读控制">
+      <div class="tier-row" aria-label="频率档位筛选">
+        <div class="segmented" id="tierGroup" role="group" aria-label="高频与场景切换">
+          <button type="button" class="seg-btn is-active" data-tier="all">全部 500</button>
+          <button type="button" class="seg-btn" data-tier="core">万能高频 250</button>
+          <button type="button" class="seg-btn" data-tier="scene">场景实用 250</button>
+        </div>
+        <span id="tierDesc" class="tier-desc">已按频率从高到低排序：第 1–10 组为万能高频，第 11–20 组为场景实用</span>
+      </div>
+
       <div class="scene-tabs" id="sceneTabs" role="tablist" aria-label="生活场景筛选"></div>
 
       <div class="toolbar">

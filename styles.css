@@ -360,6 +360,40 @@ body[data-theme="home"] .eyebrow {
   margin-bottom: 32px;
 }
 
+.tier-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.tier-desc {
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+.tier-pill {
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.tier-pill-core {
+  background: var(--native-bg);
+  color: var(--native-ink);
+}
+
+.tier-pill-scene {
+  background: transparent;
+  color: var(--ink-muted);
+  padding-left: 2px;
+  padding-right: 2px;
+  font-weight: 500;
+}
+
 .scene-tabs {
   display: flex;
   flex-wrap: wrap;

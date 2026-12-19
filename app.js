@@ -19,6 +19,7 @@
 
   const state = {
     currentLang: null, // null = 首页, 'en' = 英语, 'pt' = 葡语
+    tier: 'all', // 'all' | 'core' | 'scene'
     scene: 'all',
     search: '',
     groupIndex: 0, // 当前分组页码（每组 25 条）
@@ -59,6 +60,8 @@
   const masteredCountEl = document.getElementById('masteredCount');
   const metricTotalEl = document.getElementById('metricTotal');
 
+  const tierGroupEl = document.getElementById('tierGroup');
+  const tierDescEl = document.getElementById('tierDesc');
   const sceneTabsEl = document.getElementById('sceneTabs');
   const searchInputEl = document.getElementById('searchInput');
   const accentGroupEl = document.getElementById('accentGroup');
@@ -199,6 +202,7 @@
     stopAudioAndRecording();
     const pack = PACKS[lang];
     state.currentLang = lang;
+    state.tier = 'all';
     state.scene = 'all';
     state.search = '';
     state.groupIndex = 0;
@@ -230,6 +234,7 @@
       btn.classList.toggle('is-active', btn.dataset.switchLang === lang);
     });
 
+    renderTierButtons();
     renderAccentButtons();
     renderSceneTabs();
     updateVoiceInfo();
@@ -630,11 +635,39 @@
       .join('');
   }
 
+  function renderTierButtons() {
+    const pack = PACKS[state.currentLang];
+    const total = pack.phrases.length;
+    const coreCount = pack.phrases.filter((p) => p.tier === 'core').length;
+    const sceneCount = pack.phrases.filter((p) => p.tier === 'scene').length;
+    const labels = {
+      all: `全部 ${total}`,
+      core: `万能高频 ${coreCount}`,
+      scene: `场景实用 ${sceneCount}`
+    };
+    tierGroupEl.querySelectorAll('[data-tier]').forEach((btn) => {
+      const t = btn.dataset.tier;
+      btn.textContent = labels[t] || t;
+      btn.classList.toggle('is-active', t === state.tier);
+    });
+    if (state.tier === 'core') {
+      tierDescEl.textContent = '万能高频：不挑场合、每天听播客与日常聊天反复出现，建议优先吃透';
+    } else if (state.tier === 'scene') {
+      tierDescEl.textContent = '场景实用：点餐、租房、看病、办事、开会遇到才用，按场景随时查阅即可';
+    } else {
+      tierDescEl.textContent = '已按频率从高到低排序：第 1–10 组为万能高频，第 11–20 组为场景实用';
+    }
+  }
+
   function renderSceneTabs() {
     const pack = PACKS[state.currentLang];
+    const baseList =
+      state.tier === 'all'
+        ? pack.phrases
+        : pack.phrases.filter((p) => p.tier === state.tier);
     const counts = new Map();
-    counts.set('all', pack.phrases.length);
-    for (const item of pack.phrases) {
+    counts.set('all', baseList.length);
+    for (const item of baseList) {
       counts.set(item.scene, (counts.get(item.scene) || 0) + 1);
     }
 
@@ -664,6 +697,7 @@
     const keyword = normalizeText(state.search.trim());
 
     return pack.phrases.filter((item) => {
+      if (state.tier !== 'all' && item.tier !== state.tier) return false;
       if (state.scene !== 'all' && item.scene !== state.scene) return false;
       if (state.onlyUnmastered && masteredSet.has(item.id)) return false;
       if (!keyword) return true;
@@ -777,8 +811,15 @@
         const hasRec = state.recordings.has(recKey);
         const aiState = state.aiResults.get(recKey);
         const isAnalyzing = Boolean(aiState && aiState.loading);
-        const indexText = String(item.id).padStart(padLen, '0');
+        const displayIndex = item.rank || item.id;
+        const indexText = String(displayIndex).padStart(padLen, '0');
         const sceneName = sceneLabelMap.get(item.scene) || '';
+        const tierBadgeHtml =
+          item.tier === 'core'
+            ? '<span class="tier-pill tier-pill-core">万能高频</span>'
+            : item.tier === 'scene'
+              ? '<span class="tier-pill tier-pill-scene">场景实用</span>'
+              : '';
 
         let aiFeedbackHtml = '';
         if (aiState && !aiState.loading) {
@@ -854,6 +895,7 @@
           <article class="card ${isMastered ? 'is-mastered' : ''} ${modeClass} ${isAutoplaying ? 'is-autoplaying' : ''}" data-id="${item.id}">
             <div class="card-top">
               <div class="card-meta">
+                ${tierBadgeHtml}
                 <span class="scene-pill">${escapeHtml(sceneName)}</span>
                 <span class="card-index">#${indexText}</span>
               </div>
@@ -963,6 +1005,17 @@
   backHomeBtn.addEventListener('click', () => openHome());
   window.addEventListener('hashchange', syncFromHash);
 
+  tierGroupEl.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-tier]');
+    if (!btn || !state.currentLang) return;
+    stopAutoplay(false);
+    state.tier = btn.dataset.tier;
+    state.groupIndex = 0;
+    renderTierButtons();
+    renderSceneTabs();
+    renderCards();
+  });
+
   sceneTabsEl.addEventListener('click', (e) => {
     const btn = e.target.closest('.scene-tab');
     if (!btn) return;
@@ -1066,6 +1119,7 @@
   resetFiltersBtn.addEventListener('click', () => {
     if (!state.currentLang) return;
     stopAutoplay(false);
+    state.tier = 'all';
     state.scene = 'all';
     state.search = '';
     state.groupIndex = 0;
@@ -1073,6 +1127,7 @@
     searchInputEl.value = '';
     unmasteredToggleEl.classList.remove('is-active');
     unmasteredToggleEl.setAttribute('aria-pressed', 'false');
+    renderTierButtons();
     renderSceneTabs();
     renderCards();
   });
