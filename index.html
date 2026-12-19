@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>日常高频词组 · 英语 & 葡萄牙语</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="home">
+  <!-- ==================== 视图 1：左英右葡入口首页 ==================== -->
+  <div id="homeView" class="home-page">
+    <header class="home-header">
+      <p class="eyebrow">DAILY PHRASES · BILINGUAL</p>
+      <h1 class="home-title">日常高频词组</h1>
+      <p class="home-desc">选择一门语言进入听读练习，对照直译替换为母语者每天说的话。</p>
+    </header>
+
+    <section class="lang-split" aria-label="语言入口">
+      <button type="button" class="lang-card lang-card-en" data-enter-lang="en">
+        <div class="lang-card-top">
+          <span class="lang-badge lang-badge-en">ENGLISH · 欧美日常</span>
+          <div class="lang-metric">
+            <span id="homeEnMastered">0</span><span class="lang-metric-total">/80</span>
+          </div>
+        </div>
+
+        <div class="lang-card-body">
+          <h2 class="lang-card-title">英语高频</h2>
+          <p class="lang-card-desc">
+            80 个欧美日常高频词组，覆盖社交、观点、做事、情绪、起居与职场 6 大生活场景。
+          </p>
+          <div class="sample-pills" aria-hidden="true">
+            <span>come up with</span>
+            <span>looking forward to</span>
+            <span>figure out</span>
+            <span>make sense</span>
+          </div>
+        </div>
+
+        <div class="lang-card-foot">
+          <span>进入英语高频</span>
+          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </div>
+      </button>
+
+      <button type="button" class="lang-card lang-card-pt" data-enter-lang="pt">
+        <div class="lang-card-top">
+          <span class="lang-badge lang-badge-pt">PORTUGUÊS · 欧葡 PT</span>
+          <div class="lang-metric">
+            <span id="homePtMastered">0</span><span class="lang-metric-total">/100</span>
+          </div>
+        </div>
+
+        <div class="lang-card-body">
+          <h2 class="lang-card-title">葡语高频</h2>
+          <p class="lang-card-desc">
+            100 个纯正葡萄牙本土日常词组（欧葡 pt-PT），支持无重音检索与慢速跟读。
+          </p>
+          <div class="sample-pills" aria-hidden="true">
+            <span>fica combinado</span>
+            <span>se calhar</span>
+            <span>não faz mal</span>
+            <span>desenrascar-se</span>
+          </div>
+        </div>
+
+        <div class="lang-card-foot">
+          <span>进入葡语高频</span>
+          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </div>
+      </button>
+    </section>
+
+    <footer class="home-footer">
+      <p>两门语言学习进度独立保存 · 支持美音/英音与欧葡/巴葡朗读、0.75x 慢速、口语自测与跟读录音对比</p>
+    </footer>
+  </div>
+
+  <!-- ==================== 视图 2：单语词组学习页 ==================== -->
+  <div id="studyView" class="page" hidden>
+    <nav class="top-nav" aria-label="页面导航">
+      <button type="button" id="backHomeBtn" class="back-btn">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        <span>返回语言选择</span>
+      </button>
+
+      <div class="segmented lang-switcher" role="group" aria-label="快速切换语言">
+        <button type="button" class="seg-btn" data-switch-lang="en">英语 · 80</button>
+        <button type="button" class="seg-btn" data-switch-lang="pt">葡语 · 100</button>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-copy">
+        <p id="heroBadge" class="eyebrow"></p>
+        <h1 id="heroTitle" class="hero-title"></h1>
+        <p id="heroDesc" class="hero-desc"></p>
+      </div>
+      <div class="hero-metrics" aria-label="学习进度">
+        <div class="metric-value">
+          <span id="masteredCount">0</span><span id="metricTotal" class="metric-total">/80</span>
+        </div>
+        <div class="metric-label">已掌握词组</div>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="筛选与发音控制">
+      <div class="scene-tabs" id="sceneTabs" role="tablist" aria-label="生活场景筛选"></div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="搜索词组、中文意思或例句…"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="control-group">
+          <div id="accentGroup" class="segmented" role="group" aria-label="口音切换"></div>
+
+          <div class="segmented" role="group" aria-label="语速切换">
+            <button type="button" class="seg-btn is-active" data-rate="1">1.0x</button>
+            <button type="button" class="seg-btn" data-rate="0.75">0.75x</button>
+          </div>
+
+          <button type="button" id="quizToggle" class="toggle-btn" aria-pressed="false">
+            口语自测
+          </button>
+
+          <button type="button" id="unmasteredToggle" class="toggle-btn" aria-pressed="false">
+            仅看未掌握
+          </button>
+        </div>
+      </div>
+
+      <div class="status-strip">
+        <span id="resultSummary">当前显示 0 个词组</span>
+        <span id="voiceInfo" class="voice-info">语音就绪</span>
+      </div>
+    </section>
+
+    <main id="phraseGrid" class="phrase-grid" aria-live="polite"></main>
+
+    <div id="emptyState" class="empty-state" hidden>
+      <p class="empty-title">没有匹配的词组</p>
+      <p class="empty-desc">试试清空搜索关键词，或切换回“全部词组”。</p>
+      <button type="button" id="resetFiltersBtn" class="ghost-btn">重置筛选</button>
+    </div>
+
+    <footer class="footer">
+      <p id="footerTip"></p>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data-en.js"></script>
+  <script src="data-pt.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
