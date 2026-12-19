@@ -499,6 +499,81 @@ body[data-theme="home"] .eyebrow {
   color: var(--ink-muted);
 }
 
+/* ==================== 分组条与底部分页 ==================== */
+.group-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.group-pill {
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--ink-secondary);
+  font-size: 12.5px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.group-pill:hover {
+  background: var(--surface-hover);
+  color: var(--ink);
+}
+
+.group-pill.is-active {
+  background: var(--native-bg);
+  color: var(--native-ink);
+  font-weight: 600;
+}
+
+.pager-footer {
+  margin-top: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.pager-btn {
+  height: 40px;
+  padding: 0 18px;
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 13.5px;
+  font-weight: 500;
+  box-shadow: var(--shadow-card);
+  transition: background-color 0.16s ease, opacity 0.16s ease;
+}
+
+.pager-btn:hover:not(:disabled) {
+  background: var(--surface-hover);
+}
+
+.pager-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pager-info {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.card.is-autoplaying {
+  box-shadow: 0 0 0 2px var(--native-ink), var(--shadow-card-hover);
+}
+
+.toggle-btn.is-playing {
+  background: var(--accent);
+  color: #ffffff;
+  font-weight: 600;
+}
+
 .voice-info {
   text-align: right;
   white-space: nowrap;
@@ -960,6 +1035,21 @@ body[data-theme="pt"] .card.is-mastered {
   user-select: none;
   opacity: 0.35;
   transition: filter 0.2s ease, opacity 0.2s ease;
+}
+
+.card.is-blind-hidden .quiz-secret,
+.card.is-blind-hidden .blind-secret {
+  filter: blur(9px);
+  user-select: none;
+  opacity: 0.28;
+  transition: filter 0.2s ease, opacity 0.2s ease;
+}
+
+.blind-hint {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--native-ink);
+  font-weight: 500;
 }
 
 .empty-state {

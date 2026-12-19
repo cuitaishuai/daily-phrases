@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>日常高频词组 · 英语 & 葡萄牙语</title>
+  <title>日常高频词组 · 英语 500 & 葡萄牙语 500</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body data-theme="home">
@@ -20,14 +20,14 @@
         <div class="lang-card-top">
           <span class="lang-badge lang-badge-en">ENGLISH · 欧美日常</span>
           <div class="lang-metric">
-            <span id="homeEnMastered">0</span><span class="lang-metric-total">/80</span>
+            <span id="homeEnMastered">0</span><span id="homeEnTotal" class="lang-metric-total">/500</span>
           </div>
         </div>
 
         <div class="lang-card-body">
           <h2 class="lang-card-title">英语高频</h2>
           <p class="lang-card-desc">
-            80 个欧美日常高频词组，覆盖社交、观点、做事、情绪、起居与职场 6 大生活场景。
+            500 个欧美日常高频短语，覆盖 8 大生活场景，支持盲听、连播磨耳朵与 AI 发音点评。
           </p>
           <div class="sample-pills" aria-hidden="true">
             <span>come up with</span>
@@ -50,14 +50,14 @@
         <div class="lang-card-top">
           <span class="lang-badge lang-badge-pt">PORTUGUÊS · 欧葡 PT</span>
           <div class="lang-metric">
-            <span id="homePtMastered">0</span><span class="lang-metric-total">/100</span>
+            <span id="homePtMastered">0</span><span id="homePtTotal" class="lang-metric-total">/500</span>
           </div>
         </div>
 
         <div class="lang-card-body">
           <h2 class="lang-card-title">葡语高频</h2>
           <p class="lang-card-desc">
-            100 个纯正葡萄牙本土日常词组（欧葡 pt-PT），支持无重音检索与慢速跟读。
+            500 个纯正葡萄牙本土日常短语（欧葡 pt-PT），支持无重音检索、盲听连播与 AI 发音点评。
           </p>
           <div class="sample-pills" aria-hidden="true">
             <span>fica combinado</span>
@@ -78,7 +78,7 @@
     </section>
 
     <footer class="home-footer">
-      <p>两门语言学习进度独立保存 · 支持美音/英音与欧葡/巴葡朗读、0.75x 慢速、口语自测与跟读录音对比</p>
+      <p>两门语言进度独立保存 · 每组 25 个轻松打卡 · 支持盲听模式、连播磨耳朵与 AI 原声发音分析</p>
     </footer>
   </div>
 
@@ -94,8 +94,8 @@
       </button>
 
       <div class="segmented lang-switcher" role="group" aria-label="快速切换语言">
-        <button type="button" class="seg-btn" data-switch-lang="en">英语 · 80</button>
-        <button type="button" class="seg-btn" data-switch-lang="pt">葡语 · 100</button>
+        <button type="button" id="switchEnBtn" class="seg-btn" data-switch-lang="en">英语</button>
+        <button type="button" id="switchPtBtn" class="seg-btn" data-switch-lang="pt">葡语</button>
       </div>
     </nav>
 
@@ -107,13 +107,13 @@
       </div>
       <div class="hero-metrics" aria-label="学习进度">
         <div class="metric-value">
-          <span id="masteredCount">0</span><span id="metricTotal" class="metric-total">/80</span>
+          <span id="masteredCount">0</span><span id="metricTotal" class="metric-total">/500</span>
         </div>
         <div class="metric-label">已掌握词组</div>
       </div>
     </header>
 
-    <section class="controls" aria-label="筛选与发音控制">
+    <section class="controls" aria-label="筛选与听读控制">
       <div class="scene-tabs" id="sceneTabs" role="tablist" aria-label="生活场景筛选"></div>
 
       <div class="toolbar">
@@ -138,8 +138,16 @@
             <button type="button" class="seg-btn" data-rate="0.75">0.75x</button>
           </div>
 
-          <button type="button" id="quizToggle" class="toggle-btn" aria-pressed="false">
+          <button type="button" id="blindToggle" class="toggle-btn" aria-pressed="false" title="遮挡全部文字，只听声音练听力，再点核对">
+            盲听模式
+          </button>
+
+          <button type="button" id="quizToggle" class="toggle-btn" aria-pressed="false" title="只留中文和直译表达，练自己开口说">
             口语自测
+          </button>
+
+          <button type="button" id="autoplayBtn" class="toggle-btn" aria-pressed="false" title="按「词组 → 停顿跟读 → 例句 → 下一条」自动连播本组">
+            连播本组
           </button>
 
           <button type="button" id="unmasteredToggle" class="toggle-btn" aria-pressed="false">
@@ -148,6 +156,8 @@
         </div>
       </div>
 
+      <div id="groupBar" class="group-bar" aria-label="分组切换" hidden></div>
+
       <div class="status-strip">
         <span id="resultSummary">当前显示 0 个词组</span>
         <span id="voiceInfo" class="voice-info">语音就绪</span>
@@ -155,6 +165,12 @@
     </section>
 
     <main id="phraseGrid" class="phrase-grid" aria-live="polite"></main>
+
+    <div id="pagerFooter" class="pager-footer" hidden>
+      <button type="button" id="prevGroupBtn" class="pager-btn">← 上一组</button>
+      <span id="pagerInfo" class="pager-info">第 1 / 20 组</span>
+      <button type="button" id="nextGroupBtn" class="pager-btn">下一组 →</button>
+    </div>
 
     <div id="emptyState" class="empty-state" hidden>
       <p class="empty-title">没有匹配的词组</p>

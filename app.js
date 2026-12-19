@@ -3,6 +3,7 @@
   // Cloudflare Worker AI 原声发音分析接口地址（密钥托管于 Cloudflare Secret）
   const AI_EVAL_ENDPOINT = 'https://daily-phrases-api.cuitaishuai.workers.dev/api/evaluate';
   const MAX_RECORD_MS = 15_000;
+  const GROUP_SIZE = 25;
 
   // 每门语言各自独立维护掌握进度
   const masteredByLang = {
@@ -20,8 +21,9 @@
     currentLang: null, // null = 首页, 'en' = 英语, 'pt' = 葡语
     scene: 'all',
     search: '',
+    groupIndex: 0, // 当前分组页码（每组 25 条）
     rate: 1,
-    quizMode: false,
+    studyMode: 'normal', // 'normal' | 'quiz' | 'blind'
     onlyUnmastered: false,
     revealedIds: new Set(),
     voices: [],
@@ -32,7 +34,12 @@
     recordStopTimer: null,
     mediaRecorder: null,
     mediaStream: null,
-    audioChunks: []
+    audioChunks: [],
+    // 连播磨耳朵状态
+    autoplayRunning: false,
+    autoplayToken: 0,
+    autoplayCurrentId: null,
+    autoplayTimer: null
   };
 
   // DOM 节点
@@ -40,6 +47,10 @@
   const studyViewEl = document.getElementById('studyView');
   const homeEnMasteredEl = document.getElementById('homeEnMastered');
   const homePtMasteredEl = document.getElementById('homePtMastered');
+  const homeEnTotalEl = document.getElementById('homeEnTotal');
+  const homePtTotalEl = document.getElementById('homePtTotal');
+  const switchEnBtn = document.getElementById('switchEnBtn');
+  const switchPtBtn = document.getElementById('switchPtBtn');
 
   const backHomeBtn = document.getElementById('backHomeBtn');
   const heroBadgeEl = document.getElementById('heroBadge');
@@ -51,9 +62,16 @@
   const sceneTabsEl = document.getElementById('sceneTabs');
   const searchInputEl = document.getElementById('searchInput');
   const accentGroupEl = document.getElementById('accentGroup');
+  const blindToggleEl = document.getElementById('blindToggle');
   const quizToggleEl = document.getElementById('quizToggle');
+  const autoplayBtnEl = document.getElementById('autoplayBtn');
   const unmasteredToggleEl = document.getElementById('unmasteredToggle');
+  const groupBarEl = document.getElementById('groupBar');
   const phraseGridEl = document.getElementById('phraseGrid');
+  const pagerFooterEl = document.getElementById('pagerFooter');
+  const prevGroupBtn = document.getElementById('prevGroupBtn');
+  const nextGroupBtn = document.getElementById('nextGroupBtn');
+  const pagerInfoEl = document.getElementById('pagerInfo');
   const emptyStateEl = document.getElementById('emptyState');
   const resetFiltersBtn = document.getElementById('resetFiltersBtn');
   const resultSummaryEl = document.getElementById('resultSummary');
@@ -98,7 +116,22 @@
     }, 2800);
   }
 
+  function stopAutoplay(shouldRender = false) {
+    if (!state.autoplayRunning && !state.autoplayCurrentId) return;
+    state.autoplayRunning = false;
+    state.autoplayToken += 1;
+    state.autoplayCurrentId = null;
+    clearTimeout(state.autoplayTimer);
+    state.autoplayTimer = null;
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.cancel();
+    }
+    updateAutoplayButton();
+    if (shouldRender && state.currentLang) renderCards();
+  }
+
   function stopAudioAndRecording() {
+    stopAutoplay(false);
     if ('speechSynthesis' in window) {
       window.speechSynthesis.cancel();
     }
@@ -117,13 +150,38 @@
   function updateHomeMetrics() {
     homeEnMasteredEl.textContent = String(masteredByLang.en.size);
     homePtMasteredEl.textContent = String(masteredByLang.pt.size);
+    homeEnTotalEl.textContent = `/${PACKS.en.phrases.length}`;
+    homePtTotalEl.textContent = `/${PACKS.pt.phrases.length}`;
+    switchEnBtn.textContent = `英语 · ${PACKS.en.phrases.length}`;
+    switchPtBtn.textContent = `葡语 · ${PACKS.pt.phrases.length}`;
+  }
+
+  function updateModeButtons() {
+    const isBlind = state.studyMode === 'blind';
+    const isQuiz = state.studyMode === 'quiz';
+    blindToggleEl.classList.toggle('is-active', isBlind);
+    blindToggleEl.setAttribute('aria-pressed', String(isBlind));
+    quizToggleEl.classList.toggle('is-active', isQuiz);
+    quizToggleEl.setAttribute('aria-pressed', String(isQuiz));
+  }
+
+  function updateAutoplayButton(currentIndex, totalInGroup) {
+    autoplayBtnEl.classList.toggle('is-playing', state.autoplayRunning);
+    autoplayBtnEl.setAttribute('aria-pressed', String(state.autoplayRunning));
+    if (state.autoplayRunning && typeof currentIndex === 'number' && typeof totalInGroup === 'number') {
+      autoplayBtnEl.textContent = `停止连播 ${currentIndex + 1}/${totalInGroup}`;
+    } else if (state.autoplayRunning) {
+      autoplayBtnEl.textContent = '停止连播';
+    } else {
+      autoplayBtnEl.textContent = '连播本组';
+    }
   }
 
   function openHome(updateHash = true) {
     stopAudioAndRecording();
     state.currentLang = null;
     document.body.dataset.theme = 'home';
-    document.title = '日常高频词组 · 英语 & 葡萄牙语';
+    document.title = `日常高频词组 · 英语 ${PACKS.en.phrases.length} & 葡萄牙语 ${PACKS.pt.phrases.length}`;
     updateHomeMetrics();
     homeViewEl.hidden = false;
     studyViewEl.hidden = true;
@@ -143,7 +201,8 @@
     state.currentLang = lang;
     state.scene = 'all';
     state.search = '';
-    state.quizMode = false;
+    state.groupIndex = 0;
+    state.studyMode = 'normal';
     state.onlyUnmastered = false;
     state.revealedIds.clear();
 
@@ -153,7 +212,7 @@
     homeViewEl.hidden = true;
     studyViewEl.hidden = false;
 
-    // 同步顶部信息与控件
+    updateHomeMetrics();
     heroBadgeEl.textContent = pack.badge;
     heroTitleEl.textContent = pack.name;
     heroDescEl.textContent = pack.subtitle;
@@ -162,8 +221,8 @@
     searchInputEl.placeholder = pack.searchPlaceholder;
     footerTipEl.textContent = pack.footerTip;
 
-    quizToggleEl.classList.remove('is-active');
-    quizToggleEl.setAttribute('aria-pressed', 'false');
+    updateModeButtons();
+    updateAutoplayButton();
     unmasteredToggleEl.classList.remove('is-active');
     unmasteredToggleEl.setAttribute('aria-pressed', 'false');
 
@@ -191,7 +250,7 @@
     }
   }
 
-  // ==================== 语音合成（自动按当前语言选最优声线） ====================
+  // ==================== 语音合成 + 连播磨耳朵 ====================
   function loadVoices() {
     if (!('speechSynthesis' in window)) {
       voiceInfoEl.textContent = '当前浏览器不支持语音朗读';
@@ -259,18 +318,7 @@
     }
   }
 
-  function speakText(text, btnEl) {
-    if (!state.currentLang) return;
-    if (!('speechSynthesis' in window)) {
-      showToast('当前浏览器不支持朗读，请使用 Edge 或 Chrome');
-      return;
-    }
-    window.speechSynthesis.cancel();
-    if (state.activeSpeakBtn) {
-      state.activeSpeakBtn.classList.remove('is-speaking');
-      state.activeSpeakBtn = null;
-    }
-
+  function createUtterance(text) {
     const currentAccent = accentByLang[state.currentLang];
     const utterance = new SpeechSynthesisUtterance(text);
     const { voice } = pickBestVoice(currentAccent);
@@ -279,10 +327,27 @@
       utterance.lang = voice.lang;
     } else {
       utterance.lang = currentAccent;
-      showToast('当前浏览器未检测到对应语音包，推荐用 Microsoft Edge 打开');
     }
     utterance.rate = state.rate;
+    return utterance;
+  }
 
+  function speakText(text, btnEl) {
+    if (!state.currentLang) return;
+    if (!('speechSynthesis' in window)) {
+      showToast('当前浏览器不支持朗读，请使用 Edge 或 Chrome');
+      return;
+    }
+    // 手动单点朗读时先停止连播，避免冲突
+    if (state.autoplayRunning) stopAutoplay(true);
+
+    window.speechSynthesis.cancel();
+    if (state.activeSpeakBtn) {
+      state.activeSpeakBtn.classList.remove('is-speaking');
+      state.activeSpeakBtn = null;
+    }
+
+    const utterance = createUtterance(text);
     if (btnEl) {
       btnEl.classList.add('is-speaking');
       state.activeSpeakBtn = btnEl;
@@ -295,8 +360,90 @@
 
     utterance.onend = clearSpeaking;
     utterance.onerror = clearSpeaking;
-
     window.speechSynthesis.speak(utterance);
+  }
+
+  function speakOnceAsync(text, token) {
+    return new Promise((resolve) => {
+      if (token !== state.autoplayToken || !state.autoplayRunning) {
+        resolve(false);
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const utterance = createUtterance(text);
+      let settled = false;
+      const done = (ok) => {
+        if (settled) return;
+        settled = true;
+        resolve(ok && token === state.autoplayToken && state.autoplayRunning);
+      };
+      utterance.onend = () => done(true);
+      utterance.onerror = () => done(true);
+      window.speechSynthesis.speak(utterance);
+    });
+  }
+
+  function waitMsAsync(ms, token) {
+    return new Promise((resolve) => {
+      clearTimeout(state.autoplayTimer);
+      state.autoplayTimer = setTimeout(() => {
+        resolve(token === state.autoplayToken && state.autoplayRunning);
+      }, ms);
+    });
+  }
+
+  async function startAutoplayGroup() {
+    if (!state.currentLang) return;
+    if (!('speechSynthesis' in window)) {
+      showToast('当前浏览器不支持语音连播');
+      return;
+    }
+    const { pageItems } = getPagedPhrases();
+    if (pageItems.length === 0) {
+      showToast('当前没有可播放的词组');
+      return;
+    }
+
+    state.autoplayRunning = true;
+    state.autoplayToken += 1;
+    const token = state.autoplayToken;
+    showToast(`开始连播本组 ${pageItems.length} 个词组（词组 → 停顿跟读 → 地道例句）`);
+
+    for (let i = 0; i < pageItems.length; i++) {
+      if (token !== state.autoplayToken || !state.autoplayRunning) return;
+      const item = pageItems[i];
+      state.autoplayCurrentId = item.id;
+      updateAutoplayButton(i, pageItems.length);
+      highlightAutoplayCard(item.id);
+
+      // 1. 读词组 -> 停顿 1.4 秒留给用户跟读
+      const ok1 = await speakOnceAsync(item.phrase, token);
+      if (!ok1) return;
+      const ok2 = await waitMsAsync(1400, token);
+      if (!ok2) return;
+
+      // 2. 读地道替换句 -> 停顿 2.2 秒留给用户消化复述
+      const ok3 = await speakOnceAsync(item.native, token);
+      if (!ok3) return;
+      const ok4 = await waitMsAsync(2200, token);
+      if (!ok4) return;
+    }
+
+    if (token === state.autoplayToken) {
+      stopAutoplay(true);
+      showToast('本组连播已完成！可以切到下一组继续磨耳朵');
+    }
+  }
+
+  function highlightAutoplayCard(phraseId) {
+    phraseGridEl.querySelectorAll('.card.is-autoplaying').forEach((el) => {
+      el.classList.remove('is-autoplaying');
+    });
+    const target = phraseGridEl.querySelector(`.card[data-id="${phraseId}"]`);
+    if (target) {
+      target.classList.add('is-autoplaying');
+      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
   }
 
   // ==================== 跟读录音对比 + AI 原声发音分析 ====================
@@ -327,6 +474,7 @@
   }
 
   async function toggleRecording(phraseId) {
+    if (state.autoplayRunning) stopAutoplay(false);
     const recKey = `${state.currentLang}:${phraseId}`;
     if (state.recordingKey === recKey) {
       stopRecording();
@@ -399,6 +547,7 @@
   }
 
   function playRecording(phraseId) {
+    if (state.autoplayRunning) stopAutoplay(false);
     const rec = state.recordings.get(`${state.currentLang}:${phraseId}`);
     if (!rec) return;
     const audio = new Audio(rec.url);
@@ -464,7 +613,7 @@
     if (state.currentLang === lang) renderCards();
   }
 
-  // ==================== 渲染学习页组件 ====================
+  // ==================== 筛选、分组与渲染 ====================
   function renderAccentButtons() {
     const pack = PACKS[state.currentLang];
     const currentAccent = accentByLang[state.currentLang];
@@ -532,6 +681,45 @@
     });
   }
 
+  function getPagedPhrases() {
+    const all = getFilteredPhrases();
+    const totalGroups = Math.max(1, Math.ceil(all.length / GROUP_SIZE));
+    if (state.groupIndex >= totalGroups) {
+      state.groupIndex = Math.max(0, totalGroups - 1);
+    }
+    const start = state.groupIndex * GROUP_SIZE;
+    const end = Math.min(all.length, start + GROUP_SIZE);
+    return {
+      all,
+      totalGroups,
+      start,
+      end,
+      pageItems: all.slice(start, end)
+    };
+  }
+
+  function renderGroupBar(total, totalGroups) {
+    if (total <= GROUP_SIZE) {
+      groupBarEl.hidden = true;
+      groupBarEl.innerHTML = '';
+      pagerFooterEl.hidden = true;
+      return;
+    }
+
+    groupBarEl.hidden = false;
+    groupBarEl.innerHTML = Array.from({ length: totalGroups }, (_, idx) => {
+      const from = idx * GROUP_SIZE + 1;
+      const to = Math.min(total, (idx + 1) * GROUP_SIZE);
+      const active = idx === state.groupIndex ? 'is-active' : '';
+      return `<button type="button" class="group-pill ${active}" data-group="${idx}">第 ${idx + 1} 组 (${from}-${to})</button>`;
+    }).join('');
+
+    pagerFooterEl.hidden = false;
+    pagerInfoEl.textContent = `第 ${state.groupIndex + 1} / ${totalGroups} 组`;
+    prevGroupBtn.disabled = state.groupIndex <= 0;
+    nextGroupBtn.disabled = state.groupIndex >= totalGroups - 1;
+  }
+
   function escapeHtml(str) {
     return String(str)
       .replace(/&/g, '&amp;')
@@ -558,23 +746,32 @@
     const pack = PACKS[state.currentLang];
     const masteredSet = masteredByLang[state.currentLang];
     const sceneLabelMap = new Map(pack.scenes.map((s) => [s.id, s.label]));
-    const list = getFilteredPhrases();
+    const { all, totalGroups, start, end, pageItems } = getPagedPhrases();
     const padLen = pack.phrases.length >= 100 ? 3 : 2;
 
     masteredCountEl.textContent = String(masteredSet.size);
-    resultSummaryEl.textContent = `当前显示 ${list.length} 个词组`;
+    renderGroupBar(all.length, totalGroups);
 
-    if (list.length === 0) {
+    if (all.length === 0) {
+      resultSummaryEl.textContent = '当前显示 0 个词组';
       phraseGridEl.innerHTML = '';
       emptyStateEl.hidden = false;
       return;
     }
-    emptyStateEl.hidden = true;
 
-    phraseGridEl.innerHTML = list
+    emptyStateEl.hidden = true;
+    resultSummaryEl.textContent =
+      totalGroups > 1
+        ? `共 ${all.length} 个词组 · 当前第 ${state.groupIndex + 1} 组（第 ${start + 1}–${end} 条）`
+        : `当前显示 ${all.length} 个词组`;
+
+    phraseGridEl.innerHTML = pageItems
       .map((item) => {
         const isMastered = masteredSet.has(item.id);
-        const isQuizHidden = state.quizMode && !state.revealedIds.has(item.id);
+        const isRevealed = state.revealedIds.has(item.id);
+        const isQuizHidden = state.studyMode === 'quiz' && !isRevealed;
+        const isBlindHidden = state.studyMode === 'blind' && !isRevealed;
+        const isAutoplaying = state.autoplayCurrentId === item.id;
         const recKey = `${state.currentLang}:${item.id}`;
         const isRecording = state.recordingKey === recKey;
         const hasRec = state.recordings.has(recKey);
@@ -631,15 +828,30 @@
                 >${SPEAKER_SVG}</button>
                 <div class="example-copy">
                   <p class="example-target quiz-secret">${escapeHtml(ex.text)}</p>
-                  <p class="example-zh">${escapeHtml(ex.zh)}</p>
+                  <p class="example-zh blind-secret">${escapeHtml(ex.zh)}</p>
                 </div>
               </div>
             `
           )
           .join('');
 
+        const modeClass = isBlindHidden
+          ? 'is-blind-hidden'
+          : isQuizHidden
+            ? 'is-quiz-hidden'
+            : '';
+
+        const revealButtonLabel =
+          state.studyMode === 'blind'
+            ? isBlindHidden
+              ? '揭晓原文与翻译'
+              : '重新盲听遮挡'
+            : isQuizHidden
+              ? pack.revealLabel
+              : '重新遮挡';
+
         return `
-          <article class="card ${isMastered ? 'is-mastered' : ''} ${isQuizHidden ? 'is-quiz-hidden' : ''}" data-id="${item.id}">
+          <article class="card ${isMastered ? 'is-mastered' : ''} ${modeClass} ${isAutoplaying ? 'is-autoplaying' : ''}" data-id="${item.id}">
             <div class="card-top">
               <div class="card-meta">
                 <span class="scene-pill">${escapeHtml(sceneName)}</span>
@@ -657,10 +869,12 @@
               </button>
             </div>
 
+            ${isBlindHidden ? '<p class="blind-hint">盲听中：先点右侧或下方喇叭纯听，猜出意思再点底部揭晓</p>' : ''}
+
             <div class="phrase-head">
               <div>
                 <h2 class="phrase-title quiz-secret">${escapeHtml(item.phrase)}</h2>
-                <p class="phrase-meaning">${escapeHtml(item.meaning)}</p>
+                <p class="phrase-meaning blind-secret">${escapeHtml(item.meaning)}</p>
               </div>
               <button
                 type="button"
@@ -675,7 +889,7 @@
               <div class="compare-row">
                 <div class="compare-main">
                   <span class="tag tag-literal">${escapeHtml(pack.literalLabel)}</span>
-                  <p class="compare-text-literal">${escapeHtml(item.literal)}</p>
+                  <p class="compare-text-literal blind-secret">${escapeHtml(item.literal)}</p>
                 </div>
               </div>
               <div class="compare-row">
@@ -696,7 +910,7 @@
             <div class="examples">${examplesHtml}</div>
 
             <div class="card-foot">
-              <p class="tip-text">${escapeHtml(item.tip)}</p>
+              <p class="tip-text blind-secret">${escapeHtml(item.tip)}</p>
               <div class="practice-bar">
                 <div class="practice-left">
                   <button
@@ -719,9 +933,9 @@
                   }
                 </div>
                 ${
-                  state.quizMode
+                  state.studyMode !== 'normal'
                     ? `<button type="button" class="reveal-btn" data-action="toggle-reveal" data-id="${item.id}">
-                        ${isQuizHidden ? escapeHtml(pack.revealLabel) : '重新遮挡'}
+                        ${escapeHtml(revealButtonLabel)}
                       </button>`
                     : ''
                 }
@@ -747,19 +961,45 @@
   });
 
   backHomeBtn.addEventListener('click', () => openHome());
-
   window.addEventListener('hashchange', syncFromHash);
 
   sceneTabsEl.addEventListener('click', (e) => {
     const btn = e.target.closest('.scene-tab');
     if (!btn) return;
+    stopAutoplay(false);
     state.scene = btn.dataset.scene;
+    state.groupIndex = 0;
     renderSceneTabs();
     renderCards();
   });
 
+  groupBarEl.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-group]');
+    if (!btn) return;
+    stopAutoplay(false);
+    state.groupIndex = Number(btn.dataset.group);
+    renderCards();
+  });
+
+  prevGroupBtn.addEventListener('click', () => {
+    if (state.groupIndex <= 0) return;
+    stopAutoplay(false);
+    state.groupIndex -= 1;
+    renderCards();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  nextGroupBtn.addEventListener('click', () => {
+    stopAutoplay(false);
+    state.groupIndex += 1;
+    renderCards();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
   searchInputEl.addEventListener('input', (e) => {
+    stopAutoplay(false);
     state.search = e.target.value;
+    state.groupIndex = 0;
     renderCards();
   });
 
@@ -781,22 +1021,43 @@
     });
   });
 
+  blindToggleEl.addEventListener('click', () => {
+    if (!state.currentLang) return;
+    state.studyMode = state.studyMode === 'blind' ? 'normal' : 'blind';
+    state.revealedIds.clear();
+    updateModeButtons();
+    renderCards();
+    if (state.studyMode === 'blind') {
+      showToast('已开启盲听模式：只留喇叭，先纯听猜意思再点「揭晓原文与翻译」');
+    }
+  });
+
   quizToggleEl.addEventListener('click', () => {
     if (!state.currentLang) return;
-    state.quizMode = !state.quizMode;
+    state.studyMode = state.studyMode === 'quiz' ? 'normal' : 'quiz';
     state.revealedIds.clear();
-    quizToggleEl.classList.toggle('is-active', state.quizMode);
-    quizToggleEl.setAttribute('aria-pressed', String(state.quizMode));
+    updateModeButtons();
     renderCards();
-    if (state.quizMode) {
+    if (state.studyMode === 'quiz') {
       const pack = PACKS[state.currentLang];
-      showToast(`已开启口语自测：先自己开口说出地道表达，再点“${pack.revealLabel}”`);
+      showToast(`已开启口语自测：看中文先自己开口说，再点「${pack.revealLabel}」`);
+    }
+  });
+
+  autoplayBtnEl.addEventListener('click', () => {
+    if (state.autoplayRunning) {
+      stopAutoplay(true);
+      showToast('已停止连播');
+    } else {
+      startAutoplayGroup();
     }
   });
 
   unmasteredToggleEl.addEventListener('click', () => {
     if (!state.currentLang) return;
+    stopAutoplay(false);
     state.onlyUnmastered = !state.onlyUnmastered;
+    state.groupIndex = 0;
     unmasteredToggleEl.classList.toggle('is-active', state.onlyUnmastered);
     unmasteredToggleEl.setAttribute('aria-pressed', String(state.onlyUnmastered));
     renderCards();
@@ -804,8 +1065,10 @@
 
   resetFiltersBtn.addEventListener('click', () => {
     if (!state.currentLang) return;
+    stopAutoplay(false);
     state.scene = 'all';
     state.search = '';
+    state.groupIndex = 0;
     state.onlyUnmastered = false;
     searchInputEl.value = '';
     unmasteredToggleEl.classList.remove('is-active');
