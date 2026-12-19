@@ -839,6 +839,122 @@ body[data-theme="pt"] .card.is-mastered {
   color: var(--ink);
 }
 
+.analyze-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 14px;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 600;
+  transition: opacity 0.16s ease, transform 0.12s ease;
+}
+
+.analyze-btn:hover:not(:disabled) {
+  opacity: 0.88;
+}
+
+.analyze-btn:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+/* ==================== AI 发音分析点评卡片 ==================== */
+.ai-feedback {
+  margin-top: 2px;
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  background: var(--surface-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ai-feedback-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ai-status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ai-status-good {
+  background: var(--native-bg);
+  color: var(--native-ink);
+}
+
+.ai-status-ok {
+  background: #f9f1df;
+  color: #8c5a12;
+}
+
+.ai-status-warn {
+  background: var(--literal-bg);
+  color: var(--literal-ink);
+}
+
+.ai-score {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.035em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.ai-score-unit {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-muted);
+  margin-left: 2px;
+}
+
+.ai-row {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+.ai-row strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.ai-heard {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.ai-issues {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ai-error {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--literal-ink);
+}
+
 .card.is-quiz-hidden .quiz-secret {
   filter: blur(8px);
   user-select: none;

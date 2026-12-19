@@ -1,5 +1,8 @@
 (function () {
   const PACKS = window.PHRASE_PACKS || {};
+  // Cloudflare Worker AI 原声发音分析接口地址（密钥托管于 Cloudflare Secret）
+  const AI_EVAL_ENDPOINT = 'https://daily-phrases-api.cuitaishuai.workers.dev/api/evaluate';
+  const MAX_RECORD_MS = 15_000;
 
   // 每门语言各自独立维护掌握进度
   const masteredByLang = {
@@ -23,8 +26,10 @@
     revealedIds: new Set(),
     voices: [],
     activeSpeakBtn: null,
-    recordings: new Map(), // `${lang}:${id}` -> { url }
+    recordings: new Map(), // `${lang}:${id}` -> { url, blob, mimeType }
+    aiResults: new Map(), // `${lang}:${id}` -> { loading, data, error }
     recordingKey: null,
+    recordStopTimer: null,
     mediaRecorder: null,
     mediaStream: null,
     audioChunks: []
@@ -101,6 +106,8 @@
       state.activeSpeakBtn.classList.remove('is-speaking');
       state.activeSpeakBtn = null;
     }
+    clearTimeout(state.recordStopTimer);
+    state.recordStopTimer = null;
     if (state.mediaRecorder && state.mediaRecorder.state !== 'inactive') {
       state.mediaRecorder.stop();
     }
@@ -292,7 +299,33 @@
     window.speechSynthesis.speak(utterance);
   }
 
-  // ==================== 跟读录音对比 ====================
+  // ==================== 跟读录音对比 + AI 原声发音分析 ====================
+  function pickAudioMimeType() {
+    if (typeof MediaRecorder === 'undefined' || typeof MediaRecorder.isTypeSupported !== 'function') {
+      return '';
+    }
+    const preferred = [
+      'audio/webm;codecs=opus',
+      'audio/webm',
+      'audio/mp4',
+      'audio/ogg;codecs=opus'
+    ];
+    return preferred.find((m) => MediaRecorder.isTypeSupported(m)) || '';
+  }
+
+  function blobToBase64(blob) {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onloadend = () => {
+        const result = String(reader.result || '');
+        const idx = result.indexOf(',');
+        resolve(idx >= 0 ? result.slice(idx + 1) : result);
+      };
+      reader.onerror = () => reject(new Error('读取录音数据失败'));
+      reader.readAsDataURL(blob);
+    });
+  }
+
   async function toggleRecording(phraseId) {
     const recKey = `${state.currentLang}:${phraseId}`;
     if (state.recordingKey === recKey) {
@@ -304,7 +337,7 @@
     }
 
     if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === 'undefined') {
-      showToast('当前环境不支持录音，请在 Edge/Chrome 的本地服务地址下打开');
+      showToast('当前环境不支持录音，请在 Edge/Chrome/Safari 的 HTTPS 或本地地址下打开');
       return;
     }
 
@@ -312,7 +345,10 @@
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
       state.mediaStream = stream;
       state.audioChunks = [];
-      const recorder = new MediaRecorder(stream);
+      const chosenMime = pickAudioMimeType();
+      const recorder = chosenMime
+        ? new MediaRecorder(stream, { mimeType: chosenMime, audioBitsPerSecond: 32000 })
+        : new MediaRecorder(stream);
       state.mediaRecorder = recorder;
       state.recordingKey = recKey;
 
@@ -321,21 +357,32 @@
       };
 
       recorder.onstop = () => {
-        const blob = new Blob(state.audioChunks, { type: recorder.mimeType || 'audio/webm' });
+        clearTimeout(state.recordStopTimer);
+        state.recordStopTimer = null;
+        const mimeType = recorder.mimeType || chosenMime || 'audio/webm';
+        const blob = new Blob(state.audioChunks, { type: mimeType });
         const prev = state.recordings.get(recKey);
         if (prev && prev.url) URL.revokeObjectURL(prev.url);
         const url = URL.createObjectURL(blob);
-        state.recordings.set(recKey, { url });
+        state.recordings.set(recKey, { url, blob, mimeType });
+        state.aiResults.delete(recKey);
         if (state.mediaStream) {
           state.mediaStream.getTracks().forEach((t) => t.stop());
           state.mediaStream = null;
         }
         state.recordingKey = null;
         if (state.currentLang) renderCards();
-        showToast('录音已保存，点击“回放对比”听自己的发音');
+        showToast('录音完成：可点“回放对比”或“AI 发音分析”');
       };
 
       recorder.start();
+      clearTimeout(state.recordStopTimer);
+      state.recordStopTimer = setTimeout(() => {
+        if (state.mediaRecorder && state.mediaRecorder.state === 'recording') {
+          stopRecording();
+          showToast('已达到单次 15 秒上限，自动停止录音');
+        }
+      }, MAX_RECORD_MS);
       renderCards();
     } catch {
       state.recordingKey = null;
@@ -344,6 +391,8 @@
   }
 
   function stopRecording() {
+    clearTimeout(state.recordStopTimer);
+    state.recordStopTimer = null;
     if (state.mediaRecorder && state.mediaRecorder.state !== 'inactive') {
       state.mediaRecorder.stop();
     }
@@ -361,7 +410,58 @@
     const rec = state.recordings.get(recKey);
     if (rec && rec.url) URL.revokeObjectURL(rec.url);
     state.recordings.delete(recKey);
+    state.aiResults.delete(recKey);
     renderCards();
+  }
+
+  async function analyzeRecording(phraseId) {
+    const lang = state.currentLang;
+    if (!lang) return;
+    const recKey = `${lang}:${phraseId}`;
+    const rec = state.recordings.get(recKey);
+    if (!rec || !rec.blob) {
+      showToast('请先录制你的发音');
+      return;
+    }
+    if (!AI_EVAL_ENDPOINT) {
+      showToast('AI 发音分析服务尚未连接');
+      return;
+    }
+
+    const pack = PACKS[lang];
+    const item = pack.phrases.find((p) => p.id === phraseId);
+    if (!item) return;
+
+    state.aiResults.set(recKey, { loading: true, data: null, error: null });
+    renderCards();
+
+    try {
+      const audioBase64 = await blobToBase64(rec.blob);
+      const res = await fetch(AI_EVAL_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          audioBase64,
+          mimeType: rec.mimeType,
+          lang,
+          accent: accentByLang[lang],
+          phrase: item.phrase,
+          nativeSentence: item.native,
+          examples: item.examples.map((ex) => ex.text)
+        })
+      });
+
+      const body = await res.json().catch(() => ({}));
+      if (!res.ok || !body.ok || !body.result) {
+        throw new Error(body.error || `分析失败（状态码 ${res.status}）`);
+      }
+
+      state.aiResults.set(recKey, { loading: false, data: body.result, error: null });
+    } catch (err) {
+      const message = err instanceof Error ? err.message : '网络异常，请稍后再试';
+      state.aiResults.set(recKey, { loading: false, data: null, error: message });
+    }
+    if (state.currentLang === lang) renderCards();
   }
 
   // ==================== 渲染学习页组件 ====================
@@ -478,8 +578,45 @@
         const recKey = `${state.currentLang}:${item.id}`;
         const isRecording = state.recordingKey === recKey;
         const hasRec = state.recordings.has(recKey);
+        const aiState = state.aiResults.get(recKey);
+        const isAnalyzing = Boolean(aiState && aiState.loading);
         const indexText = String(item.id).padStart(padLen, '0');
         const sceneName = sceneLabelMap.get(item.scene) || '';
+
+        let aiFeedbackHtml = '';
+        if (aiState && !aiState.loading) {
+          if (aiState.error) {
+            aiFeedbackHtml = `
+              <div class="ai-feedback">
+                <p class="ai-error">${escapeHtml(aiState.error)}</p>
+              </div>
+            `;
+          } else if (aiState.data) {
+            const d = aiState.data;
+            const statusClass =
+              d.understood === '完全能听懂'
+                ? 'ai-status-good'
+                : d.understood === '基本能听懂'
+                  ? 'ai-status-ok'
+                  : 'ai-status-warn';
+            const issuesHtml =
+              d.issues && d.issues.length > 0
+                ? `<ul class="ai-issues">${d.issues.map((it) => `<li>${escapeHtml(it)}</li>`).join('')}</ul>`
+                : '';
+            aiFeedbackHtml = `
+              <div class="ai-feedback" aria-label="AI 发音分析结果">
+                <div class="ai-feedback-head">
+                  <span class="ai-status-pill ${statusClass}">${escapeHtml(d.understood)}</span>
+                  <span class="ai-score">${escapeHtml(d.score)}<span class="ai-score-unit">/100</span></span>
+                </div>
+                ${d.heard ? `<p class="ai-row"><strong>AI 听到：</strong><span class="ai-heard">${escapeHtml(d.heard)}</span></p>` : ''}
+                ${d.strength ? `<p class="ai-row"><strong>做得好：</strong>${escapeHtml(d.strength)}</p>` : ''}
+                ${issuesHtml}
+                ${d.tip ? `<p class="ai-row"><strong>改进建议：</strong>${escapeHtml(d.tip)}</p>` : ''}
+              </div>
+            `;
+          }
+        }
 
         const examplesHtml = item.examples
           .map(
@@ -575,6 +712,7 @@
                     hasRec
                       ? `<span class="playback-wrap">
                           <button type="button" class="play-rec-btn" data-action="play-rec" data-id="${item.id}">回放对比</button>
+                          <button type="button" class="analyze-btn" data-action="analyze-rec" data-id="${item.id}" ${isAnalyzing ? 'disabled' : ''}>${isAnalyzing ? 'AI 分析中…' : 'AI 发音分析'}</button>
                           <button type="button" class="clear-rec-btn" data-action="clear-rec" data-id="${item.id}">清除</button>
                         </span>`
                       : ''
@@ -588,6 +726,7 @@
                     : ''
                 }
               </div>
+              ${aiFeedbackHtml}
             </div>
           </article>
         `;
@@ -708,6 +847,8 @@
       toggleRecording(id);
     } else if (action === 'play-rec') {
       playRecording(id);
+    } else if (action === 'analyze-rec') {
+      analyzeRecording(id);
     } else if (action === 'clear-rec') {
       clearRecording(id);
     }
