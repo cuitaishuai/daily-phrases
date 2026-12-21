@@ -5,16 +5,18 @@
   const MAX_RECORD_MS = 15_000;
   const GROUP_SIZE = 25;
 
-  // 每门语言各自独立维护掌握进度
+  // 每个板块各自独立维护掌握进度
   const masteredByLang = {
     en: loadMastered(PACKS.en.storageKey),
-    pt: loadMastered(PACKS.pt.storageKey)
+    pt: loadMastered(PACKS.pt.storageKey),
+    market: loadMastered(PACKS.market.storageKey)
   };
 
-  // 每门语言记住用户偏好的口音
+  // 每个板块记住用户偏好的口音
   const accentByLang = {
     en: PACKS.en.accents[0].code,
-    pt: PACKS.pt.accents[0].code
+    pt: PACKS.pt.accents[0].code,
+    market: PACKS.market.accents[0].code
   };
 
   const state = {
@@ -48,10 +50,13 @@
   const studyViewEl = document.getElementById('studyView');
   const homeEnMasteredEl = document.getElementById('homeEnMastered');
   const homePtMasteredEl = document.getElementById('homePtMastered');
+  const homeMarketMasteredEl = document.getElementById('homeMarketMastered');
   const homeEnTotalEl = document.getElementById('homeEnTotal');
   const homePtTotalEl = document.getElementById('homePtTotal');
+  const homeMarketTotalEl = document.getElementById('homeMarketTotal');
   const switchEnBtn = document.getElementById('switchEnBtn');
   const switchPtBtn = document.getElementById('switchPtBtn');
+  const switchMarketBtn = document.getElementById('switchMarketBtn');
 
   const backHomeBtn = document.getElementById('backHomeBtn');
   const heroBadgeEl = document.getElementById('heroBadge');
@@ -153,10 +158,13 @@
   function updateHomeMetrics() {
     homeEnMasteredEl.textContent = String(masteredByLang.en.size);
     homePtMasteredEl.textContent = String(masteredByLang.pt.size);
+    homeMarketMasteredEl.textContent = String(masteredByLang.market.size);
     homeEnTotalEl.textContent = `/${PACKS.en.phrases.length}`;
     homePtTotalEl.textContent = `/${PACKS.pt.phrases.length}`;
+    homeMarketTotalEl.textContent = `/${PACKS.market.phrases.length}`;
     switchEnBtn.textContent = `英语 · ${PACKS.en.phrases.length}`;
     switchPtBtn.textContent = `葡语 · ${PACKS.pt.phrases.length}`;
+    switchMarketBtn.textContent = `超市实战 · ${PACKS.market.phrases.length}`;
   }
 
   function updateModeButtons() {
@@ -248,7 +256,7 @@
 
   function syncFromHash() {
     const hash = (window.location.hash || '').replace('#', '').toLowerCase();
-    if (hash === 'en' || hash === 'pt') {
+    if (hash && PACKS[hash]) {
       openLanguage(hash, false);
     } else {
       openHome(false);
@@ -589,6 +597,7 @@
     state.aiResults.set(recKey, { loading: true, data: null, error: null });
     renderCards();
 
+    const aiLang = pack.evalLang || (lang === 'en' ? 'en' : 'pt');
     try {
       const audioBase64 = await blobToBase64(rec.blob);
       const res = await fetch(AI_EVAL_ENDPOINT, {
@@ -597,7 +606,7 @@
         body: JSON.stringify({
           audioBase64,
           mimeType: rec.mimeType,
-          lang,
+          lang: aiLang,
           accent: accentByLang[lang],
           phrase: item.phrase,
           nativeSentence: item.native,
@@ -635,28 +644,30 @@
       .join('');
   }
 
+  function getPackTiers(pack) {
+    if (Array.isArray(pack.tiers) && pack.tiers.length > 0) return pack.tiers;
+    return [
+      { id: 'all', label: '全部', desc: '已按频率从高到低排序：第 1–10 组为万能高频，第 11–20 组为场景实用' },
+      { id: 'core', label: '万能高频', badgeStyle: 'core', desc: '万能高频：不挑场合、每天听播客与日常聊天反复出现，建议优先吃透' },
+      { id: 'scene', label: '场景实用', badgeStyle: 'scene', desc: '场景实用：点餐、租房、看病、办事、开会遇到才用，按场景随时查阅即可' }
+    ];
+  }
+
   function renderTierButtons() {
     const pack = PACKS[state.currentLang];
-    const total = pack.phrases.length;
-    const coreCount = pack.phrases.filter((p) => p.tier === 'core').length;
-    const sceneCount = pack.phrases.filter((p) => p.tier === 'scene').length;
-    const labels = {
-      all: `全部 ${total}`,
-      core: `万能高频 ${coreCount}`,
-      scene: `场景实用 ${sceneCount}`
-    };
-    tierGroupEl.querySelectorAll('[data-tier]').forEach((btn) => {
-      const t = btn.dataset.tier;
-      btn.textContent = labels[t] || t;
-      btn.classList.toggle('is-active', t === state.tier);
-    });
-    if (state.tier === 'core') {
-      tierDescEl.textContent = '万能高频：不挑场合、每天听播客与日常聊天反复出现，建议优先吃透';
-    } else if (state.tier === 'scene') {
-      tierDescEl.textContent = '场景实用：点餐、租房、看病、办事、开会遇到才用，按场景随时查阅即可';
-    } else {
-      tierDescEl.textContent = '已按频率从高到低排序：第 1–10 组为万能高频，第 11–20 组为场景实用';
-    }
+    const tiers = getPackTiers(pack);
+    tierGroupEl.innerHTML = tiers
+      .map((t) => {
+        const count =
+          t.id === 'all'
+            ? pack.phrases.length
+            : pack.phrases.filter((p) => p.tier === t.id).length;
+        const active = t.id === state.tier ? 'is-active' : '';
+        return `<button type="button" class="seg-btn ${active}" data-tier="${t.id}">${escapeHtml(t.label)} ${count}</button>`;
+      })
+      .join('');
+    const currentMeta = tiers.find((t) => t.id === state.tier) || tiers[0];
+    tierDescEl.textContent = currentMeta.desc || '';
   }
 
   function renderSceneTabs() {
@@ -814,12 +825,11 @@
         const displayIndex = item.rank || item.id;
         const indexText = String(displayIndex).padStart(padLen, '0');
         const sceneName = sceneLabelMap.get(item.scene) || '';
-        const tierBadgeHtml =
-          item.tier === 'core'
-            ? '<span class="tier-pill tier-pill-core">万能高频</span>'
-            : item.tier === 'scene'
-              ? '<span class="tier-pill tier-pill-scene">场景实用</span>'
-              : '';
+        const tierMeta = getPackTiers(pack).find((t) => t.id === item.tier);
+        const tierBadgeHtml = tierMeta
+          ? `<span class="tier-pill ${tierMeta.badgeStyle === 'scene' ? 'tier-pill-scene' : 'tier-pill-core'}">${escapeHtml(tierMeta.label)}</span>`
+          : '';
+        const isCustomerDialog = Boolean(pack.literalSpeakable);
 
         let aiFeedbackHtml = '';
         if (aiState && !aiState.loading) {
@@ -931,8 +941,19 @@
               <div class="compare-row">
                 <div class="compare-main">
                   <span class="tag tag-literal">${escapeHtml(pack.literalLabel)}</span>
-                  <p class="compare-text-literal blind-secret">${escapeHtml(item.literal)}</p>
+                  <p class="${isCustomerDialog ? 'compare-text-customer' : 'compare-text-literal'} blind-secret">${escapeHtml(item.literal)}</p>
                 </div>
+                ${
+                  isCustomerDialog
+                    ? `<button
+                        type="button"
+                        class="speak-btn speak-btn-sm"
+                        data-speak="${escapeHtml(item.literal)}"
+                        aria-label="朗读顾客常问句"
+                        title="听顾客常问句发音（练听力）"
+                      >${SPEAKER_SVG}</button>`
+                    : ''
+                }
               </div>
               <div class="compare-row">
                 <div class="compare-main">

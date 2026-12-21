@@ -11,6 +11,8 @@
   --en-bg: #ebf4ef;
   --pt-ink: #1b4d7a;
   --pt-bg: #eaf2f9;
+  --market-ink: #9a4b14;
+  --market-bg: #fdf1e6;
   --native-ink: var(--en-ink);
   --native-bg: var(--en-bg);
   --literal-ink: #9c4034;
@@ -36,6 +38,13 @@ body[data-theme="pt"] {
   --native-bg: var(--pt-bg);
   --surface-subtle: #f2f3f5;
   --surface-hover: #e9ecf0;
+}
+
+body[data-theme="market"] {
+  --native-ink: var(--market-ink);
+  --native-bg: var(--market-bg);
+  --surface-subtle: #f7f4f0;
+  --surface-hover: #efeae3;
 }
 
 *,
@@ -162,6 +171,24 @@ button {
 .lang-badge-pt {
   background: var(--pt-bg);
   color: var(--pt-ink);
+}
+
+.lang-badge-market {
+  background: var(--market-bg);
+  color: var(--market-ink);
+}
+
+.special-entry {
+  margin-top: 24px;
+}
+
+.lang-card-wide {
+  width: 100%;
+  min-height: 240px;
+}
+
+.lang-card-market:hover .lang-card-foot {
+  color: var(--market-ink);
 }
 
 .lang-metric {
@@ -644,6 +671,17 @@ body[data-theme="home"] .eyebrow {
 
 body[data-theme="pt"] .card.is-mastered {
   background: #fafcff;
+}
+
+body[data-theme="market"] .card.is-mastered {
+  background: #fffcf8;
+}
+
+.compare-text-customer {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
 }
 
 .card-top {

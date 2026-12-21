@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>日常高频词组 · 英语 500 & 葡萄牙语 500</title>
+  <title>日常高频词组 · 英语 & 葡萄牙语 & 中国超市实战</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body data-theme="home">
-  <!-- ==================== 视图 1：左英右葡入口首页 ==================== -->
+  <!-- ==================== 视图 1：多板块入口首页 ==================== -->
   <div id="homeView" class="home-page">
     <header class="home-header">
-      <p class="eyebrow">DAILY PHRASES · BILINGUAL</p>
+      <p class="eyebrow">DAILY PHRASES · SPEAKING & LISTENING</p>
       <h1 class="home-title">日常高频词组</h1>
-      <p class="home-desc">选择一门语言进入听读练习，对照直译替换为母语者每天说的话。</p>
+      <p class="home-desc">选择语言或实战板块开始听读练习，对照直译替换为当地人每天说的话。</p>
     </header>
 
-    <section class="lang-split" aria-label="语言入口">
+    <section class="lang-split" aria-label="常规双语入口">
       <button type="button" class="lang-card lang-card-en" data-enter-lang="en">
         <div class="lang-card-top">
           <span class="lang-badge lang-badge-en">ENGLISH · 欧美日常</span>
@@ -27,11 +27,11 @@
         <div class="lang-card-body">
           <h2 class="lang-card-title">英语高频</h2>
           <p class="lang-card-desc">
-            500 个欧美日常高频短语，覆盖 8 大生活场景，支持盲听、连播磨耳朵与 AI 发音点评。
+            500 个欧美日常高频短语（万能高频 250 + 场景实用 250），支持盲听、连播磨耳朵与 AI 点评。
           </p>
           <div class="sample-pills" aria-hidden="true">
+            <span>go on</span>
             <span>come up with</span>
-            <span>looking forward to</span>
             <span>figure out</span>
             <span>make sense</span>
           </div>
@@ -57,13 +57,13 @@
         <div class="lang-card-body">
           <h2 class="lang-card-title">葡语高频</h2>
           <p class="lang-card-desc">
-            500 个纯正葡萄牙本土日常短语（欧葡 pt-PT），支持无重音检索、盲听连播与 AI 发音点评。
+            500 个纯正葡萄牙本土日常短语（万能高频 250 + 场景实用 250），支持无重音检索与慢速跟读。
           </p>
           <div class="sample-pills" aria-hidden="true">
-            <span>fica combinado</span>
+            <span>tudo bem?</span>
+            <span>pois é</span>
             <span>se calhar</span>
             <span>não faz mal</span>
-            <span>desenrascar-se</span>
           </div>
         </div>
 
@@ -77,12 +77,45 @@
       </button>
     </section>
 
+    <section class="special-entry" aria-label="超市实战专区">
+      <button type="button" class="lang-card lang-card-market lang-card-wide" data-enter-lang="market">
+        <div class="lang-card-top">
+          <span class="lang-badge lang-badge-market">HELLO SUPERMERCADO · 葡萄牙看店实战</span>
+          <div class="lang-metric">
+            <span id="homeMarketMastered">0</span><span id="homeMarketTotal" class="lang-metric-total">/180</span>
+          </div>
+        </div>
+
+        <div class="lang-card-body">
+          <h2 class="lang-card-title">中国超市实战（欧葡 PT）</h2>
+          <p class="lang-card-desc">
+            专按 hellosupermercado.com 在售商品定制：90 个蔬果与热销品（顾客怎么问、店员怎么答）+ 40 个超市短语 + 50 句收银指路救急整句（含满 3 欧起刷卡规则）。
+          </p>
+          <div class="sample-pills" aria-hidden="true">
+            <span>pak choi / 蔬菜水果</span>
+            <span>mínimo de 3 euros</span>
+            <span>quer contribuinte?</span>
+            <span>quer saco?</span>
+            <span>está esgotado</span>
+          </div>
+        </div>
+
+        <div class="lang-card-foot">
+          <span>进入中国超市实战板块</span>
+          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </div>
+      </button>
+    </section>
+
     <footer class="home-footer">
-      <p>两门语言进度独立保存 · 每组 25 个轻松打卡 · 支持盲听模式、连播磨耳朵与 AI 原声发音分析</p>
+      <p>各板块学习进度独立保存 · 每组 25 条轻松打卡 · 支持盲听模式、连播磨耳朵与 AI 原声发音分析</p>
     </footer>
   </div>
 
-  <!-- ==================== 视图 2：单语词组学习页 ==================== -->
+  <!-- ==================== 视图 2：词组学习页 ==================== -->
   <div id="studyView" class="page" hidden>
     <nav class="top-nav" aria-label="页面导航">
       <button type="button" id="backHomeBtn" class="back-btn">
@@ -90,12 +123,13 @@
           <line x1="19" y1="12" x2="5" y2="12"></line>
           <polyline points="12 19 5 12 12 5"></polyline>
         </svg>
-        <span>返回语言选择</span>
+        <span>返回首页</span>
       </button>
 
-      <div class="segmented lang-switcher" role="group" aria-label="快速切换语言">
+      <div class="segmented lang-switcher" role="group" aria-label="快速切换板块">
         <button type="button" id="switchEnBtn" class="seg-btn" data-switch-lang="en">英语</button>
         <button type="button" id="switchPtBtn" class="seg-btn" data-switch-lang="pt">葡语</button>
+        <button type="button" id="switchMarketBtn" class="seg-btn" data-switch-lang="market">超市实战</button>
       </div>
     </nav>
 
@@ -109,21 +143,17 @@
         <div class="metric-value">
           <span id="masteredCount">0</span><span id="metricTotal" class="metric-total">/500</span>
         </div>
-        <div class="metric-label">已掌握词组</div>
+        <div class="metric-label">已掌握词条</div>
       </div>
     </header>
 
     <section class="controls" aria-label="筛选与听读控制">
-      <div class="tier-row" aria-label="频率档位筛选">
-        <div class="segmented" id="tierGroup" role="group" aria-label="高频与场景切换">
-          <button type="button" class="seg-btn is-active" data-tier="all">全部 500</button>
-          <button type="button" class="seg-btn" data-tier="core">万能高频 250</button>
-          <button type="button" class="seg-btn" data-tier="scene">场景实用 250</button>
-        </div>
-        <span id="tierDesc" class="tier-desc">已按频率从高到低排序：第 1–10 组为万能高频，第 11–20 组为场景实用</span>
+      <div class="tier-row" aria-label="档位筛选">
+        <div class="segmented" id="tierGroup" role="group" aria-label="内容分层切换"></div>
+        <span id="tierDesc" class="tier-desc"></span>
       </div>
 
-      <div class="scene-tabs" id="sceneTabs" role="tablist" aria-label="生活场景筛选"></div>
+      <div class="scene-tabs" id="sceneTabs" role="tablist" aria-label="场景筛选"></div>
 
       <div class="toolbar">
         <div class="search-box">
@@ -151,11 +181,11 @@
             盲听模式
           </button>
 
-          <button type="button" id="quizToggle" class="toggle-btn" aria-pressed="false" title="只留中文和直译表达，练自己开口说">
+          <button type="button" id="quizToggle" class="toggle-btn" aria-pressed="false" title="遮挡外语，练自己脱口而出">
             口语自测
           </button>
 
-          <button type="button" id="autoplayBtn" class="toggle-btn" aria-pressed="false" title="按「词组 → 停顿跟读 → 例句 → 下一条」自动连播本组">
+          <button type="button" id="autoplayBtn" class="toggle-btn" aria-pressed="false" title="按「词条 → 停顿跟读 → 应答句 → 下一条」自动连播本组">
             连播本组
           </button>
 
@@ -168,7 +198,7 @@
       <div id="groupBar" class="group-bar" aria-label="分组切换" hidden></div>
 
       <div class="status-strip">
-        <span id="resultSummary">当前显示 0 个词组</span>
+        <span id="resultSummary">当前显示 0 个词条</span>
         <span id="voiceInfo" class="voice-info">语音就绪</span>
       </div>
     </section>
@@ -177,13 +207,13 @@
 
     <div id="pagerFooter" class="pager-footer" hidden>
       <button type="button" id="prevGroupBtn" class="pager-btn">← 上一组</button>
-      <span id="pagerInfo" class="pager-info">第 1 / 20 组</span>
+      <span id="pagerInfo" class="pager-info">第 1 / 1 组</span>
       <button type="button" id="nextGroupBtn" class="pager-btn">下一组 →</button>
     </div>
 
     <div id="emptyState" class="empty-state" hidden>
-      <p class="empty-title">没有匹配的词组</p>
-      <p class="empty-desc">试试清空搜索关键词，或切换回“全部词组”。</p>
+      <p class="empty-title">没有匹配的词条</p>
+      <p class="empty-desc">试试清空搜索关键词，或切换回“全部”。</p>
       <button type="button" id="resetFiltersBtn" class="ghost-btn">重置筛选</button>
     </div>
 
@@ -196,6 +226,7 @@
 
   <script src="data-en.js"></script>
   <script src="data-pt.js"></script>
+  <script src="data-market.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
