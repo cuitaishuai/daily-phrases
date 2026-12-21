@@ -87,7 +87,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡最常用的日常问候，快读时 tudo 尾音 u 轻弱，常直接回 Tudo ótimo 或 Tudo bem, e contigo?。",
       "tier": "core",
-      "rank": 1
+      "rank": 1,
+      "nativeZh": "嗨，若昂！一切都好吗？有几天没见你了。"
     },
     {
       "id": 21,
@@ -108,7 +109,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙日常聊天第一附和神词！听别人吐槽或感慨时回一句 Pois é 绝不出错。",
       "tier": "core",
-      "rank": 2
+      "rank": 2,
+      "nativeZh": "可不是嘛，房价涨得太厉害了。"
     },
     {
       "id": 32,
@@ -129,7 +131,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "纯正葡萄牙本土标志短语！和 talvez 意思相近，但在口语中用 se calhar 比 talvez 常见得多，而且后面直接用直陈式，比 talvez（常接虚拟式）更容易说对！",
       "tier": "core",
-      "rank": 3
+      "rank": 3,
+      "nativeZh": "说不定你最好带把伞。"
     },
     {
       "id": 55,
@@ -150,7 +153,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙人回应“对不起”时最本能的一句话，几乎人人每天都会说。",
       "tier": "core",
-      "rank": 4
+      "rank": 4,
+      "nativeZh": "——抱歉迟到了！——没关系，我也刚到。"
     },
     {
       "id": 148,
@@ -171,7 +175,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "干脆利落的肯定与赞同，比单说 sim 热情得多，快读时 que 轻弱连读，语气上扬更显爽快。",
       "tier": "core",
-      "rank": 5
+      "rank": 5,
+      "nativeZh": "能帮我搬一下这些箱子吗？——当然可以！"
     },
     {
       "id": 149,
@@ -192,7 +197,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "果断否定或打消对方顾虑时极高频，重音落在尾音 não 上，语气可随场景从温柔安抚到坚决否认。",
       "tier": "core",
-      "rank": 6
+      "rank": 6,
+      "nativeZh": "你生我的气了吗？——当然没有，别瞎想！"
     },
     {
       "id": 11,
@@ -213,7 +219,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "既可以礼貌回应别人请求（当然可以），也可以表语气笃定（绝对会）。",
       "tier": "core",
-      "rank": 7
+      "rank": 7,
+      "nativeZh": "放心吧！包在我身上。"
     },
     {
       "id": 9,
@@ -234,7 +241,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "几分钟或一两小时内见面说 Até já；隔几个小时（如上午约晚上）用 Até logo。",
       "tier": "core",
-      "rank": 8
+      "rank": 8,
+      "nativeZh": "我去拿一下外套，一会儿见！"
     },
     {
       "id": 107,
@@ -255,7 +263,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "用于当天几小时后再见面；若只需几分钟或半小时内再见，葡萄牙人更常说 até já。",
       "tier": "core",
-      "rank": 9
+      "rank": 9,
+      "nativeZh": "我现在去买东西，晚上吃饭时见！"
     },
     {
       "id": 108,
@@ -276,7 +285,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "下班放学最高频告别语，口语快读时 até 和 amanhã 之间常自然连读，尾音 ã 带明显鼻音。",
       "tier": "core",
-      "rank": 10
+      "rank": 10,
+      "nativeZh": "我已经关电脑了，准备走了。明天见！"
     },
     {
       "id": 12,
@@ -297,7 +307,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "是 Está tudo bem? 的极致口语简略版，读起来常连音像 “tá tudo?”，每天进店见熟人都听得到。",
       "tier": "core",
-      "rank": 11
+      "rank": 11,
+      "nativeZh": "嗨！怎么样，一切都好吧？"
     },
     {
       "id": 20,
@@ -318,7 +329,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙人提问前最爱加的语气软化词：Por acaso tem troco?（请问您有零钱吗？）。",
       "tier": "core",
-      "rank": 12
+      "rank": 12,
+      "nativeZh": "你碰巧知道药店几点关门吗？"
     },
     {
       "id": 22,
@@ -339,7 +351,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "上扬语调 A sério? = “真的假的？”；陈述语气 falar a sério = “说正经的”。",
       "tier": "core",
-      "rank": 13
+      "rank": 13,
+      "nativeZh": "真的假的？真不敢相信你中了那张票！"
     },
     {
       "id": 24,
@@ -360,7 +373,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "单说一个 Depende. 就是完整自然的回答，后面接条件时加介词 de。",
       "tier": "core",
-      "rank": 14
+      "rank": 14,
+      "nativeZh": "那得看明天的天气怎么样。"
     },
     {
       "id": 111,
@@ -381,7 +395,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡特色极浓的礼貌用语，让路、请进或点单都常用，对熟人用 tu 时可说 faz favor。",
       "tier": "core",
-      "rank": 15
+      "rank": 15,
+      "nativeZh": "请进，客厅已经准备好了。"
     },
     {
       "id": 112,
@@ -402,7 +417,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "坐公交、进房间或离席时必备礼貌语，口语中常连读成轻快的 com-licença，语气柔和。",
       "tier": "core",
-      "rank": 16
+      "rank": 16,
+      "nativeZh": "借过一下，我下一站要下车，能让我过去吗？"
     },
     {
       "id": 113,
@@ -423,7 +439,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡口语超爱在动词后加语气词 lá，让道歉听起来自然随和、不显生硬，对尊称说 desculpe lá。",
       "tier": "core",
-      "rank": 17
+      "rank": 17,
+      "nativeZh": "真不好意思，我完全忘了回你消息。"
     },
     {
       "id": 10,
@@ -444,7 +461,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "比 de nada 更地道、更有葡萄牙老派绅士/亲切礼貌感，回应感谢和道歉都百搭。",
       "tier": "core",
-      "rank": 18
+      "rank": 18,
+      "nativeZh": "哪里的话，不用谢！"
     },
     {
       "id": 115,
@@ -465,7 +483,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "日常礼貌回应感谢的标准欧葡表达，比 de nada 更客气得体，快读时 de 的元音几乎吞掉。",
       "tier": "core",
-      "rank": 19
+      "rank": 19,
+      "nativeZh": "非常感谢你帮我拿行李！——不客气！"
     },
     {
       "id": 65,
@@ -486,7 +505,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙人每天必说的高频表达！比 não quero 听起来柔和自然得多，主语是后面的事，人用 me/te/lhe。",
       "tier": "core",
-      "rank": 20
+      "rank": 20,
+      "nativeZh": "今天我一点都不想做饭。"
     },
     {
       "id": 66,
@@ -507,7 +527,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "晒太阳、吹海风、坐在咖啡馆里发呆时，葡萄牙人最爱感叹 Aqui está-se mesmo bem!。",
       "tier": "core",
-      "rank": 21
+      "rank": 21,
+      "nativeZh": "坐在这露天座晒晒太阳真是太舒服了。"
     },
     {
       "id": 1,
@@ -528,7 +549,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙人约完时间地点收尾时几乎必说 Fica combinado!（或者简说 Combinado!）。",
       "tier": "core",
-      "rank": 22
+      "rank": 22,
+      "nativeZh": "那就这么说定了，周六八点见。"
     },
     {
       "id": 106,
@@ -549,7 +571,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙人极高频的温暖道别语，比干巴巴说 adeus 亲切得多，对长辈可改用尊称 Fique bem。",
       "tier": "core",
-      "rank": 23
+      "rank": 23,
+      "nativeZh": "我现在去赶火车了。保重，么么哒！"
     },
     {
       "id": 174,
@@ -570,7 +593,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙人挂在嘴边的口头禅，既能回绝不懂的问题，也常插在句中表示大概估算或犹豫。",
       "tier": "core",
-      "rank": 24
+      "rank": 24,
+      "nativeZh": "他怎么没回消息？——谁知道呢，应该是在忙吧。"
     },
     {
       "id": 190,
@@ -591,7 +615,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "突然想到漏洞或叫停对话时的欧葡王牌口头禅，快读时 espera 开头 e 几乎不发，常听成 xpera lá。",
       "tier": "core",
-      "rank": 25
+      "rank": 25,
+      "nativeZh": "等一下！你不是说你今天要去看医生的吗？"
     },
     {
       "id": 191,
@@ -612,7 +637,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "表达惊讶、困惑或追问细节的高频反问，语调在尾音上扬，听起来既自然又有情绪张力。",
       "tier": "core",
-      "rank": 26
+      "rank": 26,
+      "nativeZh": "我昨天决定辞职了。——什么情况？发生什么事了？"
     },
     {
       "id": 177,
@@ -633,7 +659,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙人说话频率最高的确认口头禅，快读缩音极重，常听起来像 tás a ver? 或 tá-s-ver?。",
       "tier": "core",
-      "rank": 27
+      "rank": 27,
+      "nativeZh": "就在那家老面包店旁边，你知道吧？"
     },
     {
       "id": 153,
@@ -654,7 +681,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡日常超级爱用 mesmo 加强肯定，读起来 s 在 m 前常浊化成接近 zh 的柔和音。",
       "tier": "core",
-      "rank": 28
+      "rank": 28,
+      "nativeZh": "你的意思是问题出在缺乏条理上？——就是这样！"
     },
     {
       "id": 19,
@@ -675,7 +703,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "完全赞同别人观点时说 Faz todo o sentido!（太有道理了！）。",
       "tier": "core",
-      "rank": 29
+      "rank": 29,
+      "nativeZh": "是的，这完全说得通。"
     },
     {
       "id": 87,
@@ -696,7 +725,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "简短反驳神句 Nada a ver! = “完全不是那回事 / 毫不相干”。",
       "tier": "core",
-      "rank": 30
+      "rank": 30,
+      "nativeZh": "这跟我们说好的完全不是一回事。"
     },
     {
       "id": 71,
@@ -717,7 +747,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "纯正欧洲葡语必学介词短语！日常指路说“在……旁边”几乎全用 ao pé de（比 perto de / ao lado de 更生活化）。",
       "tier": "core",
-      "rank": 31
+      "rank": 31,
+      "nativeZh": "面包店就在我家旁边。"
     },
     {
       "id": 53,
@@ -738,7 +769,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡超高频语法短语！estar a 指“此刻正在”，andar a 指“近来这段时间一直在”。",
       "tier": "core",
-      "rank": 32
+      "rank": 32,
+      "nativeZh": "我学葡萄牙语已经六个月了。"
     },
     {
       "id": 41,
@@ -759,7 +791,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "后面直接接动词原形（acabar por + infinitivo），讲故事叙事必用结构！",
       "tier": "core",
-      "rank": 33
+      "rank": 33,
+      "nativeZh": "我们本来打算去看电影的，但最后还是待在家里了。"
     },
     {
       "id": 40,
@@ -780,7 +813,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "否定式 Não vale a pena 超级常用，劝人“没必要/别费那劲了”。",
       "tier": "core",
-      "rank": 34
+      "rank": 34,
+      "nativeZh": "队排得很长，但真的非常值得。"
     },
     {
       "id": 33,
@@ -801,7 +835,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "聊天做解释、算时间、总结前文时的极高频逻辑连接词。",
       "tier": "core",
-      "rank": 35
+      "rank": 35,
+      "nativeZh": "航班是七点的，也就是说，我们得四点起床。"
     },
     {
       "id": 34,
@@ -822,7 +857,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "对应英文 I mean，讲话卡壳或临时改口补充说明时非常自然。",
       "tier": "core",
-      "rank": 36
+      "rank": 36,
+      "nativeZh": "我八点到……我是说，也许八点半。"
     },
     {
       "id": 25,
@@ -843,7 +879,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "注意连读和重音，安慰自己或谈底线条件时高频使用。",
       "tier": "core",
-      "rank": 37
+      "rank": 37,
+      "nativeZh": "至少散步的时候没下雨。"
     },
     {
       "id": 185,
@@ -864,7 +901,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙日常高频神词！用来顺嘴托人办事、补问一句或顺势切入新话题，极其自然好用。",
       "tier": "core",
-      "rank": 38
+      "rank": 38,
+      "nativeZh": "顺便问一下，你知道这条街上的药店几点关门吗？"
     },
     {
       "id": 172,
@@ -885,7 +923,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙本土极具灵魂的口头禅！带点“我就说嘛/无奈摊手”的语气，快读时常连成一气呵成的 lá-tá。",
       "tier": "core",
-      "rank": 39
+      "rank": 39,
+      "nativeZh": "忘带伞了？你看吧，我早就提醒过你了！"
     },
     {
       "id": 173,
@@ -906,7 +945,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "表达释然接受或无奈认命的高频短语，常与葡萄牙万能收尾词 pronto 连用成 pronto, é o que é。",
       "tier": "core",
-      "rank": 40
+      "rank": 40,
+      "nativeZh": "物价又涨了，不过算了，就这样吧。"
     },
     {
       "id": 150,
@@ -927,7 +967,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡表达由衷认同的王牌句，口语里 toda a 连读自然合并成一个流畅的 a 音，节奏明快。",
       "tier": "core",
-      "rank": 41
+      "rank": 41,
+      "nativeZh": "仔细想想，你说得完全对：我们本该早点出门的。"
     },
     {
       "id": 154,
@@ -948,7 +989,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙人表态赞同的极简高频表达，加 muito 变成 acho muito bem，既简短又真诚。",
       "tier": "core",
-      "rank": 42
+      "rank": 42,
+      "nativeZh": "你打算休几天假休息一下？我觉得挺好！"
     },
     {
       "id": 156,
@@ -969,7 +1011,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "委婉反对或表达怀疑的首选欧葡表达！否定词 não 触发代词前置，必须说 não me parece。",
       "tier": "core",
-      "rank": 43
+      "rank": 43,
+      "nativeZh": "你今天能把所有事做完吗？——老实说，我觉得悬。"
     },
     {
       "id": 158,
@@ -990,7 +1033,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡极其常用的缓冲表达，用来委婉拒绝、提出异议或小心提醒，口语中 se 常缩读成轻短的 s。",
       "tier": "core",
-      "rank": 44
+      "rank": 44,
+      "nativeZh": "我不知道现在是不是问他这件事的最佳时机。"
     },
     {
       "id": 192,
@@ -1011,7 +1055,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "最典型的欧洲葡萄牙语疑问结构 o que é que，快读连成一团接近 oquéquachas，一定要熟悉听力连读。",
       "tier": "core",
-      "rank": 45
+      "rank": 45,
+      "nativeZh": "我在想把客厅刷成浅蓝色，你觉得怎么样？"
     },
     {
       "id": 193,
@@ -1032,7 +1077,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "放在陈述句尾拉拢共鸣的经典反问，比直译 não pensas assim 更自然地道，尊称可说 não acha?。",
       "tier": "core",
-      "rank": 46
+      "rank": 46,
+      "nativeZh": "屋里有点冷，你不觉得吗？"
     },
     {
       "id": 54,
@@ -1053,7 +1099,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "记住双重否定 Não deixes de + 动词 = “千万一定要/别错过”。",
       "tier": "core",
-      "rank": 47
+      "rank": 47,
+      "nativeZh": "我下午四点以后就不喝咖啡了。"
     },
     {
       "id": 39,
@@ -1074,7 +1121,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "对应英文 take care of，葡萄牙人说“这事我来办”最常脱口而出 Eu trato disso!。",
       "tier": "core",
-      "rank": 48
+      "rank": 48,
+      "nativeZh": "别管了，酒店预订我来搞定。"
     },
     {
       "id": 98,
@@ -1095,7 +1143,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "对应英文 for now / so far，生活和职场汇报进度每天都用得上。",
       "tier": "core",
-      "rank": 49
+      "rank": 49,
+      "nativeZh": "眼下我们不需要改动任何东西。"
     },
     {
       "id": 163,
@@ -1116,7 +1165,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "日常铺垫真实想法或纠正表面印象的高频过渡语，比 na realidade 更轻巧顺口。",
       "tier": "core",
-      "rank": 50
+      "rank": 50,
+      "nativeZh": "其实，我从来就不太喜欢吃辣的。"
     },
     {
       "id": 29,
@@ -1137,7 +1187,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "用来强烈推荐某家店、某部片子或强烈赞同对方时极顺口。",
       "tier": "core",
-      "rank": 51
+      "rank": 51,
+      "nativeZh": "这无疑是这一带最好吃的葡式蛋挞。"
     },
     {
       "id": 28,
@@ -1158,7 +1209,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙人留有余地的最爱口头禅，避免把话说死。",
       "tier": "core",
-      "rank": 52
+      "rank": 52,
+      "nativeZh": "不出意外的话，我大概六点左右到家。"
     },
     {
       "id": 37,
@@ -1179,7 +1231,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙文化灵魂词！指资源有限时靠聪明劲儿随机应变解决难题。",
       "tier": "core",
-      "rank": 53
+      "rank": 53,
+      "nativeZh": "别为我担心，我自己能应付得来。"
     },
     {
       "id": 58,
@@ -1200,7 +1253,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙街头听见率极高的褒义词！夸小孩可爱、店铺好看、点子有趣全都能用 giro / gira。",
       "tier": "core",
-      "rank": 54
+      "rank": 54,
+      "nativeZh": "瞧这家小餐厅多可爱啊！"
     },
     {
       "id": 60,
@@ -1221,7 +1275,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙版“cool / awesome”（巴葡用 legal，葡萄牙本土一律用 fixe，发音近似“菲什”）。",
       "tier": "core",
-      "rank": 55
+      "rank": 55,
+      "nativeZh": "你要去日本旅游？太酷了！"
     },
     {
       "id": 59,
@@ -1242,7 +1297,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "纯正葡萄牙日常吐槽高频词，遇到排队、冗长会议、下雨没法出门时脱口而出 Que seca!。",
       "tier": "core",
-      "rank": 56
+      "rank": 56,
+      "nativeZh": "排了两个小时队真是无聊透顶。"
     },
     {
       "id": 68,
@@ -1263,7 +1319,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "听到坏消息或朋友爽约时的本能礼貌回应，很温暖自然。",
       "tier": "core",
-      "rank": 57
+      "rank": 57,
+      "nativeZh": "你周六不能来吗？太可惜了！"
     },
     {
       "id": 263,
@@ -1284,7 +1341,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙日常高频吐槽金句，语气文明又自然；ch 发 sh 音，尾音 e 弱化到几乎消失。",
       "tier": "core",
-      "rank": 58
+      "rank": 58,
+      "nativeZh": "我们刚一出门就下起雨来——真是扫兴！"
     },
     {
       "id": 110,
@@ -1305,7 +1363,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "在葡萄牙餐厅、公司茶水间看到别人吃饭都要说一句，注意欧葡 apetite 尾音 e 轻到几乎听不见。",
       "tier": "core",
-      "rank": 59
+      "rank": 59,
+      "nativeZh": "菜都上齐了。祝你好胃口！"
     },
     {
       "id": 109,
@@ -1326,7 +1385,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "周五告别必说，欧葡口语中 de 的 e 几乎不发音，fim de semana 听起来非常紧凑连贯。",
       "tier": "core",
-      "rank": 60
+      "rank": 60,
+      "nativeZh": "谢谢你这周的帮忙！周末愉快！"
     },
     {
       "id": 3,
@@ -1347,7 +1407,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙日常最高频约人短语之一，既可以指打个简短电话，也常指发微信/WhatsApp。",
       "tier": "core",
-      "rank": 61
+      "rank": 61,
+      "nativeZh": "你到车站的时候，给我打个电话。"
     },
     {
       "id": 4,
@@ -1368,7 +1429,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "纯正欧洲葡语特色高频表达！后面跟人称时注意搭配 contigo / comigo / com ele。",
       "tier": "core",
-      "rank": 62
+      "rank": 62,
+      "nativeZh": "过十分钟我去咖啡馆找你。"
     },
     {
       "id": 5,
@@ -1389,7 +1451,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "强调“去一下很快就回来”的轻松感，口语里也可以说 dar um saltinho。",
       "tier": "core",
-      "rank": 63
+      "rank": 63,
+      "nativeZh": "我去一趟超市，马上就回来。"
     },
     {
       "id": 8,
@@ -1410,7 +1473,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "passar por 既能表“顺路去某地”，也能表“经历某个阶段”。",
       "tier": "core",
-      "rank": 64
+      "rank": 64,
+      "nativeZh": "下午我顺路去你办公室把钥匙放下。"
     },
     {
       "id": 18,
@@ -1431,7 +1495,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "反身动词 ver-se 在第一人称复数连写时省去 s：vemos + nos = vemo-nos。",
       "tier": "core",
-      "rank": 65
+      "rank": 65,
+      "nativeZh": "我现在得走了，晚上见！"
     },
     {
       "id": 79,
@@ -1452,7 +1517,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "牢记欧葡进行时标配结构：estar a + 动词原形（不是巴葡的 estou chegando）。",
       "tier": "core",
-      "rank": 66
+      "rank": 66,
+      "nativeZh": "我马上就到了，就等两分钟！"
     },
     {
       "id": 75,
@@ -1473,7 +1539,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "告别离场时说 Vou-me embora（我得先走了），是最地道的说法。",
       "tier": "core",
-      "rank": 67
+      "rank": 67,
+      "nativeZh": "时间不早了，我得走了。"
     },
     {
       "id": 72,
@@ -1494,7 +1561,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "衍生高频副词 à pressa = “匆匆忙忙地”，如 comer à pressa（匆忙扒两口饭）。",
       "tier": "core",
-      "rank": 68
+      "rank": 68,
+      "nativeZh": "抱歉，我现在有点赶时间。"
     },
     {
       "id": 73,
@@ -1515,7 +1583,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "对应英文的 run out of！没电、没钱、没时间、没话说了（ficar sem palavras）全用它。",
       "tier": "core",
-      "rank": 69
+      "rank": 69,
+      "nativeZh": "我半路上手机没电了。"
     },
     {
       "id": 74,
@@ -1536,7 +1605,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "饭后遛弯、周末短途兜风、逛街随便转转都可以说 dar uma volta（或 dar uma voltinha）。",
       "tier": "core",
-      "rank": 70
+      "rank": 70,
+      "nativeZh": "今天天气这么好，想不想出去逛逛？"
     },
     {
       "id": 38,
@@ -1557,7 +1627,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "也可以说 dar um jeitinho，指顺手修修补补、收拾屋子或通融一下。",
       "tier": "core",
-      "rank": 71
+      "rank": 71,
+      "nativeZh": "你能帮我修一下这扇有点卡住的门吗？"
     },
     {
       "id": 42,
@@ -1578,7 +1649,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "口语里加指小词 dar uma mãozinha 听起来特别亲切客气。",
       "tier": "core",
-      "rank": 72
+      "rank": 72,
+      "nativeZh": "你能帮我搭把手拎一下这些东西吗？"
     },
     {
       "id": 49,
@@ -1599,7 +1671,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "既可以指缺某样实用物品，也可以温情地说 Fazes cá falta（你不在大家觉得少了点什么）。",
       "tier": "core",
-      "rank": 73
+      "rank": 73,
+      "nativeZh": "这场雨真是太及时了。"
     },
     {
       "id": 50,
@@ -1620,7 +1693,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "反义是 dar errado（搞砸了/没成），对应英文的 work out。",
       "tier": "core",
-      "rank": 74
+      "rank": 74,
+      "nativeZh": "希望你的新项目一切顺利。"
     },
     {
       "id": 92,
@@ -1641,7 +1715,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "注意人称代词放中间：estar à tua espera（在等你）、à minha espera（在等我）。",
       "tier": "core",
-      "rank": 75
+      "rank": 75,
+      "nativeZh": "我还在等客户的回复。"
     },
     {
       "id": 90,
@@ -1662,7 +1737,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "não contar com 还可以表示“没预料到、出乎意料”。",
       "tier": "core",
-      "rank": 76
+      "rank": 76,
+      "nativeZh": "你可以放心交给我，我会帮你准备演示文稿的。"
     },
     {
       "id": 91,
@@ -1683,7 +1759,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "比单独用 saber 更强调“后来才获知、搞清楚了某件事”。",
       "tier": "core",
-      "rank": 77
+      "rank": 77,
+      "nativeZh": "我今天早上才知道这个变动的。"
     },
     {
       "id": 134,
@@ -1704,7 +1781,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡进行时标配 estar a + 动词原形，快读时 estou a 常缩读成 tou a，绝不说巴葡的 estou brincando。",
       "tier": "core",
-      "rank": 78
+      "rank": 78,
+      "nativeZh": "别急，我开玩笑的！我怎么可能忘了你的生日呢。"
     },
     {
       "id": 262,
@@ -1725,7 +1803,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡必用 estar a + 原形（非动名词）；口语 estás 常缩读 tás。",
       "tier": "core",
-      "rank": 79
+      "rank": 79,
+      "nativeZh": "航班真的取消了？你逗我呢吧！"
     },
     {
       "id": 35,
@@ -1746,7 +1825,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "注意性数配合：男生说 para ser sincero，女生说 para ser sincera。",
       "tier": "core",
-      "rank": 80
+      "rank": 80,
+      "nativeZh": "老实说，我觉得这家餐厅没什么特别的。"
     },
     {
       "id": 36,
@@ -1767,7 +1847,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "委婉否定（对应英文 Not really），回答“累吗/难吗/贵吗”时比直接说 Não 礼貌柔和得多。",
       "tier": "core",
-      "rank": 81
+      "rank": 81,
+      "nativeZh": "——你累了吗？——倒也没有，睡得还挺好的。"
     },
     {
       "id": 26,
@@ -1788,7 +1869,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "对应英文的 deep down / at the end of the day，聊人聊事都特别自然。",
       "tier": "core",
-      "rank": 82
+      "rank": 82,
+      "nativeZh": "说到底，他人很好，只是看起来严肃罢了。"
     },
     {
       "id": 23,
@@ -1809,7 +1891,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "口语里单用 Afinal 也很高频，表示“原来如此/结果竟然”（如 Afinal ele veio! 原来他来了！）。",
       "tier": "core",
-      "rank": 83
+      "rank": 83,
+      "nativeZh": "说到底，我们是来这儿开心的。"
     },
     {
       "id": 27,
@@ -1830,7 +1913,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "不需要非得成对先说 por um lado，直接用 por outro lado 引出转折很流畅。",
       "tier": "core",
-      "rank": 84
+      "rank": 84,
+      "nativeZh": "离市中心是远了点，但另一方面这里特别安静。"
     },
     {
       "id": 30,
@@ -1851,7 +1935,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "表达矛盾心情或两个并存的特点时非常好用。",
       "tier": "core",
-      "rank": 85
+      "rank": 85,
+      "nativeZh": "我想搬家，但同时又很喜欢这个街区。"
     },
     {
       "id": 31,
@@ -1872,7 +1957,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "对应英文 Speaking of which；后面接具体名词时说 por falar em + 名词。",
       "tier": "core",
-      "rank": 86
+      "rank": 86,
+      "nativeZh": "说起来，你订好餐厅了吗？"
     },
     {
       "id": 152,
@@ -1893,7 +1979,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙本土极具辨识度的附和口头禅，常扩展说 Ora nem mais!，听感干脆且充满共鸣。",
       "tier": "core",
-      "rank": 87
+      "rank": 87,
+      "nativeZh": "里斯本的生活成本高得离谱。——可不是嘛！"
     },
     {
       "id": 168,
@@ -1914,7 +2001,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙人对话中最具活力的提醒与转折口头禅，常带出出人意料的补充或善意提醒，对长辈说 Olhe que。",
       "tier": "core",
-      "rank": 88
+      "rank": 88,
+      "nativeZh": "注意了，晚上会变凉，带件外套！"
     },
     {
       "id": 169,
@@ -1935,7 +2023,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "委婉反驳的金句！比直接说 estás errado（你错了）柔和得多，语气里自带“听我细说”的过渡感。",
       "tier": "core",
-      "rank": 89
+      "rank": 89,
+      "nativeZh": "你说自学很容易，其实没那么简单。"
     },
     {
       "id": 171,
@@ -1956,7 +2045,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "高频归纳句型，最常搭配 hábito（习惯）、tempo（时间）、gosto（品味）或 princípio（原则）。",
       "tier": "core",
-      "rank": 90
+      "rank": 90,
+      "nativeZh": "刚开始是挺难的，但习惯了就好了。"
     },
     {
       "id": 102,
@@ -1977,7 +2067,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "熟人之间超地道开场白，口语里 como é que é 连读吞音极快，听起来接近 coméquié。",
       "tier": "core",
-      "rank": 91
+      "rank": 91,
+      "nativeZh": "那怎么样？你今晚还出门吗？"
     },
     {
       "id": 103,
@@ -1998,7 +2089,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "偶遇老友必备感叹句，há 表示经过的时间，快读时 quanto 的 o 常弱化成轻短的 u 音。",
       "tier": "core",
-      "rank": 92
+      "rank": 92,
+      "nativeZh": "快看这是谁！好久不见！最近过得怎么样？"
     },
     {
       "id": 104,
@@ -2019,7 +2111,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "比直译开心自然得多，注意欧葡习惯把代词 te 后置连写为 ver-te，对长辈可换成 ver-vos 或 vê-lo。",
       "tier": "core",
-      "rank": 93
+      "rank": 93,
+      "nativeZh": "见到你真开心！我都不知道你也会来派对。"
     },
     {
       "id": 145,
@@ -2040,7 +2133,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "初次见面介绍必用，欧葡读 prazer 词尾 r 轻卷或弱化，回应常配 O prazer é meu。",
       "tier": "core",
-      "rank": 94
+      "rank": 94,
+      "nativeZh": "你好，我是米格尔。——幸会，久仰大名！"
     },
     {
       "id": 114,
@@ -2061,7 +2155,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "imenso 是葡萄牙日常极高频的“非常”，用 peço imensa desculpa 比 muito desculpa 地道且诚恳得多。",
       "tier": "core",
-      "rank": 95
+      "rank": 95,
+      "nativeZh": "实在抱歉弄错了，我马上去改文件。"
     },
     {
       "id": 116,
@@ -2082,7 +2177,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "兼具温暖与礼貌的欧葡高频感谢语，既适合朋友发消息，也适合职场邮件和日常交谈。",
       "tier": "core",
-      "rank": 96
+      "rank": 96,
+      "nativeZh": "太感谢你在开会前提醒我了。"
     },
     {
       "id": 63,
@@ -2103,7 +2199,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "平时劝人放轻松可以直接说 Tem calma! 或单说 Calma!。",
       "tier": "core",
-      "rank": 97
+      "rank": 97,
+      "nativeZh": "别急，我们还有很多时间！"
     },
     {
       "id": 56,
@@ -2124,7 +2221,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "男生用 farto，女生用 farta；对应英文的 fed up with。",
       "tier": "core",
-      "rank": 98
+      "rank": 98,
+      "nativeZh": "我受够了每天早上堵车。"
     },
     {
       "id": 57,
@@ -2145,7 +2243,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "saudade 是葡语最经典的文化词，口语中多用复数 ter saudades de。",
       "tier": "core",
-      "rank": 99
+      "rank": 99,
+      "nativeZh": "我好想念妈妈做的菜。"
     },
     {
       "id": 61,
@@ -2166,7 +2265,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "比 zangado 更日常柔和，涵盖轻微不爽、失望、郁闷和生闷气。",
       "tier": "core",
-      "rank": 100
+      "rank": 100,
+      "nativeZh": "别生气嘛，我不是故意的。"
     },
     {
       "id": 67,
@@ -2187,7 +2287,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "特别微妙地道的欧葡表达！不只是“搞混”，更多用来表达“心里觉得别扭、难以理解或不太适应”。",
       "tier": "core",
-      "rank": 101
+      "rank": 101,
+      "nativeZh": "下午六点吃晚饭让我觉得有点别扭。"
     },
     {
       "id": 69,
@@ -2208,7 +2309,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "让别人彻底放心的暖心句，女生用 descansada，敬语用 Fique descansado。",
       "tier": "core",
-      "rank": 102
+      "rank": 102,
+      "nativeZh": "放心吧，我走的时候会锁门的。"
     },
     {
       "id": 249,
@@ -2229,7 +2331,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "高频感叹语，常加 ai 增强情绪；que alívio 连读弱化并入 a。",
       "tier": "core",
-      "rank": 103
+      "rank": 103,
+      "nativeZh": "找到家门钥匙了吗？哎呀，总算松了口气！"
     },
     {
       "id": 254,
@@ -2250,7 +2353,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "纯正欧葡安慰语，来自 ralar-se；否定句代词前置，r 发喉擦音。",
       "tier": "core",
-      "rank": 104
+      "rank": 104,
+      "nativeZh": "别为这事操心了，明天我们一下子就能解决。"
     },
     {
       "id": 255,
@@ -2271,7 +2375,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "简短温暖的安慰语，常配 vais ver que；isso 尾 o 弱读为 u。",
       "tier": "core",
-      "rank": 105
+      "rank": 105,
+      "nativeZh": "放宽心，现在是有点难熬，但总会过去的。"
     },
     {
       "id": 323,
@@ -2292,7 +2397,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "指自家时 casa 前不加冠词，固定说 sair de casa，不用 da。",
       "tier": "core",
-      "rank": 106
+      "rank": 106,
+      "nativeZh": "我马上就出门了，十五分钟后到你那儿。"
     },
     {
       "id": 324,
@@ -2313,7 +2419,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "口语中 para 常弱化连读成 p'ra，书面仍须规范写作 para。",
       "tier": "core",
-      "rank": 107
+      "rank": 107,
+      "nativeZh": "时间不早了，我要回家了。"
     },
     {
       "id": 325,
@@ -2334,7 +2441,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "指自家不加冠词，常与 sair de / voltar para 联用。",
       "tier": "core",
-      "rank": 108
+      "rank": 108,
+      "nativeZh": "今天实在没精神，我就待在家里看部剧吧。"
     },
     {
       "id": 321,
@@ -2355,7 +2463,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡“准时”固定说 a horas（复数无冠词），别误说 na hora。",
       "tier": "core",
-      "rank": 109
+      "rank": 109,
+      "nativeZh": "我早早就出门了，好确保能准时到。"
     },
     {
       "id": 322,
@@ -2376,7 +2485,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "atrasado 随主语变性数（女 atrasada），口语常吞弱元音。",
       "tier": "core",
-      "rank": 110
+      "rank": 110,
+      "nativeZh": "抱歉，我迟到了，因为火车坏了。"
     },
     {
       "id": 313,
@@ -2397,7 +2507,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "步行固定用介词 a（ir a pé），注意区别于坐车用 de。",
       "tier": "core",
-      "rank": 111
+      "rank": 111,
+      "nativeZh": "车站挺近的，我宁愿走路过去。"
     },
     {
       "id": 294,
@@ -2418,7 +2529,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡固定说 casa de banho，绝非 banheiro，de 极弱化。",
       "tier": "core",
-      "rank": 112
+      "rank": 112,
+      "nativeZh": "等我一秒钟，我去一下洗手间。"
     },
     {
       "id": 80,
@@ -2439,7 +2551,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙本土把早餐叫 pequeno-almoço（直译“小午餐”），不用巴西的 café da manhã。",
       "tier": "core",
-      "rank": 113
+      "rank": 113,
+      "nativeZh": "我喜欢在拐角的糕点店吃早餐。"
     },
     {
       "id": 78,
@@ -2460,7 +2573,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "fazer compras 泛指逛街购物；加定冠词 fazer as compras 通常指去超市买菜囤日用品。",
       "tier": "core",
-      "rank": 114
+      "rank": 114,
+      "nativeZh": "周六早上我通常去采购一周的日用品。"
     },
     {
       "id": 197,
@@ -2481,7 +2595,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "肯定祈使句代词后置作 despacha-te，欧葡口语常把非重读的 e 弱化到几乎听不见。",
       "tier": "core",
-      "rank": 115
+      "rank": 115,
+      "nativeZh": "快点，不然我们要赶不上八点的火车了！"
     },
     {
       "id": 198,
@@ -2502,7 +2617,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "地道欧葡口语，常配 lá me safei 表勉强过关，代词随引导词前置。",
       "tier": "core",
-      "rank": 116
+      "rank": 116,
+      "nativeZh": "我没怎么复习，但考试还是勉强过关了。"
     },
     {
       "id": 196,
@@ -2523,7 +2639,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡高频用 arranjar 表设法，后接 de + 原形；de 常弱读吞音。",
       "tier": "core",
-      "rank": 117
+      "rank": 117,
+      "nativeZh": "别担心，我会想办法去找你的。"
     },
     {
       "id": 45,
@@ -2544,7 +2661,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "出门旅行让人照看猫狗、去洗手间让人帮忙看包，都用 tomar conta de。",
       "tier": "core",
-      "rank": 118
+      "rank": 118,
+      "nativeZh": "周末能帮我照顾一下我的猫吗？"
     },
     {
       "id": 14,
@@ -2565,7 +2683,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "在葡萄牙 marcar 可以“约一切”：marcar jantar（约饭）、marcar consulta（预约看医生）。",
       "tier": "core",
-      "rank": 119
+      "rank": 119,
+      "nativeZh": "这周我们得约着喝杯咖啡！"
     },
     {
       "id": 17,
@@ -2586,7 +2705,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "接待客人进门说 Fica à vontade（熟人）或 Esteja à vontade（礼貌）。",
       "tier": "core",
-      "rank": 120
+      "rank": 120,
+      "nativeZh": "进来，快进来！别拘束。"
     },
     {
       "id": 381,
@@ -2607,7 +2727,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "点单用过去未完成时 queria 比 quero 礼貌得多，是葡萄牙咖啡馆最高频开场白。",
       "tier": "core",
-      "rank": 121
+      "rank": 121,
+      "nativeZh": "你好，请给我来一杯咖啡。"
     },
     {
       "id": 418,
@@ -2628,7 +2749,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "在葡萄牙消费天天会听到这句，语速极快常听成 quer cont'buint，没有税号回 Não, obrigado。",
       "tier": "core",
-      "rank": 122
+      "rank": 122,
+      "nativeZh": "发票上需要填税号吗？"
     },
     {
       "id": 6,
@@ -2649,7 +2771,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "反义是 dar-se mal com（处不来），对应英文的 get along with。",
       "tier": "core",
-      "rank": 123
+      "rank": 123,
+      "nativeZh": "我和室友相处得非常好。"
     },
     {
       "id": 7,
@@ -2670,7 +2793,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡语里委婉拒绝或提意见前，常垫一句 Não leves a mal, mas...（别介意，不过……）。",
       "tier": "core",
-      "rank": 124
+      "rank": 124,
+      "nativeZh": "别往心里去，但我今天真的太累了。"
     },
     {
       "id": 13,
@@ -2691,7 +2815,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "家人朋友叮嘱“到了报个平安、保持联系”，用 dá notícias 最暖心地道。",
       "tier": "core",
-      "rank": 125
+      "rank": 125,
+      "nativeZh": "到了里斯本记得报个平安！"
     },
     {
       "id": 16,
@@ -2712,7 +2837,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "搭配间接宾语代词 me / te / lhe，表达“陪我/陪你/陪他”。",
       "tier": "core",
-      "rank": 126
+      "rank": 126,
+      "nativeZh": "如果你想的话，我陪你一起去。"
     },
     {
       "id": 2,
@@ -2733,7 +2859,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "对应英文的 catch up，字面是“把聊天更新到最新一天”，非常地道。",
       "tier": "core",
-      "rank": 127
+      "rank": 127,
+      "nativeZh": "我们得找时间聚聚，好好叙叙旧。"
     },
     {
       "id": 119,
@@ -2754,7 +2881,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "朋友休假、出游或周末放松时最自然的祝福，日常也常简短只说 Aproveita!。",
       "tier": "core",
-      "rank": 128
+      "rank": 128,
+      "nativeZh": "你要去阿尔加维玩一周？好好享受吧！"
     },
     {
       "id": 120,
@@ -2775,7 +2903,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "肯定命令式用欧葡标准 enclisis 写成 diverte-te，注意词尾 e 弱化，快读时尾音很短促。",
       "tier": "core",
-      "rank": 129
+      "rank": 129,
+      "nativeZh": "你要去大剧院看演唱会？祝你玩得开心！"
     },
     {
       "id": 121,
@@ -2796,7 +2925,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "挂电话或分别时托人问候的标配，对象是女性或亲密家人时常换成 manda um beijinho a。",
       "tier": "core",
-      "rank": 130
+      "rank": 130,
+      "nativeZh": "跟弟弟说话时替我向他问好！"
     },
     {
       "id": 122,
@@ -2817,7 +2947,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙社交核心活动，不一定指烈酒，也可以是一杯生啤 imperial、葡萄酒或无酒精饮品。",
       "tier": "core",
-      "rank": 131
+      "rank": 131,
+      "nativeZh": "下班后想一起去喝一杯吗？"
     },
     {
       "id": 126,
@@ -2838,7 +2969,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡常用 por cá 表示“来我这边”，口语随性热情，比正式发出邀请更轻松无压力。",
       "tier": "core",
-      "rank": 132
+      "rank": 132,
+      "nativeZh": "什么时候路过科英布拉，记得来找我玩！"
     },
     {
       "id": 135,
@@ -2859,7 +2991,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "极具欧洲葡萄牙语特色的日常高频词，表示开涮或“你逗我呢吧”，在葡萄牙完全是中性口语词。",
       "tier": "core",
-      "rank": 133
+      "rank": 133,
+      "nativeZh": "你是在逗我，还是真跟老板这么说了？"
     },
     {
       "id": 140,
@@ -2880,7 +3013,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙本土标志性口语，既能夸人随和靠谱，也能形容聚会或场地氛围轻松舒服。",
       "tier": "core",
-      "rank": 134
+      "rank": 134,
+      "nativeZh": "放心来吧，我朋友们人都特别好相处。"
     },
     {
       "id": 144,
@@ -2901,7 +3035,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "um bocado 是葡萄牙人表示“一点儿/一会儿”的王牌高频词，比 um pouco 更有本土烟火气。",
       "tier": "core",
-      "rank": 135
+      "rank": 135,
+      "nativeZh": "桥上堵得水泄不通，我可能会晚到一会儿。"
     },
     {
       "id": 151,
@@ -2922,7 +3057,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "比简单说 concordo 更有分量，日常讨论和职场会议都适用，后面接人常用 com + 宾格代词。",
       "tier": "core",
-      "rank": 136
+      "rank": 136,
+      "nativeZh": "我完全同意你的看法，我们需要改变策略。"
     },
     {
       "id": 155,
@@ -2943,7 +3079,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡常用 nada 放在动词后强化否定，相当于“压根不/完全不”，比 absolutamente não 更口语。",
       "tier": "core",
-      "rank": 137
+      "rank": 137,
+      "nativeZh": "抱歉，我完全不同意这项措施。"
     },
     {
       "id": 157,
@@ -2964,7 +3101,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "礼貌泼冷水或表达怀疑的绝佳句型，欧葡保留定冠词 as，比直说 não acredito 委婉得体。",
       "tier": "core",
-      "rank": 138
+      "rank": 138,
+      "nativeZh": "他们承诺明天交货，但我对此表示怀疑。"
     },
     {
       "id": 160,
@@ -2985,7 +3123,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "总结转折高频过渡词，欧葡口语里 apesar de 连读流畅，de 的元音弱化近乎消失。",
       "tier": "core",
-      "rank": 139
+      "rank": 139,
+      "nativeZh": "整个周末都在下雨，但尽管如此我们还是玩得很开心。"
     },
     {
       "id": 161,
@@ -3006,7 +3145,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "比 contudo、todavia 更贴近葡萄牙日常对话的转折过渡词，常放句中或句首。",
       "tier": "core",
-      "rank": 140
+      "rank": 140,
+      "nativeZh": "门票虽然很贵，但我还是决定去看演唱会。"
     },
     {
       "id": 162,
@@ -3027,7 +3167,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "纠正误解或强烈反转观点时极常用，欧葡 pelo 里的 e 轻短弱化，常连读成快速的 plo contrário。",
       "tier": "core",
-      "rank": 141
+      "rank": 141,
+      "nativeZh": "你觉得无聊了吗？——恰恰相反，我特别喜欢这次谈话！"
     },
     {
       "id": 175,
@@ -3048,7 +3189,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "超纯正欧葡反问式否定！没有 não 却靠 lá 表达强烈否定“鬼才知道”，语气生动接地气。",
       "tier": "core",
-      "rank": 142
+      "rank": 142,
+      "nativeZh": "你把车钥匙放哪儿了？——我哪知道啊！"
     },
     {
       "id": 176,
@@ -3069,7 +3211,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "讲八卦或趣事时抓人注意力的开场与强调语，加了 lá 之后语调更俏皮，极具葡萄牙市井感。",
       "tier": "core",
-      "rank": 143
+      "rank": 143,
+      "nativeZh": "你猜我今天在超市碰到谁了！"
     },
     {
       "id": 178,
@@ -3090,7 +3233,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡表达“听懂/明白”首选动词 perceber（很少像巴葡那样频繁用 entender），口语语速极快。",
       "tier": "core",
-      "rank": 144
+      "rank": 144,
+      "nativeZh": "倒也不是不好，就是少了点个人特色，你懂我的意思吧？"
     },
     {
       "id": 180,
@@ -3111,7 +3255,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡极常用的委婉含蓄过渡词，常用来轻描淡写地说出吐槽或不太好听的实话。",
       "tier": "core",
-      "rank": 145
+      "rank": 145,
+      "nativeZh": "怎么说呢，今天的会议算不上史上最高效的一次。"
     },
     {
       "id": 182,
@@ -3132,7 +3277,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "简洁自然的总体评价过渡语，欧葡读 geral 词尾 l 发厚重的软腭化暗 l 音，不要读成 u。",
       "tier": "core",
-      "rank": 146
+      "rank": 146,
+      "nativeZh": "虽然出了点小插曲，但总体来说这趟旅行棒极了。"
     },
     {
       "id": 183,
@@ -3153,7 +3299,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "强调核心观点时极具感染力，日常对话和正式发言都很适用，快读时 de 依然轻弱吞音。",
       "tier": "core",
-      "rank": 147
+      "rank": 147,
+      "nativeZh": "最重要的是，我希望你对这个选择感到满意。"
     },
     {
       "id": 184,
@@ -3174,7 +3321,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "极地道欧葡开场白！葡萄牙人常直接停在 antes de mais（不必像巴葡那样总补 nada）。",
       "tier": "core",
-      "rank": 148
+      "rank": 148,
+      "nativeZh": "首先，感谢大家今天能来。"
     },
     {
       "id": 188,
@@ -3195,7 +3343,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "礼貌插话的标配，熟人用 desculpa，职场或长辈换 desculpe，后面可直接接 mas 引出急事。",
       "tier": "core",
-      "rank": 149
+      "rank": 149,
+      "nativeZh": "抱歉打断一下，你的手机响了好一会儿了。"
     },
     {
       "id": 189,
@@ -3216,7 +3365,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "插话时加 só（仅仅）能明显降低冒犯感，注意肯定命令式代词后置写成 deixa-me。",
       "tier": "core",
-      "rank": 150
+      "rank": 150,
+      "nativeZh": "在我们换话题之前，让我先说一件事。"
     },
     {
       "id": 166,
@@ -3237,7 +3387,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "表达不确定留余地的神级短语，注意后接虚拟式现在时 saiba，听感谦逊又地道。",
       "tier": "core",
-      "rank": 151
+      "rank": 151,
+      "nativeZh": "据我所知，这家店还是下午七点关门。"
     },
     {
       "id": 159,
@@ -3258,7 +3409,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "先肯定再转折的高情商过渡语，讨论观点分歧时能有效避免把话说死。",
       "tier": "core",
-      "rank": 152
+      "rank": 152,
+      "nativeZh": "从某种程度上我理解你，但你也得听听他那边的说法。"
     },
     {
       "id": 43,
@@ -3279,7 +3431,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "对应英文的 put off，也可以说 deixar para amanhã（留到明天）。",
       "tier": "core",
-      "rank": 153
+      "rank": 153,
+      "nativeZh": "别把这事拖到以后，不然你会忘的。"
     },
     {
       "id": 209,
@@ -3300,7 +3453,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "后接 para 或 por + 原形皆地道；fazer o 连读时 o 弱化为 u。",
       "tier": "core",
-      "rank": 154
+      "rank": 154,
+      "nativeZh": "我不敢打包票，但我会尽量赶过去的。"
     },
     {
       "id": 210,
@@ -3321,7 +3475,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "劝人配合或坚持极常用；单数 esforço 闭口 ô，复数变开口 ó。",
       "tier": "core",
-      "rank": 155
+      "rank": 155,
+      "nativeZh": "抽个空今晚来跟我们一起吃晚饭吧。"
     },
     {
       "id": 227,
@@ -3342,7 +3497,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "否定句 não leves a sério 常作劝解；注意 sério 发清晰的开口 é。",
       "tier": "core",
-      "rank": 156
+      "rank": 156,
+      "nativeZh": "他这么说话的时候，没人会把他当回事。"
     },
     {
       "id": 228,
@@ -3363,7 +3519,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡也常说 ter em conta，两者可互换；em 发鼻音，t 不送气。",
       "tier": "core",
-      "rank": 157
+      "rank": 157,
+      "nativeZh": "你得把高峰期的堵车考虑进去。"
     },
     {
       "id": 47,
@@ -3384,7 +3541,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "夸朋友考试、面试、演讲发挥得好，说 Saíste-te super bem! 非常地道。",
       "tier": "core",
-      "rank": 158
+      "rank": 158,
+      "nativeZh": "你当时挺紧张的，但表现得非常出色！"
     },
     {
       "id": 48,
@@ -3405,7 +3563,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙口语里 meter 极万能，meter-se em sarilhos / confusões 就是“惹麻烦”。",
       "tier": "core",
-      "rank": 159
+      "rank": 159,
+      "nativeZh": "我可不想惹上麻烦。"
     },
     {
       "id": 51,
@@ -3426,7 +3585,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "纯正欧葡高频佳句！喝茶歇脚、放假发奖金时用 veio mesmo a calhar 绝配。",
       "tier": "core",
-      "rank": 160
+      "rank": 160,
+      "nativeZh": "这个假期来得真是太是时候了！"
     },
     {
       "id": 52,
@@ -3447,7 +3607,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "比单独用动词 fingir 更口语、更有画面感，后面接 que 从句。",
       "tier": "core",
-      "rank": 161
+      "rank": 161,
+      "nativeZh": "咱们就当谁也没看见这事吧。"
     },
     {
       "id": 44,
@@ -3468,7 +3629,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "常用于客气劝阻（别费事了）或吐槽别人懒得敷衍（连……都不肯做）。",
       "tier": "core",
-      "rank": 162
+      "rank": 162,
+      "nativeZh": "别费事做饭了，我们可以点外卖。"
     },
     {
       "id": 206,
@@ -3489,7 +3651,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡高频词 asneira 表犯蠢或搞砸；fiz asneira 连读顺滑入 a。",
       "tier": "core",
-      "rank": 163
+      "rank": 163,
+      "nativeZh": "我觉得我没检查就把那封邮件发出去，真是闯祸了。"
     },
     {
       "id": 201,
@@ -3510,7 +3673,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "既可指弄坏物品，也常指“折磨/累垮某人”；cabo de 连读时 e 几乎吞掉。",
       "tier": "core",
-      "rank": 164
+      "rank": 164,
+      "nativeZh": "里斯本这交通简直快把我逼疯了。"
     },
     {
       "id": 200,
@@ -3531,7 +3695,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "纯正欧葡日常口语，主语多为事情；para o 在快速口语中常缩读成 pró。",
       "tier": "core",
-      "rank": 165
+      "rank": 165,
+      "nativeZh": "一开始还挺顺利的，但后来会议就出岔子了。"
     },
     {
       "id": 64,
@@ -3552,7 +3717,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡里常交替使用 ter medo de 和 estar com medo de，后者更侧重“此刻正担心”。",
       "tier": "core",
-      "rank": 166
+      "rank": 166,
+      "nativeZh": "我好怕赶不上到机场的时间。"
     },
     {
       "id": 258,
@@ -3573,7 +3739,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "后接 por/para + 原形或名词；mal 词尾 l 发舌根后缩的暗 l 音。",
       "tier": "core",
-      "rank": 167
+      "rank": 167,
+      "nativeZh": "我都等不及要去阿尔加维度假了！"
     },
     {
       "id": 261,
@@ -3594,7 +3761,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "惊讶、欣喜或崩溃自责都通用；欧葡中 acreditar 首个 a 弱化，连读时轻快紧凑。",
       "tier": "core",
-      "rank": 168
+      "rank": 168,
+      "nativeZh": "你真的中奖拿到票了？简直不敢相信！"
     },
     {
       "id": 265,
@@ -3615,7 +3783,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "既可表达真正的震惊同情，也常用于日常轻微夸张吐槽；首字母 h 不发音，rr 发喉擦音。",
       "tier": "core",
-      "rank": 169
+      "rank": 169,
+      "nativeZh": "你被困在电梯里一个小时？天哪，太吓人了！"
     },
     {
       "id": 266,
@@ -3636,7 +3805,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "既可自嘲害羞丢脸，也可痛批某种乱象；vergonha 中的 nh 发柔和的软颚鼻音。",
       "tier": "core",
-      "rank": 170
+      "rank": 170,
+      "nativeZh": "我当着所有人的面叫错了他的名字——真是丢死人了！"
     },
     {
       "id": 269,
@@ -3657,7 +3827,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙本土高频神词，缺钱、赶工或剧痛都适用；rasca 的 s 发 sh。",
       "tier": "core",
-      "rank": 171
+      "rank": 171,
+      "nativeZh": "这周这么多截止日期撞在一起，我真是焦头烂额。"
     },
     {
       "id": 273,
@@ -3678,7 +3849,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡表达心情低落首选，常配 um bocado；baixo 中 x 发 sh 音。",
       "tier": "core",
-      "rank": 172
+      "rank": 172,
+      "nativeZh": "若昂自从分手后心情一直有点低落。"
     },
     {
       "id": 278,
@@ -3699,7 +3871,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡抱怨最高频句式，常带间宾代词；nos nervos 中 s 发浊音 j。",
       "tier": "core",
-      "rank": 173
+      "rank": 173,
+      "nativeZh": "早上八点整这施工噪音简直烦死我了！"
     },
     {
       "id": 285,
@@ -3720,7 +3893,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "表达没精力奉陪极常用；快速口语常将 não estou para 压缩吞音。",
       "tier": "core",
-      "rank": 174
+      "rank": 174,
+      "nativeZh": "听着，我累了，今天没心情折腾这个！"
     },
     {
       "id": 267,
@@ -3741,7 +3915,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "表达日常轻微局促或客气极自然；sem jeito 连读顺滑，sem 读带鼻音的短双元音。",
       "tier": "core",
-      "rank": 175
+      "rank": 175,
+      "nativeZh": "当着全团队的面被夸奖，我都有点不好意思了。"
     },
     {
       "id": 256,
@@ -3762,7 +3937,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "肯定式表往心里去；欧葡 peito 的 ei 发音带明显开口滑动。",
       "tier": "core",
-      "rank": 176
+      "rank": 176,
+      "nativeZh": "他说话没过脑子，所以别往心里去。"
     },
     {
       "id": 89,
@@ -3783,7 +3959,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "表达热情坚持（抢买单、请客）或职场原则要求时极好用。",
       "tier": "core",
-      "rank": 177
+      "rank": 177,
+      "nativeZh": "今天的午饭我坚持要请客！"
     },
     {
       "id": 97,
@@ -3804,7 +3981,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "对应英文 take a quick look，请同事帮忙把关文档、邮件时最客气自然。",
       "tier": "core",
-      "rank": 178
+      "rank": 178,
+      "nativeZh": "我发出去之前，你能帮我看一眼这封邮件吗？"
     },
     {
       "id": 88,
@@ -3825,7 +4003,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "既表示“突然意识到/注意到”，也表示“扛得住、处理得过来”。",
       "tier": "core",
-      "rank": 179
+      "rank": 179,
+      "nativeZh": "我都没意识到已经下午七点了！"
     },
     {
       "id": 94,
@@ -3846,7 +4025,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "注意动词用 tirar（拿掉/消除疑问），不要直译成 fazer dúvidas。",
       "tier": "core",
-      "rank": 180
+      "rank": 180,
+      "nativeZh": "我们能聊五分钟，就为了弄清楚几个疑问吗？"
     },
     {
       "id": 351,
@@ -3867,7 +4047,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "形容火烧眉毛、卡到最后一秒，加副词 mesmo 语气更强。",
       "tier": "core",
-      "rank": 181
+      "rank": 181,
+      "nativeZh": "我们今天必须把方案发出去，时间已经非常紧迫了！"
     },
     {
       "id": 364,
@@ -3888,7 +4069,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙办公室文化里，休息片刻常指下楼喝杯浓缩咖啡 um café。",
       "tier": "core",
-      "rank": 182
+      "rank": 182,
+      "nativeZh": "我连续盯着屏幕三个小时了，去休息一下喝杯咖啡。"
     },
     {
       "id": 371,
@@ -3909,7 +4091,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "常配 ficar a par de，问知不知情说 Já estás a par?。",
       "tier": "core",
-      "rank": 183
+      "rank": 183,
+      "nativeZh": "你已经知道下周的排班调整了吗？"
     },
     {
       "id": 83,
@@ -3930,7 +4113,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "相对应“在家吃”是 comer em casa；打包带走则是 para levar / take-away。",
       "tier": "core",
-      "rank": 184
+      "rank": 184,
+      "nativeZh": "今天家里没吃的了，我们出去吃吧？"
     },
     {
       "id": 84,
@@ -3951,7 +4135,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "纯正欧洲葡语超高频生活词（巴葡叫 dar carona，葡萄牙本土只说 dar boleia）。",
       "tier": "core",
-      "rank": 185
+      "rank": 185,
+      "nativeZh": "雨下得好大，要我顺路载你一程吗？"
     },
     {
       "id": 305,
@@ -3972,7 +4157,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡谈天气好坏习惯用 estar bom/mau tempo，不用 clima。",
       "tier": "core",
-      "rank": 186
+      "rank": 186,
+      "nativeZh": "如果周日天气好，我们就去海滩。"
     },
     {
       "id": 309,
@@ -3993,7 +4179,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡遇上堵车、赶车都用 apanhar，不用巴葡常用的 pegar。",
       "tier": "core",
-      "rank": 187
+      "rank": 187,
+      "nativeZh": "抱歉迟到了，我在桥上堵惨了。"
     },
     {
       "id": 333,
@@ -4014,7 +4201,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡手机叫 telemóvel（非 celular），充电也说 pôr à carga。",
       "tier": "core",
-      "rank": 188
+      "rank": 188,
+      "nativeZh": "你那儿有充电器吗？我得给手机充个电。"
     },
     {
       "id": 334,
@@ -4035,7 +4223,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡手机信号习惯说 rede，问有没有信号直接说 Tens rede?。",
       "tier": "core",
-      "rank": 189
+      "rank": 189,
+      "nativeZh": "我在车库里没信号，我上去后再给你打。"
     },
     {
       "id": 440,
@@ -4056,7 +4245,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "注意缩合介词 às（a + as），以及欧葡冰箱叫 frigorífico（不说巴西的 geladeira）。",
       "tier": "core",
-      "rank": 190
+      "rank": 190,
+      "nativeZh": "周六早上我们得去买东西。"
     },
     {
       "id": 77,
@@ -4077,7 +4267,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "字面意思是“制造时间”，专门指离某个时间点还早，找点事儿消磨等待。",
       "tier": "core",
-      "rank": 191
+      "rank": 191,
+      "nativeZh": "我来早了，先去咖啡馆坐会儿打发时间。"
     },
     {
       "id": 81,
@@ -4098,7 +4289,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "日常说“上床睡觉”用反身动词 deitar-se 比 ir dormir 更地道。",
       "tier": "core",
-      "rank": 192
+      "rank": 192,
+      "nativeZh": "昨晚我看剧看到超晚才睡。"
     },
     {
       "id": 82,
@@ -4119,7 +4311,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "口语里夸某件事“真爽/真惬意”常用 saber tão bem（如 Sabe tão bem!）。",
       "tier": "core",
-      "rank": 193
+      "rank": 193,
+      "nativeZh": "明天放假，终于可以睡懒觉了！"
     },
     {
       "id": 291,
@@ -4140,7 +4333,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡强调起床用 levantar-se，口语常吞音连读。",
       "tier": "core",
-      "rank": 194
+      "rank": 194,
+      "nativeZh": "明天我得早起去赶火车。"
     },
     {
       "id": 293,
@@ -4161,7 +4355,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "duche 读作 /duʃ/，词尾 e 弱化，强调快速淋浴。",
       "tier": "core",
-      "rank": 195
+      "rank": 195,
+      "nativeZh": "晚饭前我去快速冲个澡。"
     },
     {
       "id": 304,
@@ -4182,7 +4377,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "形容倾盆大雨，进行体必须用 estar a chover，忌 chovendo。",
       "tier": "core",
-      "rank": 196
+      "rank": 196,
+      "nativeZh": "看窗外，正下着倾盆大雨呢！"
     },
     {
       "id": 363,
@@ -4203,7 +4399,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "下班直接说 sair do trabalho；顺记欧葡口语称小孩为 miúdos。",
       "tier": "core",
-      "rank": 197
+      "rank": 197,
+      "nativeZh": "我一下班我们就可以去喝一杯。"
     },
     {
       "id": 328,
@@ -4224,7 +4421,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "既可指人出去透透气，也可指开窗通风，词尾 r 连读顺滑。",
       "tier": "core",
-      "rank": 198
+      "rank": 198,
+      "nativeZh": "屋里太闷了，我出去透透气。"
     },
     {
       "id": 76,
@@ -4245,7 +4443,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "在葡萄牙搭任何交通工具都用 apanhar（apanhar o metro / o comboio / um táxi / um voo），不说 tomar。",
       "tier": "core",
-      "rank": 199
+      "rank": 199,
+      "nativeZh": "如果我们现在出门，还能赶上八点的公交车。"
     },
     {
       "id": 311,
@@ -4266,7 +4465,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙老城区极难停车，arranjar lugar 是找车位高频口语。",
       "tier": "core",
-      "rank": 200
+      "rank": 200,
+      "nativeZh": "在里斯本市中心我从来找不到停车位。"
     },
     {
       "id": 438,
@@ -4287,7 +4487,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "日常做饭口语常用 fazer o almoço / fazer o jantar，比 cozinhar 更自然接地气。",
       "tier": "core",
-      "rank": 201
+      "rank": 201,
+      "nativeZh": "今天我回来得早，晚饭我来做。"
     },
     {
       "id": 434,
@@ -4308,7 +4509,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "夸菜好吃时，除 está uma delícia 外，本地人也极爱说 está ótimo 或 está divinal。",
       "tier": "core",
-      "rank": 202
+      "rank": 202,
+      "nativeZh": "大厨手艺真棒，这菜太美味了！"
     },
     {
       "id": 448,
@@ -4329,7 +4531,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "形容家电、电梯、机器、车辆故障最核心的欧葡词是 avariado（名词 avaria），热水器叫 esquentador。",
       "tier": "core",
-      "rank": 203
+      "rank": 203,
+      "nativeZh": "热水器坏了，我们没有热水了。"
     },
     {
       "id": 470,
@@ -4350,7 +4553,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "不确定前面的人是不是在排队时，礼貌问一句 Desculpe, está na fila? 绝对不会尴尬。",
       "tier": "core",
-      "rank": 204
+      "rank": 204,
+      "nativeZh": "请问，您是在排这个柜台的队吗？"
     },
     {
       "id": 417,
@@ -4371,7 +4575,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "在葡萄牙餐厅坐着等结账不会主动催你，需要主动眼神示意并喊一声 A conta, se faz favor!。",
       "tier": "core",
-      "rank": 205
+      "rank": 205,
+      "nativeZh": "不好意思，能把账单拿过来吗？"
     },
     {
       "id": 105,
@@ -4392,7 +4597,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "偶遇熟人或收到小礼物都适用，快读时 que 的 e 几乎吞掉，直接连到后面的 boa 上。",
       "tier": "core",
-      "rank": 206
+      "rank": 206,
+      "nativeZh": "真是个惊喜！完全没想到会在火车上碰到你。"
     },
     {
       "id": 117,
@@ -4413,7 +4619,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "招待朋友来家里做客时必说，口语里 estás 常略读成 tás，连读为 tás em casa，非常自然亲切。",
       "tier": "core",
-      "rank": 207
+      "rank": 207,
+      "nativeZh": "脱掉外套坐到沙发上去，别客气，就当在自己家！"
     },
     {
       "id": 118,
@@ -4434,7 +4641,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡拼写为 cerimónia 带尖音符 ó，否定命令式必须用虚拟式 faças，做客吃饭时极常听到。",
       "tier": "core",
-      "rank": 208
+      "rank": 208,
+      "nativeZh": "再盛点米饭吧，别拘束！"
     },
     {
       "id": 127,
@@ -4455,7 +4663,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "形容轻松闲聊的纯正欧葡用法，搭配 ficar na conversa（聊着聊着忘了时间）尤其高频。",
       "tier": "core",
-      "rank": 209
+      "rank": 209,
+      "nativeZh": "晚饭后我们在餐桌旁聊了两个小时。"
     },
     {
       "id": 128,
@@ -4476,7 +4685,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "纯正欧葡高频表达，既可指友善寒暄，也可指主动搭讪，比 iniciar uma conversa 口语得多。",
       "tier": "core",
-      "rank": 210
+      "rank": 210,
+      "nativeZh": "他特别健谈，排队时跟谁都能聊起来。"
     },
     {
       "id": 130,
@@ -4497,7 +4707,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "不只是生日快乐，欧葡日常夸人厨艺好、成果赞、办活动成功时天天都用 estar de parabéns。",
       "tier": "core",
-      "rank": 211
+      "rank": 211,
+      "nativeZh": "晚饭太好吃了，大厨真厉害！"
     },
     {
       "id": 131,
@@ -4518,7 +4729,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "夸人穿搭和发型的王牌句型，肯定句须用欧葡 enclisis 形式 fica-te，口语也常加 mesmo 加强夸赞。",
       "tier": "core",
-      "rank": 212
+      "rank": 212,
+      "nativeZh": "好喜欢那件绿外套，你穿起来真好看！"
     },
     {
       "id": 133,
@@ -4539,7 +4751,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙朋友间表达由衷感谢和暖心夸奖的超高频短语，男女皆可使用，无暧昧含义也能对闺蜜或熟人说。",
       "tier": "core",
-      "rank": 213
+      "rank": 213,
+      "nativeZh": "我没要你就给我带了咖啡？你人也太好了吧！"
     },
     {
       "id": 136,
@@ -4560,7 +4773,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "字面意为“以体育精神对待”，在葡萄牙口语里指开得起玩笑、豁达不计较，非常地道。",
       "tier": "core",
-      "rank": 214
+      "rank": 214,
+      "nativeZh": "他笑了笑，很豁达地把这事当玩笑看。"
     },
     {
       "id": 138,
@@ -4581,7 +4795,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "形容人讨喜或某句话、某件事让人受用；否定式 não cair nada bem 用来表达“惹人不快”很含蓄。",
       "tier": "core",
-      "rank": 215
+      "rank": 215,
+      "nativeZh": "新同事第一天来就和团队打成一片。"
     },
     {
       "id": 143,
@@ -4602,7 +4817,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "注意欧葡固定说法带 da，写成 à última da hora，比单纯说 cancelar 口语且有抱怨或歉意。",
       "tier": "core",
-      "rank": 216
+      "rank": 216,
+      "nativeZh": "我最讨厌别人临时爽约还不给个解释。"
     },
     {
       "id": 146,
@@ -4623,7 +4839,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙社交礼仪关键表达！陌生人或长辈主动说 Pode tratar-me por tu，就是拉近距离的信号。",
       "tier": "core",
-      "rank": 217
+      "rank": 217,
+      "nativeZh": "不用叫我先生，直接叫我名字就行！"
     },
     {
       "id": 15,
@@ -4644,7 +4861,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "字面意思是“给出生命体征”，朋友之间开玩笑催回复特别好用。",
       "tier": "core",
-      "rank": 218
+      "rank": 218,
+      "nativeZh": "你总算有点动静了！之前跑哪儿去了？"
     },
     {
       "id": 186,
@@ -4665,7 +4883,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "自然切换聊天主题的实用过渡句，这里 mudando 作为独立分句引导过渡，在欧葡里同样完全规范。",
       "tier": "core",
-      "rank": 219
+      "rank": 219,
+      "nativeZh": "换个话题，你决定好复活节去哪儿过了吗？"
     },
     {
       "id": 187,
@@ -4686,7 +4905,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "聊跑偏后拉回主线的利器，口语中也常说 Voltando à vaca fria（带幽默感的“言归正传”）。",
       "tier": "core",
-      "rank": 220
+      "rank": 220,
+      "nativeZh": "言归正传，我们明天约几点见面？"
     },
     {
       "id": 181,
@@ -4707,7 +4927,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙人讲完一长串故事或分析后最爱用的收尾固定搭配，自带幽默干脆的总结感。",
       "tier": "core",
-      "rank": 221
+      "rank": 221,
+      "nativeZh": "长话短说，我们还是按原计划办。"
     },
     {
       "id": 167,
@@ -4728,7 +4949,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "引出掏心窝实话前的铺垫句，注意 quiseres 是 querer 的将来虚拟式，用 s 而非 z 拼写。",
       "tier": "core",
-      "rank": 222
+      "rank": 222,
+      "nativeZh": "说实话，我觉得那个价格太离谱了。"
     },
     {
       "id": 220,
@@ -4749,7 +4971,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "表达别错过或落单极高频；fora 发开口 ó，尾音干净利落。",
       "tier": "core",
-      "rank": 223
+      "rank": 223,
+      "nativeZh": "赶紧报名，免得错过了。"
     },
     {
       "id": 221,
@@ -4770,7 +4993,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "可指物理掉队、进度落后或往事翻篇；para trás 口语常快读为 prá trás。",
       "tier": "core",
-      "rank": 224
+      "rank": 224,
+      "nativeZh": "变化这么大，不适应的人就会掉队。"
     },
     {
       "id": 347,
@@ -4791,7 +5015,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "正式自然的“回电话”说法，口语中也常说 ligar de volta。",
       "tier": "core",
-      "rank": 225
+      "rank": 225,
+      "nativeZh": "我现在在开会，半小时后给你回电话。"
     },
     {
       "id": 224,
@@ -4812,7 +5037,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "整理物件或理顺思绪皆可；ordem 词尾 m 表现为鼻元音不闭唇。",
       "tier": "core",
-      "rank": 226
+      "rank": 226,
+      "nativeZh": "我打算趁周六把文件和账单整理一下。"
     },
     {
       "id": 225,
@@ -4833,7 +5059,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "指存钱或搁置争议都极地道；欧葡中 pôr 比 colocar 在日常口语里更自然。",
       "tier": "core",
-      "rank": 227
+      "rank": 227,
+      "nativeZh": "我每个月都会尽量存点钱。"
     },
     {
       "id": 229,
@@ -4854,7 +5081,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "语境决定褒贬：既可是“不强求”，也可是“放任不管”；deixar 中的 x 发 sh 音。",
       "tier": "core",
-      "rank": 228
+      "rank": 228,
+      "nativeZh": "别强求，现在最好的办法就是顺其自然。"
     },
     {
       "id": 231,
@@ -4875,7 +5103,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "常配机会、秘密或细节；欧葡口语“细节”更爱用 pormenor。",
       "tier": "core",
-      "rank": 229
+      "rank": 229,
+      "nativeZh": "别错过这个机会，很难得的。"
     },
     {
       "id": 234,
@@ -4896,7 +5125,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "纯正欧葡日常神词，表学技能很快开窍；注意欧葡用 apanhar，不用巴葡的 pegar。",
       "tier": "core",
-      "rank": 230
+      "rank": 230,
+      "nativeZh": "刚开始看着挺复杂，但很快就能上手。"
     },
     {
       "id": 284,
@@ -4917,7 +5147,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "纯正欧葡吐槽，比巴葡说法更地道；肯定句代词后置作 estou-me。",
       "tier": "core",
-      "rank": 231
+      "rank": 231,
+      "nativeZh": "说实话，我根本不在乎他们怎么说。"
     },
     {
       "id": 288,
@@ -4938,7 +5169,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "日常吐槽高频，也可说 fazer um drama；drama 重音在首音节。",
       "tier": "core",
-      "rank": 232
+      "rank": 232,
+      "nativeZh": "就晚了一小会儿，别小题大做。"
     },
     {
       "id": 239,
@@ -4959,7 +5191,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "可表跳过、插队或继续；passar à 连读自然，frente 尾 e 弱化。",
       "tier": "core",
-      "rank": 233
+      "rank": 233,
+      "nativeZh": "别在这上面浪费时间了，我们往下进行吧。"
     },
     {
       "id": 241,
@@ -4980,7 +5213,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "离不开用 não passar sem；欧葡手机固定说 telemóvel。",
       "tier": "core",
-      "rank": 234
+      "rank": 234,
+      "nativeZh": "我可以不吃甜食，但午饭后不能没有我的咖啡。"
     },
     {
       "id": 216,
@@ -5001,7 +5235,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "direto 可按主语性数变化，也常保持阳性单数不变；欧葡拼写已去掉旧式的 c。",
       "tier": "core",
-      "rank": 235
+      "rank": 235,
+      "nativeZh": "因为时间有限，我就直奔主题了。"
     },
     {
       "id": 219,
@@ -5022,7 +5257,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "也可配 continuar 使用；口语中 de pé 的 e 常弱读到几乎听不见。",
       "tier": "core",
-      "rank": 236
+      "rank": 236,
+      "nativeZh": "周六的晚饭还算数吧？"
     },
     {
       "id": 46,
@@ -5043,7 +5279,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "很有干劲的表达，聊天结束准备正式做事、装修、做饭开干都能用。",
       "tier": "core",
-      "rank": 237
+      "rank": 237,
+      "nativeZh": "聊得够多了，现在我们开始干活吧！"
     },
     {
       "id": 202,
@@ -5064,7 +5301,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "volta à 两音合并为一个开音 a，口语常与 conseguir 搭配。",
       "tier": "core",
-      "rank": 238
+      "rank": 238,
+      "nativeZh": "一开始挺棘手的，但我们还是扭转了局面。"
     },
     {
       "id": 250,
@@ -5085,7 +5323,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "常配间接宾语代词（tirou-me）；peso 发闭口 ê，s 在元音间发浊音 z。",
       "tier": "core",
-      "rank": 239
+      "rank": 239,
+      "nativeZh": "跟你聊完这事，我心里一块石头总算落了地。"
     },
     {
       "id": 251,
@@ -5106,7 +5345,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "极具欧葡韵味的日常词，原意是“驱散乌云”；desanuviar 重音落在末尾 ar 上。",
       "tier": "core",
-      "rank": 240
+      "rank": 240,
+      "nativeZh": "我去海边散散步，放松一下脑子。"
     },
     {
       "id": 252,
@@ -5127,7 +5367,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "平复紧张或压火气时高频使用；respirar 首音节 e 在欧葡口语中几乎弱化吞掉。",
       "tier": "core",
-      "rank": 241
+      "rank": 241,
+      "nativeZh": "先深呼吸一下，现在争吵没有意义。"
     },
     {
       "id": 264,
@@ -5148,7 +5389,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "极地道欧葡词，表繁琐折腾；也常说 desculpa a maçada 客气致歉。",
       "tier": "core",
-      "rank": 242
+      "rank": 242,
+      "nativeZh": "排了两个小时队换卡——真够烦人的！"
     },
     {
       "id": 272,
@@ -5169,7 +5411,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡日常最高频的“累垮/崩溃”表达，身心疲惫皆适用；rastos 发大舌音 r 与 sh。",
       "tier": "core",
-      "rank": 243
+      "rank": 243,
+      "nativeZh": "连续工作十二个小时后，我彻底累垮了。"
     },
     {
       "id": 62,
@@ -5190,7 +5433,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "既可以形容“气疯了”，也可以幽默形容“花钱冲动上头”。",
       "tier": "core",
-      "rank": 244
+      "rank": 244,
+      "nativeZh": "冷静点，没必要为这事大动肝火。"
     },
     {
       "id": 70,
@@ -5211,7 +5455,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "对应英文的 drive me crazy / freak out，口语夸张吐槽神器。",
       "tier": "core",
-      "rank": 245
+      "rank": 245,
+      "nativeZh": "邻居这么天天装修，我早晚得疯掉！"
     },
     {
       "id": 259,
@@ -5232,7 +5477,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "惊喜或震惊都适用；boca 发闭口 ô，aberta 发开口 é，口语连读流畅轻快。",
       "tier": "core",
-      "rank": 246
+      "rank": 246,
+      "nativeZh": "他宣布要辞职的时候，我们全都惊呆了。"
     },
     {
       "id": 279,
@@ -5253,7 +5499,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "人用直宾代词（me/te/o/a）表示被惹毛；sério 发清晰开口 é。",
       "tier": "core",
-      "rank": 247
+      "rank": 247,
+      "nativeZh": "他不守时这毛病总能把我气得够呛。"
     },
     {
       "id": 280,
@@ -5274,7 +5521,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡高频口语形容词，按主语性数变 fulo/fula，重音在首音节。",
       "tier": "core",
-      "rank": 248
+      "rank": 248,
+      "nativeZh": "我爸看到那张违章停车罚单时火冒三丈。"
     },
     {
       "id": 99,
@@ -5295,7 +5543,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "说 mais tarde ou mais cedo 或 mais cedo ou mais tarde 都可以，完全地道。",
       "tier": "core",
-      "rank": 249
+      "rank": 249,
+      "nativeZh": "早晚我们都得升级这个系统。"
     },
     {
       "id": 339,
@@ -5316,7 +5565,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "两个 a 紧挨连读常缩并，口语里也可加不定冠词 um acordo。",
       "tier": "core",
-      "rank": 250
+      "rank": 250,
+      "nativeZh": "讨论了两个小时后，我们总算达成了协议。"
     },
     {
       "id": 85,
@@ -5337,7 +5587,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "一对反义生活词组：摆桌子 pôr a mesa，饭后收桌子 levantar a mesa。",
       "tier": "scene",
-      "rank": 251
+      "rank": 251,
+      "nativeZh": "晚饭快好了，你能摆一下桌子吗？"
     },
     {
       "id": 86,
@@ -5358,7 +5609,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "在葡萄牙 carta de condução 简称 carta，passar à primeira 表示“一把过”。",
       "tier": "scene",
-      "rank": 252
+      "rank": 252,
+      "nativeZh": "他今年夏天正在考驾照。"
     },
     {
       "id": 93,
@@ -5379,7 +5631,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "反义是 estar por fora（蒙在鼓里、不了解情况），职场甩锅/指路极常用。",
       "tier": "scene",
-      "rank": 253
+      "rank": 253,
+      "nativeZh": "你去问问索菲娅吧，她对这件事更了解。"
     },
     {
       "id": 95,
@@ -5400,7 +5653,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "取消预约用 desmarcar，改期用 remarcar，一举记住三个职场高频词！",
       "tier": "scene",
-      "rank": 254
+      "rank": 254,
+      "nativeZh": "我来安排明天早上的一个简短会议。"
     },
     {
       "id": 96,
@@ -5421,7 +5675,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "职场分工认领任务时的黄金短语，口语中 encarregue 男女通用很方便。",
       "tier": "scene",
-      "rank": 255
+      "rank": 255,
+      "nativeZh": "我来负责发送会议纪要。"
     },
     {
       "id": 100,
@@ -5442,7 +5697,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙办公室与新闻里超高频的正式/半正式表达，相当于英文的 status update / catch-up。",
       "tier": "scene",
-      "rank": 256
+      "rank": 256,
+      "nativeZh": "周一我们和团队核对一下最新进展。"
     },
     {
       "id": 123,
@@ -5463,7 +5719,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "在酒吧或露台聚会极常见，一桌人轮流请一轮啤酒或饮品，比单独各付各的更显热络。",
       "tier": "scene",
-      "rank": 257
+      "rank": 257,
+      "nativeZh": "今天我过生日，所以请大家喝一轮！"
     },
     {
       "id": 124,
@@ -5484,7 +5741,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙朋友聚餐 AA 制最常用表达，现今多配合本地即时转账工具 MB Way 现场结算。",
       "tier": "scene",
-      "rank": 258
+      "rank": 258,
+      "nativeZh": "吃完晚饭我们可以大家平摊账单。"
     },
     {
       "id": 125,
@@ -5505,7 +5763,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "抢着买单或请客时超级自然，也可以说 pago eu，但 fica por minha conta 更显大方体面。",
       "tier": "scene",
-      "rank": 259
+      "rank": 259,
+      "nativeZh": "把钱包收起来！今天的咖啡我请客。"
     },
     {
       "id": 129,
@@ -5526,7 +5785,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "形容社交或正式场合表现亮眼、不丢面子；反义是 fazer má figura（出丑/失礼）。",
       "tier": "scene",
-      "rank": 260
+      "rank": 260,
+      "nativeZh": "我们带了一瓶不错的杜罗河葡萄酒，好在晚宴上显得体面。"
     },
     {
       "id": 132,
@@ -5547,7 +5807,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "夸赞对方选礼物、挑餐厅、穿衣或家居布置都百搭，注意欧葡 gosto 里的第一个 o 读闭口音。",
       "tier": "scene",
-      "rank": 261
+      "rank": 261,
+      "nativeZh": "你的客厅布置得真好看！你在装修方面很有品味。"
     },
     {
       "id": 137,
@@ -5568,7 +5829,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "初次见面或聚会冷场时高频表达，注意 gelo 里的 g 发柔和的摩擦音，e 读闭口音。",
       "tier": "scene",
-      "rank": 262
+      "rank": 262,
+      "nativeZh": "晚饭一开始他讲了个笑话来打破僵局。"
     },
     {
       "id": 139,
@@ -5589,7 +5851,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "几乎只用于否定句的纯正欧葡口语，形容直觉上不喜欢某人，直译“不喜欢他的脸”，极具画面感。",
       "tier": "scene",
-      "rank": 263
+      "rank": 263,
+      "nativeZh": "不好意思实话实说，我实在看不顺眼那个邻居。"
     },
     {
       "id": 141,
@@ -5610,7 +5873,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "朋友间打趣或聊感情时极常用，注意否定命令式要前置代词写成 não te faças de difícil。",
       "tier": "scene",
-      "rank": 264
+      "rank": 264,
+      "nativeZh": "行啦，接受邀请吧，别再拿乔了！"
     },
     {
       "id": 142,
@@ -5631,7 +5895,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "纯正欧洲葡萄牙语“放鸽子”说法，注意给谁放鸽子用间接宾格代词，如 dar-me o bolo。",
       "tier": "scene",
-      "rank": 265
+      "rank": 265,
+      "nativeZh": "我等了他半个小时，结果他放了我鸽子！"
     },
     {
       "id": 147,
@@ -5652,7 +5917,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "指去活动或聚会“露面捧场”，常用于时间紧但碍于情面或出于支持一定要去一趟的场合。",
       "tier": "scene",
-      "rank": 266
+      "rank": 266,
+      "nativeZh": "我手头工作忙得要命，不过还是会过去待十分钟露个面。"
     },
     {
       "id": 164,
@@ -5673,7 +5939,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "非常地道优雅的欧葡过渡语，用来修正前面略显笼统的说法，语气自然不刻板。",
       "tier": "scene",
-      "rank": 267
+      "rank": 267,
+      "nativeZh": "老实说，我们当中没一个人确切知道该怎么办。"
     },
     {
       "id": 165,
@@ -5694,7 +5961,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "比 na minha opinião 更简洁利落，且不带定冠词 o，直接说 a meu ver 即可。",
       "tier": "scene",
-      "rank": 268
+      "rank": 268,
+      "nativeZh": "依我看，我们应该在准备阶段多花点时间。"
     },
     {
       "id": 170,
@@ -5715,7 +5983,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "用来客观平衡观点的顺口金句，节奏明快，适合在争论或纠结选择时圆场。",
       "tier": "scene",
-      "rank": 269
+      "rank": 269,
+      "nativeZh": "住在市中心虽然贵，但凡事都有两面性：你不用买车了。"
     },
     {
       "id": 179,
@@ -5736,7 +6005,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "在用到比喻、夸张或不太严谨的说法时顺嘴补一句，既显分寸又让表达很有层次。",
       "tier": "scene",
-      "rank": 270
+      "rank": 270,
+      "nativeZh": "可以说，他是整个项目背后的核心策划者。"
     },
     {
       "id": 194,
@@ -5757,7 +6027,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "字面意思是“不增不减”，用来大力认同对方的判断或形容极其相似，地道欧葡韵味十足。",
       "tier": "scene",
-      "rank": 271
+      "rank": 271,
+      "nativeZh": "你把他的行为描述得一模一样，分毫不差！"
     },
     {
       "id": 195,
@@ -5778,7 +6049,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡高频比喻；连读时 mangas 词尾 s 遇元音 e 浊化发 z 音。",
       "tier": "scene",
-      "rank": 272
+      "rank": 272,
+      "nativeZh": "是时候撸起袖子把这个项目收尾了。"
     },
     {
       "id": 199,
@@ -5799,7 +6071,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙本土高频习语，字面是“献出一升汗/血”；dar o 连读紧凑，o 弱化为 u 音。",
       "tier": "scene",
-      "rank": 273
+      "rank": 273,
+      "nativeZh": "整场比赛球队都拼尽了全力。"
     },
     {
       "id": 203,
@@ -5820,7 +6093,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "职场与办事极常用，语气自然专业；gui 发硬音 g，u 不发音。",
       "tier": "scene",
-      "rank": 274
+      "rank": 274,
+      "nativeZh": "明天早上我会跟进你的请求。"
     },
     {
       "id": 204,
@@ -5841,7 +6115,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "常用于否定句形容人固执；torcer 尾音 r 在欧葡口语里发轻柔的弹舌或喉擦音。",
       "tier": "scene",
-      "rank": 275
+      "rank": 275,
+      "nativeZh": "他太倔了，从来不肯认输让步。"
     },
     {
       "id": 205,
@@ -5862,7 +6137,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "既可指冷静复盘，也可指阶段性退让；atrás 词尾 s 单独停顿时发 sh 音。",
       "tier": "scene",
-      "rank": 276
+      "rank": 276,
+      "nativeZh": "有时候需要退后一步，才能把事情看得更清楚。"
     },
     {
       "id": 207,
@@ -5883,7 +6159,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙日常励志口语，带务实积极语气；pela 中的 e 在欧葡常被高度弱化。",
       "tier": "scene",
-      "rank": 277
+      "rank": 277,
+      "nativeZh": "我们不能坐以待毙，得为生活努力打拼。"
     },
     {
       "id": 208,
@@ -5904,7 +6181,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "常接费用、竞争或困难等词；frente a 连读时前一个 e 几乎吞音。",
       "tier": "scene",
-      "rank": 278
+      "rank": 278,
+      "nativeZh": "以现在的工资，很难应付高昂的生活成本。"
     },
     {
       "id": 211,
@@ -5925,7 +6203,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "表达宽容放水或失职无视皆可；grossa 发开口 ó，且 ss 读清音 s。",
       "tier": "scene",
-      "rank": 279
+      "rank": 279,
+      "nativeZh": "这次我就睁一只眼闭一只眼了，但下次别再迟到了。"
     },
     {
       "id": 212,
@@ -5946,7 +6225,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙极有画面感的传统口语，表在极困难条件下硬扛；tripas 尾音 s 读 sh。",
       "tier": "scene",
-      "rank": 280
+      "rank": 280,
+      "nativeZh": "虽然很累，她还是咬紧牙关坚持读完了这个课程。"
     },
     {
       "id": 213,
@@ -5967,7 +6247,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "源自船进水，欧葡日常形容失误或方案站不住脚极高频；meter 首音节 e 高度弱化。",
       "tier": "scene",
-      "rank": 281
+      "rank": 281,
+      "nativeZh": "他的解释在第一个问题上就露馅了。"
     },
     {
       "id": 214,
@@ -5988,7 +6269,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "典型欧葡习语；os pés pelas 连续三个 s 在辅音前都发清脆的 sh 音。",
       "tier": "scene",
-      "rank": 282
+      "rank": 282,
+      "nativeZh": "别人给我太大压力时，我就会手忙脚乱出岔子。"
     },
     {
       "id": 215,
@@ -6009,7 +6291,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "主语是计划、努力或活动；por água 连读流畅，abaixo 中的 x 发 sh 音。",
       "tier": "scene",
-      "rank": 283
+      "rank": 283,
+      "nativeZh": "因为这次罢工，我们的假期泡汤了。"
     },
     {
       "id": 217,
@@ -6030,7 +6313,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "ao 在欧葡快速口语常发单音 ó；questão 重音在鼻双元音 ão 上，听感饱满。",
       "tier": "scene",
-      "rank": 284
+      "rank": 284,
+      "nativeZh": "光靠临时补救是不够的，我们必须追根究底。"
     },
     {
       "id": 218,
@@ -6051,7 +6335,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "极具葡萄牙文化特色的本土高频表达，源自泡鳕鱼干；em águas 连读鼻音明显。",
       "tier": "scene",
-      "rank": 285
+      "rank": 285,
+      "nativeZh": "这主意原本不错，但最后还是不了了之了。"
     },
     {
       "id": 222,
@@ -6072,7 +6357,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙航海历史留下的国民级口语，表竹篮打水一场空；ficámos 带重音区别于现在时。",
       "tier": "scene",
-      "rank": 286
+      "rank": 286,
+      "nativeZh": "我们晚到了五分钟，结果扑了个空。"
     },
     {
       "id": 223,
@@ -6093,7 +6379,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "pôr 变位不规则（ponho/pôs）；prática 重音在首音节，连读紧凑。",
       "tier": "scene",
-      "rank": 287
+      "rank": 287,
+      "nativeZh": "是时候把你学到的东西付诸实践了。"
     },
     {
       "id": 226,
@@ -6114,7 +6401,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "偏正式但新闻和职场口语高频；levar a 连读时 r 轻弹，a 弱读为短央元音。",
       "tier": "scene",
-      "rank": 288
+      "rank": 288,
+      "nativeZh": "团队下个月就要正式实施这项调整了。"
     },
     {
       "id": 230,
@@ -6135,7 +6423,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "除字面“弄掉”外，欧葡口语常指“主动放弃某计划或话题”；cair 重音在 i 上。",
       "tier": "scene",
-      "rank": 289
+      "rank": 289,
+      "nativeZh": "这场争论毫无意义，所以我干脆放弃不谈了。"
     },
     {
       "id": 232,
@@ -6156,7 +6445,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡习惯用动词 atirar 而非 jogar；chão 鼻双元音收尾饱满。",
       "tier": "scene",
-      "rank": 290
+      "rank": 290,
+      "nativeZh": "比赛还长着呢，别这么快认输。"
     },
     {
       "id": 233,
@@ -6177,7 +6467,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "多用于否定句鼓励坚持；baixar 中 x 发 sh，os 在 b 前浊化。",
       "tier": "scene",
-      "rank": 291
+      "rank": 291,
+      "nativeZh": "我知道现在很难，但你现在不能泄气放弃。"
     },
     {
       "id": 235,
@@ -6198,7 +6489,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "与 apanhar o jeito 相反；perder 首音节 e 在欧葡常高度弱化。",
       "tier": "scene",
-      "rank": 292
+      "rank": 292,
+      "nativeZh": "我好几年没弹吉他了，感觉手都生了。"
     },
     {
       "id": 236,
@@ -6219,7 +6511,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "实指抄近道或虚指省步骤皆可；caminho 中的 nh 发软颚鼻音，类似中文“尼”连拼。",
       "tier": "scene",
-      "rank": 293
+      "rank": 293,
+      "nativeZh": "如果我们从那条街抄近路，五分钟就能到。"
     },
     {
       "id": 237,
@@ -6240,7 +6533,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "常配 imenso 加强语气；欧葡中 ou 多单化读作闭口 ô 音。",
       "tier": "scene",
-      "rank": 294
+      "rank": 294,
+      "nativeZh": "谢谢你已经把一切都安排好了，省了我好多功夫。"
     },
     {
       "id": 238,
@@ -6261,7 +6555,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "中性偏实用，既可指善用资源，也可指占便宜；partido 里的 r 轻短清晰。",
       "tier": "scene",
-      "rank": 295
+      "rank": 295,
+      "nativeZh": "既然来了里斯本，就尽情体验这座城市吧。"
     },
     {
       "id": 240,
@@ -6282,7 +6577,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "常以事物作主语配代词（passou-me），职场道歉免责极常用。",
       "tier": "scene",
-      "rank": 296
+      "rank": 296,
+      "nativeZh": "不好意思，我完全没看到那条消息。"
     },
     {
       "id": 242,
@@ -6303,7 +6599,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "常带主语 o tiro 或直接以计谋作主语；saiu 中的 iu 读紧促双元音，连读轻快。",
       "tier": "scene",
-      "rank": 297
+      "rank": 297,
+      "nativeZh": "本来想制造个惊喜，结果却弄巧成拙了。"
     },
     {
       "id": 243,
@@ -6324,7 +6621,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "生活职场都常用的翻篇比喻；página 重音在 pá，gi 发柔和 j 音。",
       "tier": "scene",
-      "rank": 298
+      "rank": 298,
+      "nativeZh": "过去的事就让它过去吧，现在该翻篇了。"
     },
     {
       "id": 244,
@@ -6345,7 +6643,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "sarilhos 是地道欧葡口语表麻烦，lh 发软颚边音，尾 s 发 sh。",
       "tier": "scene",
-      "rank": 299
+      "rank": 299,
+      "nativeZh": "不想惹麻烦的话，就别掺和这件事。"
     },
     {
       "id": 245,
@@ -6366,7 +6665,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "经典葡萄牙本土习语，bota 可带 a；descalçar 中 s 发 sh 音。",
       "tier": "scene",
-      "rank": 300
+      "rank": 300,
+      "nativeZh": "那现在这个烂摊子我们该怎么收拾？"
     },
     {
       "id": 246,
@@ -6387,7 +6687,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "职场吐槽和聊财务极高频；欧葡口语中 buracos 词尾 o 弱化为 u，s 读 sh。",
       "tier": "scene",
-      "rank": 301
+      "rank": 301,
+      "nativeZh": "我们一整月都在东拼西凑补窟窿，而不是好好做规划。"
     },
     {
       "id": 247,
@@ -6408,7 +6709,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "经典葡萄牙口语；nas sete 两 s 合并发 sh，miúdos 指孩子们。",
       "tier": "scene",
-      "rank": 302
+      "rank": 302,
+      "nativeZh": "自从升职之后，她高兴得像在云端一样。"
     },
     {
       "id": 248,
@@ -6429,7 +6731,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "可指走神发呆或满心欢喜；nas nuvens 的 s 在 n 前轻浊化发 j。",
       "tier": "scene",
-      "rank": 303
+      "rank": 303,
+      "nativeZh": "醒醒吧，伙计！你今天完全在神游啊。"
     },
     {
       "id": 253,
@@ -6450,7 +6753,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "劝人冷静极常用，也可配 pensar；与 cabeça quente（冲动）相对。",
       "tier": "scene",
-      "rank": 304
+      "rank": 304,
+      "nativeZh": "等明天大家头脑冷静下来，我们再好好谈。"
     },
     {
       "id": 257,
@@ -6471,7 +6775,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "地道欧葡习语表坐不住地期待，字面在跳蚤上，常接 para + 原形。",
       "tier": "scene",
-      "rank": 305
+      "rank": 305,
+      "nativeZh": "我急切地想知道比赛结果，坐立不安了！"
     },
     {
       "id": 260,
@@ -6492,7 +6797,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "常配 quase 夸张表震惊或热晕；para o 口语常缩读成 pró。",
       "tier": "scene",
-      "rank": 306
+      "rank": 306,
+      "nativeZh": "看到修车厂的账单时，我差点吓晕过去！"
     },
     {
       "id": 268,
@@ -6513,7 +6819,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "口语常配 só me apetecia 表恨不得钻地缝；num 为 em + um 缩合。",
       "tier": "scene",
-      "rank": 307
+      "rank": 307,
+      "nativeZh": "在台上绊倒的那一刻，我真想找个地缝钻进去。"
     },
     {
       "id": 270,
@@ -6534,7 +6841,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "也可配 andar 表持续焦躁；os nervos 中 s 在 n 前轻浊化发 j。",
       "tier": "scene",
-      "rank": 308
+      "rank": 308,
+      "nativeZh": "最近变动这么多，我一直神经紧绷、心烦意乱。"
     },
     {
       "id": 271,
@@ -6555,7 +6863,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "极有画面感的欧葡表达，也可配 estar；coração 与 mãos 鼻音饱满。",
       "tier": "scene",
-      "rank": 309
+      "rank": 309,
+      "nativeZh": "在得知你平安到达之前，我的心一直悬在嗓子眼。"
     },
     {
       "id": 274,
@@ -6576,7 +6885,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "既指人心态崩掉（não vás abaixo），也指网络或系统突然挂掉。",
       "tier": "scene",
-      "rank": 310
+      "rank": 310,
+      "nativeZh": "我知道这很难受，但别因为这件事一蹶不振。"
     },
     {
       "id": 275,
@@ -6597,7 +6907,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙本土幽默口语，字面带橄榄油；os azeites 连读 s 浊化发 z。",
       "tier": "scene",
-      "rank": 311
+      "rank": 311,
+      "nativeZh": "今天别跟他说话，他一起床就一肚子火。"
     },
     {
       "id": 276,
@@ -6618,7 +6929,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "地道欧葡俚语，口语也常简说 passar-se；肯定陈述句代词后置。",
       "tier": "scene",
-      "rank": 312
+      "rank": 312,
+      "nativeZh": "看到车被划了，他彻底暴走了。"
     },
     {
       "id": 277,
@@ -6639,7 +6951,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "形象形容“水少一烧就开”；欧葡常用 dantes 表“从前/以前”，非常地道。",
       "tier": "scene",
-      "rank": 313
+      "rank": 313,
+      "nativeZh": "我弟弟一点就着，稍微挑衅一下就发火。"
     },
     {
       "id": 281,
@@ -6660,7 +6973,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "严肃内疚或轻松调侃都常用；remorsos 读开口 ó，常接 por + 原形。",
       "tier": "scene",
-      "rank": 314
+      "rank": 314,
+      "nativeZh": "没去参加她的生日派对，我心里一直很过意不去。"
     },
     {
       "id": 282,
@@ -6681,7 +6995,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "人用间宾代词表示心怀愧疚；consciência 中 sc 在欧葡发轻 sh 音。",
       "tier": "scene",
-      "rank": 315
+      "rank": 315,
+      "nativeZh": "那个谎言至今仍让我良心不安。"
     },
     {
       "id": 283,
@@ -6702,7 +7017,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "常配 não vale a pena；sobre o 欧葡口语连读弱化为 sobru。",
       "tier": "scene",
-      "rank": 316
+      "rank": 316,
+      "nativeZh": "事已至此，现在后悔也没用了。"
     },
     {
       "id": 286,
@@ -6723,7 +7039,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙家喻户晓的经典吐槽梗，带无奈又幽默的让步语气，常配 pronto（行吧）使用。",
       "tier": "scene",
-      "rank": 317
+      "rank": 317,
+      "nativeZh": "行了行了，算你对，别争了，我们换个话题吧。"
     },
     {
       "id": 287,
@@ -6744,7 +7061,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "既可指小孩哭闹，也可调侃大人赌气；birra 中的 rr 在欧葡发清晰的喉擦音。",
       "tier": "scene",
-      "rank": 318
+      "rank": 318,
+      "nativeZh": "你都这么大了，别再为这种事闹脾气了。"
     },
     {
       "id": 289,
@@ -6765,7 +7083,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "形容不满、嫌弃或摆臭脸非常传神；feia 中的 ei 读音带清晰的过渡滑动感。",
       "tier": "scene",
-      "rank": 319
+      "rank": 319,
+      "nativeZh": "我请他留晚一点时，他立刻拉下了脸。"
     },
     {
       "id": 290,
@@ -6786,7 +7105,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "常接介词 a 引出嫌弃对象；nariz 尾 z 停顿时发 sh，遇元音发 z。",
       "tier": "scene",
-      "rank": 320
+      "rank": 320,
+      "nativeZh": "一开始她对这个主意不太感冒，但后来却非常喜欢。"
     },
     {
       "id": 292,
@@ -6807,7 +7127,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙日常一律说 lavar os dentes，不用 escovar。",
       "tier": "scene",
-      "rank": 321
+      "rank": 321,
+      "nativeZh": "我去刷个牙，马上就出门。"
     },
     {
       "id": 295,
@@ -6828,7 +7149,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "铺床固定用 fazer，不用 organizar，常连带整理房间。",
       "tier": "scene",
-      "rank": 322
+      "rank": 322,
+      "nativeZh": "早上出房间前我都会先把床铺整理好。"
     },
     {
       "id": 296,
@@ -6849,7 +7171,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙习惯晾晒衣物，词首 es- 读擦音 /ʃ/，连读极快。",
       "tier": "scene",
-      "rank": 323
+      "rank": 323,
+      "nativeZh": "洗衣机洗好了，我去阳台晾衣服。"
     },
     {
       "id": 297,
@@ -6870,7 +7193,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "可不带宾语泛指熨衣服，日常也常简说 passar a roupa。",
       "tier": "scene",
-      "rank": 324
+      "rank": 324,
+      "nativeZh": "我最讨厌熨衣服了，但明天必须穿这件衬衫。"
     },
     {
       "id": 298,
@@ -6891,7 +7215,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡常用 loiça（也写 louça）统称碗盘餐具，发双元音 oi。",
       "tier": "scene",
-      "rank": 325
+      "rank": 325,
+      "nativeZh": "你做饭，我洗碗，说定了？"
     },
     {
       "id": 299,
@@ -6912,7 +7237,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡扔垃圾用 deitar fora，不用巴葡 jogar fora。",
       "tier": "scene",
-      "rank": 326
+      "rank": 326,
+      "nativeZh": "既然你要出门，能顺便把垃圾扔了吗？"
     },
     {
       "id": 300,
@@ -6933,7 +7259,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "可指收拾房间或整理物品，词尾 r 与 a 自然连读。",
       "tier": "scene",
-      "rank": 327
+      "rank": 327,
+      "nativeZh": "我周六一上午都在收拾屋子。"
     },
     {
       "id": 301,
@@ -6954,7 +7281,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "吸地固定用 passar，不能生译 usar；拖地说 passar esfregona。",
       "tier": "scene",
-      "rank": 328
+      "rank": 328,
+      "nativeZh": "狗掉了好多毛，我得用吸尘器吸一下客厅。"
     },
     {
       "id": 302,
@@ -6975,7 +7303,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡冰箱叫 frigorífico，口语放东西常用 meter。",
       "tier": "scene",
-      "rank": 329
+      "rank": 329,
+      "nativeZh": "把牛奶放进冰箱，免得坏了。"
     },
     {
       "id": 303,
@@ -6996,7 +7325,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "字面“冷得要裂开”，形容刺骨严寒，葡萄牙冬季高频。",
       "tier": "scene",
-      "rank": 330
+      "rank": 330,
+      "nativeZh": "今天冷得刺骨，带上围巾和手套吧。"
     },
     {
       "id": 306,
@@ -7017,7 +7347,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "叮嘱多穿衣服几乎必说 Agasalha-te bem，地道高频。",
       "tier": "scene",
-      "rank": 331
+      "rank": 331,
+      "nativeZh": "多穿点衣服，今天外面风很大。"
     },
     {
       "id": 307,
@@ -7038,7 +7369,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "穿衣用 vestir，但穿鞋袜、戴手套必须用 calçar，别混淆。",
       "tier": "scene",
-      "rank": 332
+      "rank": 332,
+      "nativeZh": "稍等一下，我正在穿鞋。"
     },
     {
       "id": 308,
@@ -7059,7 +7391,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "à pressa 意为“仓促地”，带重音符号 à，口语连读紧凑。",
       "tier": "scene",
-      "rank": 333
+      "rank": 333,
+      "nativeZh": "我起晚了，只好匆匆忙忙穿好衣服。"
     },
     {
       "id": 310,
@@ -7080,7 +7413,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡斑马线叫 passadeira（非 faixa），ss 发清音。",
       "tier": "scene",
-      "rank": 334
+      "rank": 334,
+      "nativeZh": "小心点，过马路一定要走斑马线。"
     },
     {
       "id": 312,
@@ -7101,7 +7435,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡加油站口语叫 bomba，加油常用 meter gasolina。",
       "tier": "scene",
-      "rank": 335
+      "rank": 335,
+      "nativeZh": "上高速公路前我得去加油站加点油。"
     },
     {
       "id": 314,
@@ -7122,7 +7457,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡火车叫 comboio（非 trem），口语 perder o 连读弱化。",
       "tier": "scene",
-      "rank": 336
+      "rank": 336,
+      "nativeZh": "我一路跑去车站，结果还是差两分钟没赶上火车。"
     },
     {
       "id": 315,
@@ -7143,7 +7479,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "有轨电车在葡萄牙叫 elétrico（非 bonde），里斯本高频词。",
       "tier": "scene",
-      "rank": 337
+      "rank": 337,
+      "nativeZh": "去市中心的话，我们就在拐角这里坐有轨电车就行。"
     },
     {
       "id": 316,
@@ -7164,7 +7501,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "地铁换乘说 trocar 或 mudar de linha，后接单数无冠词。",
       "tier": "scene",
-      "rank": 338
+      "rank": 338,
+      "nativeZh": "你得在 Alameda 站下车，换乘绿线。"
     },
     {
       "id": 317,
@@ -7185,7 +7523,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙通勤族每月给公交月票充值都说 carregar o passe。",
       "tier": "scene",
-      "rank": 339
+      "rank": 339,
+      "nativeZh": "已经月底了，我可不能忘了给交通卡充值。"
     },
     {
       "id": 318,
@@ -7206,7 +7545,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "收拾行李固定用 fazer a mala，拆行李说 desfazer a mala。",
       "tier": "scene",
-      "rank": 340
+      "rank": 340,
+      "nativeZh": "明天早上的航班，我行李都还没开始收拾。"
     },
     {
       "id": 319,
@@ -7227,7 +7567,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡赶公交、火车、飞机统用 apanhar，一词通吃各类出行。",
       "tier": "scene",
-      "rank": 341
+      "rank": 341,
+      "nativeZh": "为了赶上飞机，我们六点就得在机场。"
     },
     {
       "id": 320,
@@ -7248,7 +7589,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "passar por 与定冠词 a 缩合为 pela，机场过安检常用。",
       "tier": "scene",
-      "rank": 342
+      "rank": 342,
+      "nativeZh": "我们现在就去过安检吧，队伍看起来好长。"
     },
     {
       "id": 326,
@@ -7269,7 +7611,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "fechar 只是关门，用钥匙锁死必须说 trancar a porta。",
       "tier": "scene",
-      "rank": 343
+      "rank": 343,
+      "nativeZh": "出门时别忘了用钥匙锁门。"
     },
     {
       "id": 327,
@@ -7290,7 +7633,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "须配介词 de；否定句代词前置为 não te esqueças。",
       "tier": "scene",
-      "rank": 344
+      "rank": 344,
+      "nativeZh": "真倒霉，我把钥匙忘在家里了！"
     },
     {
       "id": 329,
@@ -7311,7 +7655,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡健身房固定叫 ginásio（绝非 academia），高频词。",
       "tier": "scene",
-      "rank": 345
+      "rank": 345,
+      "nativeZh": "我尽量一下班就去健身房，免得懒下来不想动。"
     },
     {
       "id": 330,
@@ -7332,7 +7677,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡极爱用 dar uma + 动作名词表示轻松做一次，地道自然。",
       "tier": "scene",
-      "rank": 346
+      "rank": 346,
+      "nativeZh": "趁着太阳还没落山，我去河边跑个步。"
     },
     {
       "id": 331,
@@ -7353,7 +7699,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "比 dormir mal 更生动，地道表达“熬过没睡好的一整宿”。",
       "tier": "scene",
-      "rank": 347
+      "rank": 347,
+      "nativeZh": "天太热了，我昨晚没睡好，醒来困得要命。"
     },
     {
       "id": 332,
@@ -7374,7 +7721,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "比喻睡得像石头一样沉，葡萄牙人聊深度睡眠时极常用。",
       "tier": "scene",
-      "rank": 348
+      "rank": 348,
+      "nativeZh": "旅途太累了，我睡得像死猪一样沉。"
     },
     {
       "id": 335,
@@ -7395,7 +7743,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "线上线下参会均用此语，进行体须用 estar a entrar。",
       "tier": "scene",
-      "rank": 349
+      "rank": 349,
+      "nativeZh": "我正在进会议室，请稍等一秒我开一下摄像头。"
     },
     {
       "id": 336,
@@ -7416,7 +7765,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "adiar 专指推迟延期，比 mudar para depois 更专业。",
       "tier": "scene",
-      "rank": 350
+      "rank": 350,
+      "nativeZh": "因为总监不在，我们得把会议推迟到周四。"
     },
     {
       "id": 337,
@@ -7437,7 +7787,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡固定说 partilhar o ecrã，绝不用巴葡 tela。",
       "tier": "scene",
-      "rank": 351
+      "rank": 351,
+      "nativeZh": "我来共享屏幕，给大家看一下本季度的数据。"
     },
     {
       "id": 338,
@@ -7458,7 +7809,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "记笔记用 tomar/tirar notas；欧葡团队拼作 equipa。",
       "tier": "scene",
-      "rank": 352
+      "rank": 352,
+      "nativeZh": "客户发言的时候我来做笔记，之后发给团队。"
     },
     {
       "id": 340,
@@ -7479,7 +7831,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "职场讨论比 fazer uma pergunta 更专业，指点出待议事项。",
       "tier": "scene",
-      "rank": 353
+      "rank": 353,
+      "nativeZh": "在结束会议之前，我想提出一个重要问题。"
     },
     {
       "id": 341,
@@ -7500,7 +7853,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "字面“摆到桌面上”，指把条件或矛盾摊开谈，谈判高频词。",
       "tier": "scene",
-      "rank": 354
+      "rank": 354,
+      "nativeZh": "做决定之前，把所有方案都摆到桌面上讨论是很重要的。"
     },
     {
       "id": 342,
@@ -7521,7 +7875,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "职场 e-mail 按英文读音，肯定句宾格代词后置 envio-te。",
       "tier": "scene",
-      "rank": 355
+      "rank": 355,
+      "nativeZh": "一散会我就把总结发邮件给你。"
     },
     {
       "id": 343,
@@ -7542,7 +7897,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "responder 接间接宾语必须带介词 a，因此写作 ao e-mail。",
       "tier": "scene",
-      "rank": 356
+      "rank": 356,
+      "nativeZh": "抱歉这么久才回复您的邮件。"
     },
     {
       "id": 344,
@@ -7563,7 +7919,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "发邮件抄送最自然说法，也常用 pôr em CC 或 em conhecimento。",
       "tier": "scene",
-      "rank": 357
+      "rank": 357,
+      "nativeZh": "回复客户的时候，请抄送我一下。"
     },
     {
       "id": 345,
@@ -7584,7 +7941,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡电脑文件固定叫 ficheiro（非 arquivo），x 发 /ks/。",
       "tier": "scene",
-      "rank": 358
+      "rank": 358,
+      "nativeZh": "不好意思，上一封邮件我忘了添加附件！"
     },
     {
       "id": 346,
@@ -7605,7 +7963,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "邮箱“转发”在欧葡固定用 encaminhar 或 reencaminhar。",
       "tier": "scene",
-      "rank": 359
+      "rank": 359,
+      "nativeZh": "我把客户的邮件转发给你，你看看具体内容。"
     },
     {
       "id": 348,
@@ -7626,7 +7985,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "前台转接电话高频词；欧葡常尊称本科毕业生 doutor/a。",
       "tier": "scene",
-      "rank": 360
+      "rank": 360,
+      "nativeZh": "请稍候，我帮您把电话转接到商务部。"
     },
     {
       "id": 349,
@@ -7647,7 +8007,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "职场留痕必用，por escrito 无冠词，口语 por 弱化连读。",
       "tier": "scene",
-      "rank": 361
+      "rank": 361,
+      "nativeZh": "为了避免误会，我倾向于把所有事情都用书面形式确认。"
     },
     {
       "id": 350,
@@ -7668,7 +8029,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "按时完成固定配 cumprir，违期则说 falhar o prazo。",
       "tier": "scene",
-      "rank": 362
+      "rank": 362,
+      "nativeZh": "只要整个团队齐心协力，我们按时完成肯定没问题。"
     },
     {
       "id": 352,
@@ -7689,7 +8051,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "后接名词时 a 与冠词缩合为 ao/à，后接动词原形直接用 a。",
       "tier": "scene",
-      "rank": 363
+      "rank": 363,
+      "nativeZh": "今天我们得优先处理老客户的订单。"
     },
     {
       "id": 353,
@@ -7710,7 +8073,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "职场延长截止日期常用 estender 或 alargar o prazo。",
       "tier": "scene",
-      "rank": 364
+      "rank": 364,
+      "nativeZh": "你觉得客户会同意把期限延长到周一吗？"
     },
     {
       "id": 354,
@@ -7731,7 +8095,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "婉拒临时约会的高频托词，也说 estar com a agenda cheia。",
       "tier": "scene",
-      "rank": 365
+      "rank": 365,
+      "nativeZh": "我今天日程排满了，明天早上才能跟你聊。"
     },
     {
       "id": 355,
@@ -7752,7 +8117,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "注意用介词 sob（在…下）而非 sobre，求职面试高频表达。",
       "tier": "scene",
-      "rank": 366
+      "rank": 366,
+      "nativeZh": "在这个行业，必须学会在高压下工作且保持冷静。"
     },
     {
       "id": 356,
@@ -7773,7 +8139,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "despachar 是欧葡灵魂口语词，指抓紧利索干完活，接地气。",
       "tier": "scene",
-      "rank": 367
+      "rank": 367,
+      "nativeZh": "去吃午饭前，让我先把积压的工作处理完。"
     },
     {
       "id": 357,
@@ -7794,7 +8161,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "书面用 horas extraordinárias，口语常简称 horas extras。",
       "tier": "scene",
-      "rank": 368
+      "rank": 368,
+      "nativeZh": "这周为了按时交付项目，我们大家都在加班。"
     },
     {
       "id": 358,
@@ -7815,7 +8183,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙请年假最地道说法是 meter férias，férias 永远复数。",
       "tier": "scene",
-      "rank": 369
+      "rank": 369,
+      "nativeZh": "今年我想九月休假，避开八月的人潮。"
     },
     {
       "id": 359,
@@ -7836,7 +8205,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "baixa 是病假条简称，葡萄牙请病假清一色说 meter baixa。",
       "tier": "scene",
-      "rank": 370
+      "rank": 370,
+      "nativeZh": "丽塔得了重感冒，只好请了一周病假。"
     },
     {
       "id": 360,
@@ -7857,7 +8227,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "folga 指工作日休假或调休，estar de folga 是打工族必备词。",
       "tier": "scene",
-      "rank": 371
+      "rank": 371,
+      "nativeZh": "我打算周五请一天假，去处理点私事。"
     },
     {
       "id": 361,
@@ -7878,7 +8249,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡远程办公常用此语或 teletrabalho，少用 home office。",
       "tier": "scene",
-      "rank": 372
+      "rank": 372,
+      "nativeZh": "每周三和周五我通常在家办公。"
     },
     {
       "id": 362,
@@ -7899,7 +8271,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "既指每日到点上班当班，也指新员工正式报到入职，本土高频。",
       "tier": "scene",
-      "rank": 373
+      "rank": 373,
+      "nativeZh": "你明天早上几点上班？"
     },
     {
       "id": 365,
@@ -7920,7 +8293,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "feedback 在葡萄牙职场高频，常配 dar/receber/pedir。",
       "tier": "scene",
-      "rank": 374
+      "rank": 374,
+      "nativeZh": "你看完文件后，明天之前能给我反馈吗？"
     },
     {
       "id": 366,
@@ -7941,7 +8315,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "比 pedir ajuda 更显职场正式体面，常用于跨部门求助或要资源。",
       "tier": "scene",
-      "rank": 375
+      "rank": 375,
+      "nativeZh": "如果工作量增加，我们就得向 IT 团队请求支援。"
     },
     {
       "id": 367,
@@ -7962,7 +8337,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "团队分工用 dividir 或 distribuir，前者更偏平等商量。",
       "tier": "scene",
-      "rank": 376
+      "rank": 376,
+      "nativeZh": "开始之前我们先分一下工，免得大家重复劳动。"
     },
     {
       "id": 368,
@@ -7983,7 +8359,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "源自部长交接公文包，是葡萄牙职场表示工作交接最传神的习语。",
       "tier": "scene",
-      "rank": 377
+      "rank": 377,
+      "nativeZh": "去度假前，我会把工作交接给伊内丝。"
     },
     {
       "id": 369,
@@ -8004,7 +8381,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "现代职场高频短语，nh 发腭化鼻音 /ɲ/，读音流畅。",
       "tier": "scene",
-      "rank": 378
+      "rank": 378,
+      "nativeZh": "我们最好打个简短的电话，和客户对齐一下预期。"
     },
     {
       "id": 370,
@@ -8025,7 +8403,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "固定结构 manter alguém ao corrente，汇报进展很专业。",
       "tier": "scene",
-      "rank": 379
+      "rank": 379,
+      "nativeZh": "别担心，有任何进展我都会随时通知你。"
     },
     {
       "id": 372,
@@ -8046,7 +8425,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "apresentar 兼具“提交”和“口头演示汇报”两层含义。",
       "tier": "scene",
-      "rank": 380
+      "rank": 380,
+      "nativeZh": "周五我得向管理层汇报月度报告。"
     },
     {
       "id": 373,
@@ -8067,7 +8447,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "职场结项、谈成生意极爱用 fechar，非常地道高频。",
       "tier": "scene",
-      "rank": 381
+      "rank": 381,
+      "nativeZh": "就差签署最终纪要，我们这个项目就能结项了。"
     },
     {
       "id": 374,
@@ -8088,7 +8469,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "简历常简说 CV 或 currículo，固定配 enviar/mandar。",
       "tier": "scene",
-      "rank": 382
+      "rank": 382,
+      "nativeZh": "我在领英上看到一个不错的职位，今天就把简历发过去。"
     },
     {
       "id": 375,
@@ -8109,7 +8491,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "反身动词固定配介词 a，遇定冠词缩合为 à vaga。",
       "tier": "scene",
-      "rank": 383
+      "rank": 383,
+      "nativeZh": "我决定申请一个数字营销领域的职位。"
     },
     {
       "id": 376,
@@ -8130,7 +8513,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "去面试用介词 a；说面试进展顺利，欧葡最地道是 correu bem。",
       "tier": "scene",
-      "rank": 384
+      "rank": 384,
+      "nativeZh": "明天早上我要去里斯本一家公司参加面试。"
     },
     {
       "id": 377,
@@ -8151,7 +8535,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙永久合同叫 contrato sem termo，定期叫 a termo。",
       "tier": "scene",
-      "rank": 385
+      "rank": 385,
+      "nativeZh": "我被录用了，下周一就去签合同！"
     },
     {
       "id": 378,
@@ -8172,7 +8557,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡谈月薪极高频用 ordenado（同 salário），地道本土词汇。",
       "tier": "scene",
-      "rank": 386
+      "rank": 386,
+      "nativeZh": "二面的时候我们终于要谈薪资和福利了。"
     },
     {
       "id": 379,
@@ -8193,7 +8579,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "完整为 pedir um aumento de ordenado，职场简说人人都懂。",
       "tier": "scene",
-      "rank": 387
+      "rank": 387,
+      "nativeZh": "我在这里干了三年，绩效一直不错，我打算申请加薪。"
     },
     {
       "id": 380,
@@ -8214,7 +8601,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "正式提辞职用此语，葡萄牙口语也常说 meter a carta。",
       "tier": "scene",
-      "rank": 388
+      "rank": 388,
+      "nativeZh": "他收到了一份无法拒绝的邀约，昨天决定提交辞呈了。"
     },
     {
       "id": 382,
@@ -8235,7 +8623,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "bica 是里斯本对浓缩咖啡的昵称，波尔图则叫 cimbalino；se faz favor 常吞音念成 s'faz f'vor。",
       "tier": "scene",
-      "rank": 389
+      "rank": 389,
+      "nativeZh": "您好，请给我来一杯意式浓缩咖啡。"
     },
     {
       "id": 383,
@@ -8256,7 +8645,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙浓缩默认只装半杯左右，想喝满杯且口感稍淡一点就点 café cheio。",
       "tier": "scene",
-      "rank": 390
+      "rank": 390,
+      "nativeZh": "请给我一杯满杯黑咖啡。"
     },
     {
       "id": 384,
@@ -8277,7 +8667,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "想喝最浓醇的意式浓缩就说 café curto；如果再少水甚至可以说 italiana。",
       "tier": "scene",
-      "rank": 391
+      "rank": 391,
+      "nativeZh": "我要一杯短萃浓缩咖啡，谢谢。"
     },
     {
       "id": 385,
@@ -8298,7 +8689,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "加一点点奶的浓缩在葡萄牙也常直接简称 pingado，点单时说 um pingado 同样地道。",
       "tier": "scene",
-      "rank": 392
+      "rank": 392,
+      "nativeZh": "请给我一杯加少许牛奶的浓缩咖啡。"
     },
     {
       "id": 386,
@@ -8319,7 +8711,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "meia de leite 用大陶瓷杯装，奶量比 galão 少；注意欧葡的杯子叫 chávena。",
       "tier": "scene",
-      "rank": 393
+      "rank": 393,
+      "nativeZh": "早上好，我想要一杯半奶咖啡和一份烤吐司。"
     },
     {
       "id": 387,
@@ -8340,7 +8733,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "galão 装在高玻璃杯里，约四分之三都是热奶，可加 claro（淡）或 escuro（浓）。",
       "tier": "scene",
-      "rank": 394
+      "rank": 394,
+      "nativeZh": "请给我一杯咖啡味浓一点的拿铁（加奶高杯咖啡）。"
     },
     {
       "id": 388,
@@ -8361,7 +8755,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙老饕极看重杯温，说 em chávena escaldada 店员就会先用蒸汽烫热杯子。",
       "tier": "scene",
-      "rank": 395
+      "rank": 395,
+      "nativeZh": "请给我一杯用热水烫过杯子的浓缩咖啡。"
     },
     {
       "id": 389,
@@ -8382,7 +8777,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙一律说 sumo（绝对不说巴西的 suco），鲜榨橙汁是 sumo de laranja natural。",
       "tier": "scene",
-      "rank": 396
+      "rank": 396,
+      "nativeZh": "你们有鲜榨橙汁吗？"
     },
     {
       "id": 390,
@@ -8403,7 +8799,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "在里斯本叫 imperial，去波尔图和北部一定要改口叫 um fino，两种说法地域界线分明。",
       "tier": "scene",
-      "rank": 397
+      "rank": 397,
+      "nativeZh": "请给我来一杯冰镇生啤。"
     },
     {
       "id": 391,
@@ -8424,7 +8821,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙咖啡馆经典简餐，点单常被问要 pão de forma（吐司片）还是 pão caseiro（农家面包）。",
       "tier": "scene",
-      "rank": 398
+      "rank": 398,
+      "nativeZh": "请给我一份方包火腿芝士热压三明治。"
     },
     {
       "id": 392,
@@ -8445,7 +8843,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "不想店员抹太多黄油时，可加上 com manteiga à parte（黄油另外放），非常实用。",
       "tier": "scene",
-      "rank": 399
+      "rank": 399,
+      "nativeZh": "我想要一份烤吐司，黄油另外放。"
     },
     {
       "id": 393,
@@ -8466,7 +8865,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "复数是 pastéis de nata；在贝伦老店外全国统称 pastel de nata，搭配肉桂粉 canela 最地道。",
       "tier": "scene",
-      "rank": 400
+      "rank": 400,
+      "nativeZh": "请给我两个葡式蛋挞和一杯意式浓缩咖啡。"
     },
     {
       "id": 394,
@@ -8487,7 +8887,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "要常温水说 água natural，要冰水说 água fresca；词尾 s 在欧葡一律发清音 sh。",
       "tier": "scene",
-      "rank": 401
+      "rank": 401,
+      "nativeZh": "请给我们拿一瓶矿泉水。"
     },
     {
       "id": 395,
@@ -8508,7 +8909,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙最国民的气泡水品牌是 Água das Pedras，本地人常直接点 uma Pedras com limão。",
       "tier": "scene",
-      "rank": 402
+      "rank": 402,
+      "nativeZh": "配餐我想要一杯加柠檬的气泡水。"
     },
     {
       "id": 396,
@@ -8529,7 +8931,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "堂食是 para comer aqui 或 para aqui，打包带走一律用 para levar，口语常缩读成 p'ra levar。",
       "tier": "scene",
-      "rank": 403
+      "rank": 403,
+      "nativeZh": "是在这里吃还是打包带走？"
     },
     {
       "id": 397,
@@ -8550,7 +8953,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "打电话订座直接说 Queria reservar mesa para... 即可，不需要加不定冠词 uma 也很自然。",
       "tier": "scene",
-      "rank": 404
+      "rank": 404,
+      "nativeZh": "下午好，我想预订今天晚上的桌子。"
     },
     {
       "id": 398,
@@ -8571,7 +8975,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "进餐厅没有预约时，最简洁的问法就是 Boa noite, têm mesa para dois/três/quatro?。",
       "tier": "scene",
-      "rank": 405
+      "rank": 405,
+      "nativeZh": "晚上好，请问有两人桌吗？"
     },
     {
       "id": 399,
@@ -8592,7 +8997,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙传统小馆（tasca）工作日午市必点 prato do dia，性价比极高且最能吃到家常味。",
       "tier": "scene",
-      "rank": 406
+      "rank": 406,
+      "nativeZh": "不好意思，今天的每日特餐是什么？"
     },
     {
       "id": 400,
@@ -8613,7 +9019,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙传统餐厅的整份常够 2-3 人吃，一人用餐务必问一声有没有 meia dose。",
       "tier": "scene",
-      "rank": 407
+      "rank": 407,
+      "nativeZh": "我们可以点半份鸭肉饭吗？"
     },
     {
       "id": 401,
@@ -8634,7 +9041,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "菜单上常并列标出 1/2 dose 和 1 dose（或 dose inteira），两人拼一份 dose inteira 很常见。",
       "tier": "scene",
-      "rank": 408
+      "rank": 408,
+      "nativeZh": "因为我们有两个人，就点一整份吧。"
     },
     {
       "id": 402,
@@ -8655,7 +9063,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡口语几乎必用强调疑问结构 o que é que，语速快时会连读吞成 o qué qu'recomenda。",
       "tier": "scene",
-      "rank": 409
+      "rank": 409,
+      "nativeZh": "我们是第一次来这里，您有什么推荐吗？"
     },
     {
       "id": 403,
@@ -8676,7 +9085,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙餐厅端上来的面包、橄榄和芝士不是免费的，只要没动口就可以礼貌退掉不花钱。",
       "tier": "scene",
-      "rank": 410
+      "rank": 410,
+      "nativeZh": "不好意思，我们不要餐前小吃，可以撤走。"
     },
     {
       "id": 404,
@@ -8697,7 +9107,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "点牛排 bife 或汉堡时必被问火候：bem passado（全熟）、médio/no ponto（适中）、mal passado（偏生）。",
       "tier": "scene",
-      "rank": 411
+      "rank": 411,
+      "nativeZh": "牛排请帮我做全熟，谢谢。"
     },
     {
       "id": 405,
@@ -8718,7 +9129,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "如果修饰阴性名词 carne 时配合变为 mal passada，修饰阳性名词 bife 则用 mal passado。",
       "tier": "scene",
-      "rank": 412
+      "rank": 412,
+      "nativeZh": "我的牛排可以做成三分熟。"
     },
     {
       "id": 406,
@@ -8739,7 +9151,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "既可用来点五至七分熟的牛排，也可用来夸海鲜饭、意面或烤鱼火候恰到好处。",
       "tier": "scene",
-      "rank": 413
+      "rank": 413,
+      "nativeZh": "这道米兰德萨烤牛排火候真是恰到好处！"
     },
     {
       "id": 407,
@@ -8760,7 +9173,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡菜极爱放洋葱 cebola 和香菜 coentros，不吃香菜直接套用 sem coentros 即可。",
       "tier": "scene",
-      "rank": 414
+      "rank": 414,
+      "nativeZh": "沙拉可以不放洋葱吗，谢谢？"
     },
     {
       "id": 408,
@@ -8781,7 +9195,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "女性说话时把形容词改为阴性 sou alérgica a；常见过敏原：marisco（海鲜）、glúten（麸质）。",
       "tier": "scene",
-      "rank": 415
+      "rank": 415,
+      "nativeZh": "请注意，我对海鲜过敏。"
     },
     {
       "id": 409,
@@ -8802,7 +9217,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "与 estar com fome（饿了）成对使用，比 não tenho fome 更强调当下状态。",
       "tier": "scene",
-      "rank": 416
+      "rank": 416,
+      "nativeZh": "我今天吃得晚，现在还不饿。"
     },
     {
       "id": 410,
@@ -8823,7 +9239,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "非常地道的口语，女性说 estou cheia；正式场合也可说 estou satisfeito/a。",
       "tier": "scene",
-      "rank": 417
+      "rank": 417,
+      "nativeZh": "哎呀，我已经吃饱了，实在吃不下了！"
     },
     {
       "id": 411,
@@ -8844,7 +9261,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "字面是“杀死饥饿”，在葡萄牙口语里极其高频，表达简单吃一口先扛住饿意。",
       "tier": "scene",
-      "rank": 418
+      "rank": 418,
+      "nativeZh": "我吃个三明治先垫垫肚子。"
     },
     {
       "id": 412,
@@ -8865,7 +9283,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "和 matar a fome 是黄金搭档，注意 sede 里的第一个 e 读闭口音 ê，别和重音不同的词混淆。",
       "tier": "scene",
-      "rank": 419
+      "rank": 419,
+      "nativeZh": "解渴没有什么比喝冰水更痛快的了。"
     },
     {
       "id": 413,
@@ -8886,7 +9305,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "形容食物香气或卖相极其诱人，也可用 deixar com água na boca 表示“让人馋得流口水”。",
       "tier": "scene",
-      "rank": 420
+      "rank": 420,
+      "nativeZh": "光是闻到香味我就已经流口水了。"
     },
     {
       "id": 414,
@@ -8907,7 +9327,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡常用 partilhar（分享/拼着吃），在葡萄牙的 petiscos（下酒小菜馆）里几乎人人这么吃。",
       "tier": "scene",
-      "rank": 421
+      "rank": 421,
+      "nativeZh": "我们点三个下酒小菜大家一起分着吃吧？"
     },
     {
       "id": 415,
@@ -8928,7 +9349,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙餐后服务员常问 Sobremesa ou café?，可以顺势点一道当地甜点或直接喝浓缩。",
       "tier": "scene",
-      "rank": 422
+      "rank": 422,
+      "nativeZh": "我们可以点甜点了吗？"
     },
     {
       "id": 416,
@@ -8949,7 +9371,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙把菜单叫 ementa 或 carta（绝不说巴西的 cardápio），服务员叫 empregado de mesa。",
       "tier": "scene",
-      "rank": 423
+      "rank": 423,
+      "nativeZh": "不好意思，可以拿一下菜单吗？"
     },
     {
       "id": 419,
@@ -8970,7 +9393,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙餐饮、医疗、房租开 fatura com contribuinte 可在 e-Fatura 抵扣年度个人所得税 IRS。",
       "tier": "scene",
-      "rank": 424
+      "rank": 424,
+      "nativeZh": "请帮我开具带税号的发票。"
     },
     {
       "id": 420,
@@ -8991,7 +9415,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "Multibanco 是葡萄牙国民银行卡及 ATM 网络，部分老店只收本土 Multibanco 不收境外 Visa/Mastercard。",
       "tier": "scene",
-      "rank": 425
+      "rank": 425,
+      "nativeZh": "可以刷银行卡吗？"
     },
     {
       "id": 421,
@@ -9012,7 +9437,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "注意介词是 em dinheiro，不是 com dinheiro；小咖啡馆和集市随身带几张小额现金很稳妥。",
       "tier": "scene",
-      "rank": 426
+      "rank": 426,
+      "nativeZh": "不好意思，今天只收现金。"
     },
     {
       "id": 422,
@@ -9033,7 +9459,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "MB Way 是葡萄牙普及率最高的手机支付与好友转账工具，字母按葡语或英语读作 eme-bê-uêi。",
       "tier": "scene",
-      "rank": 427
+      "rank": 427,
+      "nativeZh": "支持 MB Way 手机支付吗？"
     },
     {
       "id": 423,
@@ -9054,7 +9481,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "对长辈或陌生服务员用礼貌第三人称 Pode ficar com o troco，熟店或同龄人直接说 fica com o troco。",
       "tier": "scene",
-      "rank": 428
+      "rank": 428,
+      "nativeZh": "正合适，零钱不用找了，谢谢。"
     },
     {
       "id": 424,
@@ -9075,7 +9503,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙没有强制小费文化，普通咖啡馆不给小费，正餐非常满意时留 5%-10% 或凑整即可。",
       "tier": "scene",
-      "rank": 429
+      "rank": 429,
+      "nativeZh": "在葡萄牙并不是必须给小费的。"
     },
     {
       "id": 425,
@@ -9096,7 +9525,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡购物小票叫 talão（换货小票叫 talão de oferta），退换货和电器保修全凭这张纸。",
       "tier": "scene",
-      "rank": 430
+      "rank": 430,
+      "nativeZh": "最好把小票留着，万一需要退换呢。"
     },
     {
       "id": 426,
@@ -9117,7 +9547,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙超市塑料袋和纸袋均需付费，收银员语速快时会连读成 quersaco，自带环保袋很普遍。",
       "tier": "scene",
-      "rank": 431
+      "rank": 431,
+      "nativeZh": "需要袋子吗，还是您自己带了？"
     },
     {
       "id": 427,
@@ -9138,7 +9569,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "指日常短期特价促销；超市里常还会看到 50% em cartão（半价返到会员卡里，下次抵扣）。",
       "tier": "scene",
-      "rank": 432
+      "rank": 432,
+      "nativeZh": "趁着橄榄油打折，我赶紧买了。"
     },
     {
       "id": 428,
@@ -9159,7 +9591,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "saldos 专指季节性大清仓（每年 1 月冬促和 7-8 月夏促），比 promoção 折扣力度更大。",
       "tier": "scene",
-      "rank": 433
+      "rank": 433,
+      "nativeZh": "市中心的商店全都开始大减价了。"
     },
     {
       "id": 429,
@@ -9180,7 +9613,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "超市价签上常简写成 Leve 2 Pague 1 或 Leve 3 Pague 2，逛 Pingo Doce 和 Continente 必认。",
       "tier": "scene",
-      "rank": 434
+      "rank": 434,
+      "nativeZh": "这些酸奶买一送一。"
     },
     {
       "id": 430,
@@ -9201,7 +9635,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "注意欧葡 camisola 指长袖毛衣或卫衣，T 恤叫 t-shirt；退换货通常要求保留吊牌 etiqueta。",
       "tier": "scene",
-      "rank": 435
+      "rank": 435,
+      "nativeZh": "早上好，我想换一下这件毛衣。"
     },
     {
       "id": 431,
@@ -9222,7 +9657,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙实体店有时只给换货或代金券 vale，网购则依法享有 14 天无理由退货退款权。",
       "tier": "scene",
-      "rank": 436
+      "rank": 436,
+      "nativeZh": "这件商品寄过来时就坏了，所以我要申请退款。"
     },
     {
       "id": 432,
@@ -9243,7 +9679,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "试衣间在葡萄牙叫 provadores，店员问 Precisa de ajuda? 时不想被打扰可回 Estou só a ver。",
       "tier": "scene",
-      "rank": 437
+      "rank": 437,
+      "nativeZh": "试衣间在哪里？我想试一下衣服。"
     },
     {
       "id": 433,
@@ -9264,7 +9701,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "说衣服鞋子合不合身时，servir 的主语是衣物，人用间接宾语代词：serve-me bem（我很合身）。",
       "tier": "scene",
-      "rank": 438
+      "rank": 438,
+      "nativeZh": "这双鞋穿在我脚上非常合脚。"
     },
     {
       "id": 435,
@@ -9285,7 +9723,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "委婉提意见时常加 um bocadinho（一点点），这是葡萄牙本土最高频的“稍微”说法。",
       "tier": "scene",
-      "rank": 439
+      "rank": 439,
+      "nativeZh": "今天的汤稍微有点咸。"
     },
     {
       "id": 436,
@@ -9306,7 +9745,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "也可说 estar insosso（寡淡无味），在餐桌上要盐瓶直接说 Pode passar o sal, se faz favor?。",
       "tier": "scene",
-      "rank": 440
+      "rank": 440,
+      "nativeZh": "把盐罐递给我一下，肉没什么咸味。"
     },
     {
       "id": 437,
@@ -9327,7 +9767,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "不仅用于烹饪提味，还能用于穿衣搭配或家居布置，形容画龙点睛的一笔。",
       "tier": "scene",
-      "rank": 441
+      "rank": 441,
+      "nativeZh": "最后淋上橄榄油能给这道菜增添一丝清爽的风味。"
     },
     {
       "id": 439,
@@ -9348,7 +9789,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙办公室茶水间必备表达；注意“热一下”常用 aquecer，不要直译成 fazer quente。",
       "tier": "scene",
-      "rank": 442
+      "rank": 442,
+      "nativeZh": "如果汤凉了，你可以用微波炉热一下。"
     },
     {
       "id": 441,
@@ -9369,7 +9811,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡租房产（房子、房间、商铺）一律用 arrendar，而 alugar 主要用于租车等动产。",
       "tier": "scene",
-      "rank": 443
+      "rank": 443,
+      "nativeZh": "我正在找地铁站附近的单间出租。"
     },
     {
       "id": 442,
@@ -9390,7 +9833,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "在葡萄牙正规租房，房东须把 contrato de arrendamento 登记到税务局 Finanças 才有效。",
       "tier": "scene",
-      "rank": 444
+      "rank": 444,
+      "nativeZh": "房东会在税务局登记租房合同。"
     },
     {
       "id": 443,
@@ -9411,7 +9855,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙房租叫 renda（绝不说巴西的 aluguel），工资叫 ordenado 或 salário，非常本土化。",
       "tier": "scene",
-      "rank": 445
+      "rank": 445,
+      "nativeZh": "我必须在每个月八号之前交房租。"
     },
     {
       "id": 444,
@@ -9432,7 +9877,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙租房签约常见一押一付或两押一付，押金专称 caução，退房验收无损后退回。",
       "tier": "scene",
-      "rank": 446
+      "rank": 446,
+      "nativeZh": "签合同时我得付两个月的押金。"
     },
     {
       "id": 445,
@@ -9453,7 +9899,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "在 Idealista 等葡萄牙租房网站上，先确认是 com despesas incluídas 还是 despesas à parte（杂费另计）。",
       "tier": "scene",
-      "rank": 447
+      "rank": 447,
+      "nativeZh": "这个房间每月五百欧元，水电杂费全包。"
     },
     {
       "id": 446,
@@ -9474,7 +9921,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "房东在欧葡叫 senhorio（女房东叫 senhoria），房客叫 inquilino/a，租房沟通必背词。",
       "tier": "scene",
-      "rank": 448
+      "rank": 448,
+      "nativeZh": "洗衣机坏了，我得跟房东说一声。"
     },
     {
       "id": 447,
@@ -9495,7 +9943,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "正规房租收据叫 recibo de renda eletrónico，由房东在 Portal das Finanças 开出，可用于个税抵扣。",
       "tier": "scene",
-      "rank": 449
+      "rank": 449,
+      "nativeZh": "我房东每个月都会开具电子房租收据。"
     },
     {
       "id": 449,
@@ -9516,7 +9965,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "同理，漏气叫 fuga de gás；发现漏水先找总阀 torneira de segurança，再联系房东或物业。",
       "tier": "scene",
-      "rank": 450
+      "rank": 450,
+      "nativeZh": "我觉得洗碗池下面好像漏水了。"
     },
     {
       "id": 450,
@@ -9537,7 +9987,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "停电用 faltar a luz，停水用 faltar a água，断网则常说 ficar sem internet 或 cair a net。",
       "tier": "scene",
-      "rank": 451
+      "rank": 451,
+      "nativeZh": "因为打雷暴雨，整条街都停电了。"
     },
     {
       "id": 451,
@@ -9558,7 +10009,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙老房子配电功率常偏小，同时开烤箱和取暖器极易跳闸，电箱叫 quadro elétrico。",
       "tier": "scene",
-      "rank": 452
+      "rank": 452,
+      "nativeZh": "我同时开了烤箱和取暖器，结果电闸跳闸了。"
     },
     {
       "id": 452,
@@ -9579,7 +10031,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡水管工叫 canalizador（非巴葡 encanador），电工叫 eletricista，维修用动词 arranjar。",
       "tier": "scene",
-      "rank": 453
+      "rank": 453,
+      "nativeZh": "下水道堵了，我们得叫水管工来修。"
     },
     {
       "id": 453,
@@ -9600,7 +10053,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙很多老门带自动碰锁，出门一顺手就锁死；开锁匠叫 serralheiro，注意提前留备用钥匙。",
       "tier": "scene",
-      "rank": 454
+      "rank": 454,
+      "nativeZh": "我不小心把门甩上了，被锁在门外了！"
     },
     {
       "id": 454,
@@ -9621,7 +10075,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "配钥匙的小铺常叫 loja de chaves，很多商场一楼的修鞋配钥匙摊（sapateiro）都能几分钟搞定。",
       "tier": "scene",
-      "rank": 455
+      "rank": 455,
+      "nativeZh": "这附近哪里可以配钥匙？"
     },
     {
       "id": 455,
@@ -9642,7 +10097,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "退房交接时的标准说法，也可指买房或租房时房东把钥匙交给你（entregar as chaves）。",
       "tier": "scene",
-      "rank": 456
+      "rank": 456,
+      "nativeZh": "打扫完卫生后，我月底会把钥匙交还。"
     },
     {
       "id": 456,
@@ -9663,7 +10119,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙法律要求退租和辞职均须按合同期限书面 dar pré-aviso，退租通常寄挂号信最稳妥。",
       "tier": "scene",
-      "rank": 457
+      "rank": 457,
+      "nativeZh": "根据合同规定，我必须提前六十天通知退租。"
     },
     {
       "id": 457,
@@ -9684,7 +10141,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙街头绿色十字标志就是 farmácia，夜间或周末紧急买药要找 farmácia de serviço（值班药店）。",
       "tier": "scene",
-      "rank": 458
+      "rank": 458,
+      "nativeZh": "回家之前我得去一趟药店。"
     },
     {
       "id": 458,
@@ -9705,7 +10163,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙现在普遍开电子处方 receita eletrónica，医生发到手机短信的条码给药剂师扫码即可取药。",
       "tier": "scene",
-      "rank": 459
+      "rank": 459,
+      "nativeZh": "请问，这种抗生素需要处方吗？"
     },
     {
       "id": 459,
@@ -9726,7 +10185,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "小病小痛可直接咨询葡萄牙药剂师（farmacêutico），他们专业度很高，会直接推荐非处方药。",
       "tier": "scene",
-      "rank": 460
+      "rank": 460,
+      "nativeZh": "有没有不需要医生处方的抗过敏药？"
     },
     {
       "id": 460,
@@ -9747,7 +10207,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "在葡萄牙公立或私立医院看非急诊几乎都需先 marcar consulta，通常不直接现场排队挂号。",
       "tier": "scene",
-      "rank": 461
+      "rank": 461,
+      "nativeZh": "我想预约这周的全科门诊。"
     },
     {
       "id": 461,
@@ -9768,7 +10229,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙公立医疗（SNS）实行分级诊疗，日常开检查单（análises）、开药和转诊都找 médico de família。",
       "tier": "scene",
-      "rank": 462
+      "rank": 462,
+      "nativeZh": "我要请我的家庭医生开几项化验检查。"
     },
     {
       "id": 462,
@@ -9789,7 +10251,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "急诊室用复数 as urgências；急诊按颜色手环分诊，红橙优先，绿蓝可能要等好几个小时。",
       "tier": "scene",
-      "rank": 463
+      "rank": 463,
+      "nativeZh": "烧一直没退，我们只好半夜去急诊室。"
     },
     {
       "id": 463,
@@ -9810,7 +10273,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "拿到居留后去住址所属的 centro de saúde 办医保号（número de utente），就能享受公立医疗。",
       "tier": "scene",
-      "rank": 464
+      "rank": 464,
+      "nativeZh": "我去社区卫生中心申请了我的医保卡号（SNS 号）。"
     },
     {
       "id": 464,
@@ -9831,7 +10295,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡表达当下身体不适常用 estar com + 症状：estar com febre（发烧）、estar com tosse（咳嗽）。",
       "tier": "scene",
-      "rank": 465
+      "rank": 465,
+      "nativeZh": "我今天发高烧，不去上班了。"
     },
     {
       "id": 465,
@@ -9852,7 +10317,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "单数 dor de garganta 和复数 dores de garganta 都很常用，同理头疼是 dor de cabeça。",
       "tier": "scene",
-      "rank": 466
+      "rank": 466,
+      "nativeZh": "我从昨晚开始就一直喉咙痛。"
     },
     {
       "id": 466,
@@ -9873,7 +10339,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "吃药一律用动词 tomar（绝不说 comer），药片叫 comprimido，胶囊叫 cápsula。",
       "tier": "scene",
-      "rank": 467
+      "rank": 467,
+      "nativeZh": "我要吃一片止痛药治治头疼。"
     },
     {
       "id": 467,
@@ -9894,7 +10361,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "在葡萄牙休病假常简称 estar de baixa，雇员需把医生开的 baixa médica 交给公司备案。",
       "tier": "scene",
-      "rank": 468
+      "rank": 468,
+      "nativeZh": "医生给我开了五天的病假条。"
     },
     {
       "id": 468,
@@ -9915,7 +10383,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙 24 小时免费医疗咨询热线是 808 24 24 24（SNS 24），提供葡语和英语分诊指导。",
       "tier": "scene",
-      "rank": 469
+      "rank": 469,
+      "nativeZh": "不确定该不该去医院，我先打 SNS 24 医疗热线问问。"
     },
     {
       "id": 469,
@@ -9936,7 +10405,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "在葡萄牙不仅政务大厅和银行，连超市熟食肉铺柜台都要先 tirar a senha（抽号机取号）。",
       "tier": "scene",
-      "rank": 470
+      "rank": 470,
+      "nativeZh": "进店后别忘了先取号。"
     },
     {
       "id": 471,
@@ -9957,7 +10427,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "balcão 既指银行/邮局/政务办事窗口，也指咖啡馆和酒吧的吧台，是超高频生活词。",
       "tier": "scene",
-      "rank": 471
+      "rank": 471,
+      "nativeZh": "叫到我的号了，我去四号窗口。"
     },
     {
       "id": 472,
@@ -9978,7 +10449,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "NIF（Número de Identificação Fiscal）是新来葡萄牙的头号证件，发音常连读成 nife。",
       "tier": "scene",
-      "rank": 472
+      "rank": 472,
+      "nativeZh": "刚到葡萄牙的第一周我就去办了税号（NIF）。"
     },
     {
       "id": 473,
@@ -9999,7 +10471,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙税务局统称 as Finanças（复数阴性），注意缩合介词必须用 às Finanças / nas Finanças。",
       "tier": "scene",
-      "rank": 473
+      "rank": 473,
+      "nativeZh": "我得去税务局更新我的税务地址。"
     },
     {
       "id": 474,
@@ -10020,7 +10493,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙把税务、社保、身份证、水电等柜台集中在一栋大楼里，叫 Loja do Cidadão，极方便。",
       "tier": "scene",
-      "rank": 474
+      "rank": 474,
+      "nativeZh": "我在市民服务中心一上午就把所有事都办妥了。"
     },
     {
       "id": 475,
@@ -10041,7 +10515,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙政府机关（如 Finanças、IRN、AIMA）极依赖预约，常用 marcar agendamento 或 fazer marcação。",
       "tier": "scene",
-      "rank": 475
+      "rank": 475,
+      "nativeZh": "去之前你必须先在网上预约。"
     },
     {
       "id": 476,
@@ -10062,7 +10537,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "银行开户常会问要哪类账户，葡萄牙本地人常用无年费基础账户 conta de serviços mínimos bancários。",
       "tier": "scene",
-      "rank": 476
+      "rank": 476,
+      "nativeZh": "我想在葡萄牙这边开个银行账户。"
     },
     {
       "id": 477,
@@ -10083,7 +10559,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡取钱一律用 levantar dinheiro（绝不说巴西的 sacar dinheiro）；认准白底蓝字 MB 标志的 Multibanco。",
       "tier": "scene",
-      "rank": 477
+      "rank": 477,
+      "nativeZh": "稍等一下，我去那边的 ATM 机取点钱。"
     },
     {
       "id": 478,
@@ -10104,7 +10581,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "在欧洲境内转账必问 IBAN（葡萄牙账号以 PT50 开头，共 25 位），即时转账叫 transferência imediata。",
       "tier": "scene",
-      "rank": 478
+      "rank": 478,
+      "nativeZh": "把你的 IBAN 账号发给我，我好给你转账。"
     },
     {
       "id": 479,
@@ -10125,7 +10603,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙国家邮政简称 CTT，口语统称 os correios（复数），注意去邮局要说 ir aos correios。",
       "tier": "scene",
-      "rank": 479
+      "rank": 479,
+      "nativeZh": "午饭时间我得去邮局把这个箱子寄出去。"
     },
     {
       "id": 480,
@@ -10146,7 +10625,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "快递包裹在欧葡叫 encomenda（无论是寄出还是网购收到的快递都叫这个），快递员叫 estafeta。",
       "tier": "scene",
-      "rank": 480
+      "rank": 480,
+      "nativeZh": "我想寄个包裹去波尔图，请问多少钱？"
     },
     {
       "id": 481,
@@ -10167,7 +10647,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "退租通知、税务或法律函件常寄 carta registada com aviso de receção（带签收回执的挂号信）。",
       "tier": "scene",
-      "rank": 481
+      "rank": 481,
+      "nativeZh": "我想用带回执的挂号信寄这个。"
     },
     {
       "id": 482,
@@ -10188,7 +10669,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "不仅取现金用 levantar，去邮局或自提柜（Locky）取快递、去政务厅领证件也都用 levantar。",
       "tier": "scene",
-      "rank": 482
+      "rank": 482,
+      "nativeZh": "早上好，我来取包裹，这是取件码。"
     },
     {
       "id": 483,
@@ -10209,7 +10691,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "在葡萄牙办几乎所有业务都要 comprovativo de morada，街道办（junta de freguesia）可开具官方证明。",
       "tier": "scene",
-      "rank": 483
+      "rank": 483,
+      "nativeZh": "他们要求我提供一份近期的住址证明才能开户。"
     },
     {
       "id": 484,
@@ -10230,7 +10713,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "居留卡官方名称是 título de residência（口语也常简称 cartão de residência 或 residência）。",
       "tier": "scene",
-      "rank": 484
+      "rank": 484,
+      "nativeZh": "这个月我得开始办理居留卡续签手续了。"
     },
     {
       "id": 485,
@@ -10251,7 +10735,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "问路前先说 Desculpe 或 Com licença 搭话，como é que vou para 语速快时连读成 com'é qu'vou p'ra。",
       "tier": "scene",
-      "rank": 485
+      "rank": 485,
+      "nativeZh": "请问，去东方车站怎么走？"
     },
     {
       "id": 486,
@@ -10272,7 +10757,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "听当地人指路时的最高频短语，常紧跟着 até à rotunda（到环岛）或 até ao fundo da rua（到街尽头）。",
       "tier": "scene",
-      "rank": 486
+      "rank": 486,
+      "nativeZh": "很好找，一直往前走到环岛就行了。"
     },
     {
       "id": 487,
@@ -10293,7 +10779,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "注意一定要加带重音的缩合介词 à（a + a），读音清晰饱满，不要漏掉介词。",
       "tier": "scene",
-      "rank": 487
+      "rank": 487,
+      "nativeZh": "在下一个路口您得向左转。"
     },
     {
       "id": 488,
@@ -10314,7 +10801,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙老城单行道极多，开车听导航或问路时常配合 na primeira à direita（第一个路口右转）。",
       "tier": "scene",
-      "rank": 488
+      "rank": 488,
+      "nativeZh": "刚过红绿灯就可以向右转。"
     },
     {
       "id": 489,
@@ -10335,7 +10823,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "斑马线在欧葡叫 passadeira（绝不说巴西的 faixa de pedestres），电车叫 elétrico。",
       "tier": "scene",
-      "rank": 489
+      "rank": 489,
+      "nativeZh": "过斑马线时小心有轨电车！"
     },
     {
       "id": 490,
@@ -10356,7 +10845,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "公交站点叫 paragem（地铁或火车站叫 estação）；坐葡萄牙公交必须提前按下车按钮才会停站。",
       "tier": "scene",
-      "rank": 490
+      "rank": 490,
+      "nativeZh": "借过一下，我下一站下车。"
     },
     {
       "id": 491,
@@ -10377,7 +10867,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "波尔图地铁和城际火车常无闸机但有流动查票员（revisor），上车前务必先在打卡机上 validar。",
       "tier": "scene",
-      "rank": 491
+      "rank": 491,
+      "nativeZh": "上火车前别忘了先刷卡验票。"
     },
     {
       "id": 492,
@@ -10398,7 +10889,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "欧葡的 metro 重音在第一个音节（mê-tru），不带长音符号，千万别念成巴西的 metrô。",
       "tier": "scene",
-      "rank": 492
+      "rank": 492,
+      "nativeZh": "交通这么堵，坐地铁可快多了。"
     },
     {
       "id": 493,
@@ -10419,7 +10911,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙城区警察局（PSP）叫 esquadra（绝不说巴西的 delegacia），乡村宪兵队叫 posto da GNR。",
       "tier": "scene",
-      "rank": 493
+      "rank": 493,
+      "nativeZh": "我的背包被偷了，得马上去警察局报案。"
     },
     {
       "id": 494,
@@ -10440,7 +10933,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "报案说 apresentar queixa 或 fazer queixa；遇到消费纠纷还可要求商家出示 Livro de Reclamações。",
       "tier": "scene",
-      "rank": 494
+      "rank": 494,
+      "nativeZh": "我在有轨电车上被抢劫了，我想报案。"
     },
     {
       "id": 495,
@@ -10461,7 +10955,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "失物招领处叫 perdidos e achados，在公交或地铁丢东西可直接联系 Carris 或 Metro 的失物招领。",
       "tier": "scene",
-      "rank": 495
+      "rank": 495,
+      "nativeZh": "我慌死了，我觉得我把钱包丢在公交车上了。"
     },
     {
       "id": 496,
@@ -10482,7 +10977,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "手机在欧葡叫 telemóvel（绝不说巴西的 celular），小偷/扒手叫 carteirista。",
       "tier": "scene",
-      "rank": 496
+      "rank": 496,
+      "nativeZh": "不好意思，刚才有人在广场那边把我的手机偷走了！"
     },
     {
       "id": 497,
@@ -10503,7 +10999,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "葡萄牙多银行卡挂失还可通过 SIBS 24 小时统一挂失专线处理，临时冻结也常说 bloquear o cartão。",
       "tier": "scene",
-      "rank": 497
+      "rank": 497,
+      "nativeZh": "我必须赶紧给银行打电话挂失银行卡。"
     },
     {
       "id": 498,
@@ -10524,7 +11021,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "112 是全欧盟通用的免费报警、急救与火警统一电话，葡语读作 cento e doze，接线员懂英语。",
       "tier": "scene",
-      "rank": 498
+      "rank": 498,
+      "nativeZh": "他从楼梯上摔下来没反应了，快打 112 急救电话！"
     },
     {
       "id": 499,
@@ -10545,7 +11043,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "在葡萄牙高速抛锚必须穿反光背心（colete）并放三角警示牌（triângulo），车险通常含免费道路救援。",
       "tier": "scene",
-      "rank": 499
+      "rank": 499,
+      "nativeZh": "车怎么都打不着火，我得叫拖车了。"
     },
     {
       "id": 500,
@@ -10566,7 +11065,8 @@ window.PHRASE_PACKS.pt = {
       ],
       "tip": "也常说 ter um furo（扎胎了）；注意葡萄牙把汽车后备箱叫 mala 或 bagageira。",
       "tier": "scene",
-      "rank": 500
+      "rank": 500,
+      "nativeZh": "真是倒霉透顶的一天，上班路上轮胎扎破了。"
     }
   ]
 };

@@ -1,7 +1,9 @@
 (function () {
   const PACKS = window.PHRASE_PACKS || {};
-  // Cloudflare Worker AI 原声发音分析接口地址（密钥托管于 Cloudflare Secret）
+  // Cloudflare Worker AI 接口地址（密钥托管于 Cloudflare Secret）
   const AI_EVAL_ENDPOINT = 'https://daily-phrases-api.cuitaishuai.workers.dev/api/evaluate';
+  const AI_LOOKUP_ENDPOINT = 'https://daily-phrases-api.cuitaishuai.workers.dev/api/lookup';
+  const VOCAB_STORAGE_KEY = 'daily_phrases_vocab_v1';
   const MAX_RECORD_MS = 15_000;
   const GROUP_SIZE = 25;
 
@@ -18,6 +20,9 @@
     pt: PACKS.pt.accents[0].code,
     market: PACKS.market.accents[0].code
   };
+
+  // 独立「生词库」本地持久化状态
+  let vocabItems = loadVocab();
 
   const state = {
     currentLang: null, // null = 首页, 'en' = 英语, 'pt' = 葡语
@@ -42,7 +47,12 @@
     autoplayRunning: false,
     autoplayToken: 0,
     autoplayCurrentId: null,
-    autoplayTimer: null
+    autoplayTimer: null,
+    // 生词库抽屉 & 划词状态
+    vocabOpen: false,
+    vocabFilter: 'all', // 'all' | 'en' | 'pt'
+    vocabAddLang: 'auto', // 'auto' | 'en' | 'pt'
+    pendingSelectionText: ''
   };
 
   // DOM 节点
@@ -86,6 +96,47 @@
   const voiceInfoEl = document.getElementById('voiceInfo');
   const footerTipEl = document.getElementById('footerTip');
   const toastEl = document.getElementById('toast');
+
+  // 划词与生词库抽屉 DOM
+  const selectionFloatBtn = document.getElementById('selectionFloatBtn');
+  const selectionContextMenu = document.getElementById('selectionContextMenu');
+  const contextAddVocabBtn = document.getElementById('contextAddVocabBtn');
+  const contextSelectionPreview = document.getElementById('contextSelectionPreview');
+  const vocabBackdrop = document.getElementById('vocabBackdrop');
+  const vocabDrawer = document.getElementById('vocabDrawer');
+  const closeVocabBtn = document.getElementById('closeVocabBtn');
+  const vocabAddForm = document.getElementById('vocabAddForm');
+  const vocabInput = document.getElementById('vocabInput');
+  const vocabAddLangGroup = document.getElementById('vocabAddLangGroup');
+  const vocabFilterGroup = document.getElementById('vocabFilterGroup');
+  const vocabListEl = document.getElementById('vocabList');
+  const vocabEmptyEl = document.getElementById('vocabEmpty');
+
+  function loadVocab() {
+    try {
+      const raw = localStorage.getItem(VOCAB_STORAGE_KEY);
+      if (!raw) return [];
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function saveVocab() {
+    try {
+      localStorage.setItem(VOCAB_STORAGE_KEY, JSON.stringify(vocabItems));
+    } catch {
+      // 忽略存储受限
+    }
+  }
+
+  function updateVocabBadges() {
+    const count = vocabItems.length;
+    document.querySelectorAll('[data-vocab-count]').forEach((el) => {
+      el.textContent = String(count);
+    });
+  }
 
   function loadMastered(storageKey) {
     try {
@@ -331,8 +382,9 @@
     }
   }
 
-  function createUtterance(text) {
-    const currentAccent = accentByLang[state.currentLang];
+  function createUtterance(text, overrideAccent) {
+    const fallbackAccent = state.currentLang ? accentByLang[state.currentLang] : 'en-US';
+    const currentAccent = overrideAccent || fallbackAccent;
     const utterance = new SpeechSynthesisUtterance(text);
     const { voice } = pickBestVoice(currentAccent);
     if (voice) {
@@ -345,8 +397,8 @@
     return utterance;
   }
 
-  function speakText(text, btnEl) {
-    if (!state.currentLang) return;
+  function speakText(text, btnEl, overrideAccent) {
+    if (!overrideAccent && !state.currentLang) return;
     if (!('speechSynthesis' in window)) {
       showToast('当前浏览器不支持朗读，请使用 Edge 或 Chrome');
       return;
@@ -360,7 +412,7 @@
       state.activeSpeakBtn = null;
     }
 
-    const utterance = createUtterance(text);
+    const utterance = createUtterance(text, overrideAccent);
     if (btnEl) {
       btnEl.classList.add('is-speaking');
       state.activeSpeakBtn = btnEl;
@@ -959,6 +1011,7 @@
                 <div class="compare-main">
                   <span class="tag tag-native">${escapeHtml(pack.nativeLabel)}</span>
                   <p class="compare-text-native quiz-secret">${escapeHtml(item.native)}</p>
+                  ${item.nativeZh ? `<p class="compare-text-native-zh blind-secret">${escapeHtml(item.nativeZh)}</p>` : ''}
                 </div>
                 <button
                   type="button"
@@ -1193,7 +1246,348 @@
     }
   });
 
+  // ==================== 划词收藏 & 独立「生词库」面板 ====================
+  function inferDefaultLangHint() {
+    if (state.vocabAddLang === 'en' || state.vocabAddLang === 'pt') {
+      return state.vocabAddLang;
+    }
+    if (state.currentLang === 'pt' || state.currentLang === 'market') return 'pt';
+    if (state.currentLang === 'en') return 'en';
+    return 'auto';
+  }
+
+  function openVocabDrawer() {
+    hideSelectionMenus();
+    state.vocabOpen = true;
+    vocabBackdrop.hidden = false;
+    vocabDrawer.hidden = false;
+    renderVocabDrawer();
+  }
+
+  function closeVocabDrawer() {
+    state.vocabOpen = false;
+    vocabBackdrop.hidden = true;
+    vocabDrawer.hidden = true;
+  }
+
+  function renderVocabDrawer() {
+    updateVocabBadges();
+    const total = vocabItems.length;
+    const enCount = vocabItems.filter((x) => x.lang === 'en').length;
+    const ptCount = vocabItems.filter((x) => x.lang === 'pt').length;
+    const filterLabels = { all: `全部 ${total}`, en: `英语 ${enCount}`, pt: `葡语 ${ptCount}` };
+    vocabFilterGroup.querySelectorAll('[data-vocab-filter]').forEach((btn) => {
+      const f = btn.dataset.vocabFilter;
+      btn.textContent = filterLabels[f] || f;
+      btn.classList.toggle('is-active', f === state.vocabFilter);
+    });
+
+    const filtered = vocabItems.filter((x) =>
+      state.vocabFilter === 'all' ? true : x.lang === state.vocabFilter
+    );
+
+    if (filtered.length === 0) {
+      vocabListEl.innerHTML = '';
+      vocabEmptyEl.hidden = false;
+      return;
+    }
+    vocabEmptyEl.hidden = true;
+
+    vocabListEl.innerHTML = filtered
+      .map((item) => {
+        const isPt = item.lang === 'pt';
+        const speakAccent = isPt ? 'pt-PT' : 'en-US';
+        const langTag = isPt
+          ? '<span class="vocab-lang-tag vocab-lang-pt">欧葡 PT</span>'
+          : '<span class="vocab-lang-tag vocab-lang-en">英语 EN</span>';
+
+        let bodyHtml = '';
+        if (item.loading) {
+          bodyHtml = '<p class="vocab-loading">Gemini 正在解析中文翻译与地道例句…</p>';
+        } else if (item.error) {
+          bodyHtml = `
+            <p class="ai-error">${escapeHtml(item.error)}</p>
+            <button type="button" class="reveal-btn" data-vocab-action="retry" data-vocab-id="${escapeHtml(item.id)}">重新解析</button>
+          `;
+        } else {
+          const examplesHtml = (item.examples || [])
+            .map(
+              (ex) => `
+              <div class="example-item">
+                <button
+                  type="button"
+                  class="speak-btn speak-btn-sm"
+                  data-vocab-speak="${escapeHtml(ex.text)}"
+                  data-vocab-accent="${speakAccent}"
+                  aria-label="朗读例句"
+                  title="点击朗读外语例句"
+                >${SPEAKER_SVG}</button>
+                <div class="example-copy">
+                  <p class="example-target">${escapeHtml(ex.text)}</p>
+                  <p class="example-zh">${escapeHtml(ex.zh)}</p>
+                </div>
+              </div>
+            `
+            )
+            .join('');
+
+          bodyHtml = `
+            ${item.translation ? `<p class="vocab-translation">${escapeHtml(item.translation)}</p>` : ''}
+            ${examplesHtml ? `<div class="vocab-examples">${examplesHtml}</div>` : ''}
+            ${item.tip ? `<p class="tip-text">${escapeHtml(item.tip)}</p>` : ''}
+          `;
+        }
+
+        return `
+          <article class="vocab-card" data-vocab-id="${escapeHtml(item.id)}">
+            <div class="vocab-card-top">
+              <div class="vocab-badges">
+                ${langTag}
+                ${item.partOfSpeech ? `<span class="vocab-pos">${escapeHtml(item.partOfSpeech)}</span>` : ''}
+              </div>
+              <button type="button" class="vocab-delete-btn" data-vocab-action="delete" data-vocab-id="${escapeHtml(item.id)}">删除</button>
+            </div>
+
+            <div class="vocab-term-row">
+              <h3 class="vocab-term">${escapeHtml(item.term)}</h3>
+              <button
+                type="button"
+                class="speak-btn speak-btn-sm"
+                data-vocab-speak="${escapeHtml(item.term)}"
+                data-vocab-accent="${speakAccent}"
+                aria-label="朗读 ${escapeHtml(item.term)}"
+                title="听地道发音"
+              >${SPEAKER_SVG}</button>
+            </div>
+
+            ${bodyHtml}
+          </article>
+        `;
+      })
+      .join('');
+  }
+
+  async function lookupVocabItem(entryId, term, langHint) {
+    try {
+      const res = await fetch(AI_LOOKUP_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ term, lang: langHint })
+      });
+      const body = await res.json().catch(() => ({}));
+      if (!res.ok || !body.ok || !body.result) {
+        throw new Error(body.error || `解析失败（状态码 ${res.status}）`);
+      }
+      const target = vocabItems.find((x) => x.id === entryId);
+      if (!target) return;
+      target.loading = false;
+      target.error = null;
+      target.lang = body.result.lang || (langHint === 'pt' ? 'pt' : 'en');
+      target.translation = body.result.translation || '';
+      target.partOfSpeech = body.result.partOfSpeech || '';
+      target.examples = Array.isArray(body.result.examples) ? body.result.examples : [];
+      target.tip = body.result.tip || '';
+      saveVocab();
+      if (state.vocabOpen) renderVocabDrawer();
+    } catch (err) {
+      const target = vocabItems.find((x) => x.id === entryId);
+      if (!target) return;
+      target.loading = false;
+      target.error = err instanceof Error ? err.message : '网络异常，请点击重新解析';
+      saveVocab();
+      if (state.vocabOpen) renderVocabDrawer();
+    }
+  }
+
+  function addVocabItem(rawText, explicitLangHint) {
+    const term = String(rawText || '').trim().replace(/\s+/g, ' ');
+    if (!term) return;
+    if (term.length > 240) {
+      showToast('选中内容过长，请控制在 240 个字符以内');
+      return;
+    }
+
+    const norm = term.toLowerCase();
+    const existingIdx = vocabItems.findIndex((x) => x.term.toLowerCase() === norm);
+    if (existingIdx >= 0) {
+      const [existing] = vocabItems.splice(existingIdx, 1);
+      vocabItems.unshift(existing);
+      saveVocab();
+      openVocabDrawer();
+      showToast('该词条已在生词库中，已为你置顶');
+      return;
+    }
+
+    const langHint = explicitLangHint || inferDefaultLangHint();
+    const entry = {
+      id: `${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+      term,
+      lang: langHint === 'pt' ? 'pt' : 'en',
+      langHint,
+      loading: true,
+      error: null,
+      translation: '',
+      partOfSpeech: '',
+      examples: [],
+      tip: '',
+      createdAt: Date.now()
+    };
+
+    vocabItems.unshift(entry);
+    saveVocab();
+    openVocabDrawer();
+    lookupVocabItem(entry.id, term, langHint);
+  }
+
+  function getValidSelectedText() {
+    const sel = window.getSelection();
+    if (!sel || sel.isCollapsed) return null;
+    const text = sel.toString().trim().replace(/\s+/g, ' ');
+    if (!text || text.length > 200 || !/[A-Za-zÀ-ÿ]/.test(text)) return null;
+
+    const anchorEl = sel.anchorNode && (sel.anchorNode.nodeType === 1 ? sel.anchorNode : sel.anchorNode.parentElement);
+    if (!anchorEl) return null;
+    if (anchorEl.closest('input, textarea, #vocabDrawer, #selectionFloatBtn, #selectionContextMenu')) {
+      return null;
+    }
+    const range = sel.rangeCount > 0 ? sel.getRangeAt(0) : null;
+    const rect = range ? range.getBoundingClientRect() : null;
+    return { text, rect };
+  }
+
+  function hideSelectionMenus() {
+    selectionFloatBtn.hidden = true;
+    selectionContextMenu.hidden = true;
+  }
+
+  function showFloatButtonForSelection() {
+    const info = getValidSelectedText();
+    if (!info || !info.rect || (info.rect.width === 0 && info.rect.height === 0)) {
+      selectionFloatBtn.hidden = true;
+      return;
+    }
+    state.pendingSelectionText = info.text;
+    const top = Math.max(12, info.rect.top - 42);
+    const left = Math.min(window.innerWidth - 132, Math.max(12, info.rect.left + info.rect.width / 2 - 58));
+    selectionFloatBtn.style.top = `${top}px`;
+    selectionFloatBtn.style.left = `${left}px`;
+    selectionFloatBtn.hidden = false;
+  }
+
+  document.querySelectorAll('[data-open-vocab]').forEach((btn) => {
+    btn.addEventListener('click', openVocabDrawer);
+  });
+
+  closeVocabBtn.addEventListener('click', closeVocabDrawer);
+  vocabBackdrop.addEventListener('click', closeVocabDrawer);
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      hideSelectionMenus();
+      if (state.vocabOpen) closeVocabDrawer();
+    }
+  });
+
+  document.addEventListener('mouseup', () => {
+    setTimeout(showFloatButtonForSelection, 10);
+  });
+
+  document.addEventListener('keyup', (e) => {
+    if (e.shiftKey) setTimeout(showFloatButtonForSelection, 10);
+  });
+
+  document.addEventListener('scroll', hideSelectionMenus, { passive: true });
+
+  document.addEventListener('mousedown', (e) => {
+    if (!e.target.closest('#selectionFloatBtn, #selectionContextMenu')) {
+      selectionContextMenu.hidden = true;
+    }
+  });
+
+  document.addEventListener('contextmenu', (e) => {
+    const info = getValidSelectedText();
+    if (!info) {
+      selectionContextMenu.hidden = true;
+      return;
+    }
+    e.preventDefault();
+    state.pendingSelectionText = info.text;
+    contextSelectionPreview.textContent = info.text;
+    const left = Math.min(window.innerWidth - 220, Math.max(8, e.clientX));
+    const top = Math.min(window.innerHeight - 56, Math.max(8, e.clientY));
+    selectionContextMenu.style.left = `${left}px`;
+    selectionContextMenu.style.top = `${top}px`;
+    selectionContextMenu.hidden = false;
+    selectionFloatBtn.hidden = true;
+  });
+
+  selectionFloatBtn.addEventListener('click', () => {
+    const text = state.pendingSelectionText;
+    hideSelectionMenus();
+    window.getSelection()?.removeAllRanges();
+    addVocabItem(text);
+  });
+
+  contextAddVocabBtn.addEventListener('click', () => {
+    const text = state.pendingSelectionText;
+    hideSelectionMenus();
+    window.getSelection()?.removeAllRanges();
+    addVocabItem(text);
+  });
+
+  vocabAddForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const val = vocabInput.value.trim();
+    if (!val) return;
+    vocabInput.value = '';
+    addVocabItem(val, state.vocabAddLang);
+  });
+
+  vocabAddLangGroup.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-vocab-add-lang]');
+    if (!btn) return;
+    state.vocabAddLang = btn.dataset.vocabAddLang;
+    vocabAddLangGroup.querySelectorAll('[data-vocab-add-lang]').forEach((b) => {
+      b.classList.toggle('is-active', b === btn);
+    });
+  });
+
+  vocabFilterGroup.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-vocab-filter]');
+    if (!btn) return;
+    state.vocabFilter = btn.dataset.vocabFilter;
+    renderVocabDrawer();
+  });
+
+  vocabListEl.addEventListener('click', (e) => {
+    const speakBtn = e.target.closest('[data-vocab-speak]');
+    if (speakBtn) {
+      speakText(speakBtn.dataset.vocabSpeak, speakBtn, speakBtn.dataset.vocabAccent);
+      return;
+    }
+
+    const actionBtn = e.target.closest('[data-vocab-action]');
+    if (!actionBtn) return;
+    const action = actionBtn.dataset.vocabAction;
+    const id = actionBtn.dataset.vocabId;
+    const idx = vocabItems.findIndex((x) => x.id === id);
+    if (idx < 0) return;
+
+    if (action === 'delete') {
+      vocabItems.splice(idx, 1);
+      saveVocab();
+      renderVocabDrawer();
+    } else if (action === 'retry') {
+      const target = vocabItems[idx];
+      target.loading = true;
+      target.error = null;
+      renderVocabDrawer();
+      lookupVocabItem(target.id, target.term, target.langHint || 'auto');
+    }
+  });
+
   // 初始化
+  updateVocabBadges();
   if ('speechSynthesis' in window) {
     loadVoices();
     window.speechSynthesis.onvoiceschanged = loadVoices;

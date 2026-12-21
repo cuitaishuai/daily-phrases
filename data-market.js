@@ -96,7 +96,8 @@ window.PHRASE_PACKS.market = {
           "zh": "您可以挑摸起来微微发软的，放冰箱冰一下特别好吃。"
         }
       ],
-      "tip": "欧葡常直接说 pitaya（也拼作 pitaia），顾客最爱问 polpa branca（白心）还是 vermelha（红心）。"
+      "tip": "欧葡常直接说 pitaya（也拼作 pitaia），顾客最爱问 polpa branca（白心）还是 vermelha（红心）。",
+      "nativeZh": "这个今天是红心的，特别甜，按公斤卖。"
     },
     {
       "id": 2,
@@ -117,7 +118,8 @@ window.PHRASE_PACKS.market = {
           "zh": "是的，请装进袋子里，我在这里的秤上给您称。"
         }
       ],
-      "tip": "词尾重音在 já，读音接近“马拉古扎”；葡国人习惯把皱皮（enrugada）当成成熟香甜的标志。"
+      "tip": "词尾重音在 já，读音接近“马拉古扎”；葡国人习惯把皱皮（enrugada）当成成熟香甜的标志。",
+      "nativeZh": "是的，表皮越皱，里面就越甜。"
     },
     {
       "id": 3,
@@ -138,7 +140,8 @@ window.PHRASE_PACKS.market = {
           "zh": "中国柚子更甜、汁没那么容易乱溅，而且徒手就很好剥皮。"
         }
       ],
-      "tip": "别和西柚 toranja 搞混；pomelo 按个卖用 à unidade，按斤称用 ao quilo，收银时最常解释。"
+      "tip": "别和西柚 toranja 搞混；pomelo 按个卖用 à unidade，按斤称用 ao quilo，收银时最常解释。",
+      "nativeZh": "这个按个卖，比西柚酸度低很多。"
     },
     {
       "id": 4,
@@ -159,7 +162,8 @@ window.PHRASE_PACKS.market = {
           "zh": "非常脆而且水分很足，冰镇一下直接吃最爽口。"
         }
       ],
-      "tip": "欧葡的 pera 不加重音符号；顾客常叫它 pera asiática 或 pera nashi，记住 crocante 表示爽脆。"
+      "tip": "欧葡的 pera 不加重音符号；顾客常叫它 pera asiática 或 pera nashi，记住 crocante 表示爽脆。",
+      "nativeZh": "有的，这是新高梨，就在那边按公斤卖的新鲜水果箱里。"
     },
     {
       "id": 5,
@@ -180,7 +184,8 @@ window.PHRASE_PACKS.market = {
           "zh": "价格在上面标签写着；挑硬实一点的，放冰箱能存更久。"
         }
       ],
-      "tip": "de neve 字面意思是“雪的”，欧葡里 e 常弱读，听起来像“德内夫”；注意冷藏一律说 frigorífico。"
+      "tip": "de neve 字面意思是“雪的”，欧葡里 e 常弱读，听起来像“德内夫”；注意冷藏一律说 frigorífico。",
+      "nativeZh": "可以直接生吃，也特别适合加糖水煮或者泡热茶。"
     },
     {
       "id": 6,
@@ -201,7 +206,8 @@ window.PHRASE_PACKS.market = {
           "zh": "用大火加蒜蓉和一点生抽或蚝油快炒一下就很好吃。"
         }
       ],
-      "tip": "很多葡国顾客只念 pak choi 或 bok choy，听到这两个音直接带去冷风柜绿叶菜区即可。"
+      "tip": "很多葡国顾客只念 pak choi 或 bok choy，听到这两个音直接带去冷风柜绿叶菜区即可。",
+      "nativeZh": "是的，刚到的货，就在那边蔬菜冷柜里。"
     },
     {
       "id": 7,
@@ -222,7 +228,8 @@ window.PHRASE_PACKS.market = {
           "zh": "通常我们按整棵称重卖，不过旁边有几棵个头小一点的。"
         }
       ],
-      "tip": "欧葡里各类白菜、甘蓝都叫 couve；大白菜常被形容为 comprida（长形的），常被买来做泡菜或火锅。"
+      "tip": "欧葡里各类白菜、甘蓝都叫 couve；大白菜常被形容为 comprida（长形的），常被买来做泡菜或火锅。",
+      "nativeZh": "在冷柜最下面那层，这批特别新鲜，沉甸甸的。"
     },
     {
       "id": 8,
@@ -243,7 +250,8 @@ window.PHRASE_PACKS.market = {
           "zh": "放点蒜末和一点点生抽清蒸特别鲜甜。"
         }
       ],
-      "tip": "tenra 意为“嫩的”，在欧葡生鲜区很高频；遇到顾客嫌大白菜太大，顺手推荐这款准没错。"
+      "tip": "tenra 意为“嫩的”，在欧葡生鲜区很高频；遇到顾客嫌大白菜太大，顺手推荐这款准没错。",
+      "nativeZh": "这种甜得多也更嫩，放汤里或者涮火锅一下就熟了。"
     },
     {
       "id": 9,
@@ -264,7 +272,8 @@ window.PHRASE_PACKS.market = {
           "zh": "整根切段就行，配蒜头和辣椒大火快炒最脆嫩。"
         }
       ],
-      "tip": "外籍熟客也常叫它 kangkong 或 morning glory；欧葡说“一把菜”用 um molho，注意别和酱料 molho 搞混。"
+      "tip": "外籍熟客也常叫它 kangkong 或 morning glory；欧葡说“一把菜”用 um molho，注意别和酱料 molho 搞混。",
+      "nativeZh": "有的，扎成一把一把的，就在蔬菜冷柜里。"
     },
     {
       "id": 10,
@@ -285,7 +294,8 @@ window.PHRASE_PACKS.market = {
           "zh": "好选择，切丝用蒜爆炒也特别香甜。"
         }
       ],
-      "tip": "coração de boi 字面是“牛心”，因尖头造型得名；葡萄牙人买它既做炖菜也做中式手撕包菜。"
+      "tip": "coração de boi 字面是“牛心”，因尖头造型得名；葡萄牙人买它既做炖菜也做中式手撕包菜。",
+      "nativeZh": "很新鲜的，都是今天早上刚到的，叶子特别翠绿。"
     },
     {
       "id": 11,
@@ -306,7 +316,8 @@ window.PHRASE_PACKS.market = {
           "zh": "只要包好，放一个星期以上完全没问题。"
         }
       ],
-      "tip": "欧葡一定说 couve roxa（紫甘蓝），绝不说巴葡的 repolho roxo；x 在这里读“什”。"
+      "tip": "欧葡一定说 couve roxa（紫甘蓝），绝不说巴葡的 repolho roxo；x 在这里读“什”。",
+      "nativeZh": "有的，就在那边其他卷心菜旁边，特别紧实脆嫩。"
     },
     {
       "id": 12,
@@ -327,7 +338,8 @@ window.PHRASE_PACKS.market = {
           "zh": "当然可以，如果需要，二号通道还有蚝油可以配着炒。"
         }
       ],
-      "tip": "alface 是阴性名词，前面搭配 a / uma / esta；欧葡词尾 ce 读音很轻，听起来接近“阿尔法斯”。"
+      "tip": "alface 是阴性名词，前面搭配 a / uma / esta；欧葡词尾 ce 读音很轻，听起来接近“阿尔法斯”。",
+      "nativeZh": "两种做法都可以，中餐里一般加点蚝油大火快炒两分钟。"
     },
     {
       "id": 13,
@@ -348,7 +360,8 @@ window.PHRASE_PACKS.market = {
           "zh": "是的，每一把都是固定价格，直接拿到收银台结账就行。"
         }
       ],
-      "tip": "欧葡小葱是阳性 o cebolinho，不是巴葡的 a cebolinha；nh 读法接近汉语“尼”连读。"
+      "tip": "欧葡小葱是阳性 o cebolinho，不是巴葡的 a cebolinha；nh 读法接近汉语“尼”连读。",
+      "nativeZh": "在冷藏区香菜旁边，都是扎好一把一把的。"
     },
     {
       "id": 14,
@@ -369,7 +382,8 @@ window.PHRASE_PACKS.market = {
           "zh": "拿来炒鸡蛋，或者切碎拌肉包饺子都特别香。"
         }
       ],
-      "tip": "韭菜的葡语直译就是“中国小葱”，葡国人常分不清它和小葱，强调 folhas achatadas（扁叶子）就懂了。"
+      "tip": "韭菜的葡语直译就是“中国小葱”，葡国人常分不清它和小葱，强调 folhas achatadas（扁叶子）就懂了。",
+      "nativeZh": "没错，带一点蒜香味，拿来做饺子馅最合适了。"
     },
     {
       "id": 15,
@@ -390,7 +404,8 @@ window.PHRASE_PACKS.market = {
           "zh": "完全可以，熬汤特别香，尤其是葱白那一段。"
         }
       ],
-      "tip": "欧葡拼写是双 r 的 alho-porro（重音在 po），不要写成巴葡的 alho-poró；rr 发小舌喉音。"
+      "tip": "欧葡拼写是双 r 的 alho-porro（重音在 po），不要写成巴葡的 alho-poró；rr 发小舌喉音。",
+      "nativeZh": "有的，就在那边蔬菜冷柜里，生菜正下方。"
     },
     {
       "id": 16,
@@ -411,7 +426,8 @@ window.PHRASE_PACKS.market = {
           "zh": "对，就是这种；洗干净最后下锅翻炒一下，吃起来最脆。"
         }
       ],
-      "tip": "葡萄牙顾客也常说 rebentos de soja 或 rebentos de feijão mungo，听到 rebentos 就是找豆芽。"
+      "tip": "葡萄牙顾客也常说 rebentos de soja 或 rebentos de feijão mungo，听到 rebentos 就是找豆芽。",
+      "nativeZh": "在新鲜蔬菜冷柜中层，用透明袋子装着。"
     },
     {
       "id": 17,
@@ -432,7 +448,8 @@ window.PHRASE_PACKS.market = {
           "zh": "因为都是整棵称重的，您看看后面有没有小棵一点的。"
         }
       ],
-      "tip": "欧葡芹菜一律说 aipo，绝不说巴葡的 salsão；如果进的是细香芹，可补充说是 mais fino e aromático。"
+      "tip": "欧葡芹菜一律说 aipo，绝不说巴葡的 salsão；如果进的是细香芹，可补充说是 mais fino e aromático。",
+      "nativeZh": "今天的很细嫩也很香，最适合拿来炒肉或者炒虾仁。"
     },
     {
       "id": 18,
@@ -453,7 +470,8 @@ window.PHRASE_PACKS.market = {
           "zh": "价格写在旁边牌子上了，您随便挑喜欢的那棵。"
         }
       ],
-      "tip": "欧葡拼写是 brócolos（注意词尾是 os 不是巴葡的 brócolis），而且在葡萄牙习惯用复数 os brócolos。"
+      "tip": "欧葡拼写是 brócolos（注意词尾是 os 不是巴葡的 brócolis），而且在葡萄牙习惯用复数 os brócolos。",
+      "nativeZh": "特别新鲜也硬实，我们刚摆上货架。"
     },
     {
       "id": 19,
@@ -474,7 +492,8 @@ window.PHRASE_PACKS.market = {
           "zh": "是的，在收银台称重，不过这棵其实不重。"
         }
       ],
-      "tip": "couve-flor 直译是“花甘蓝”，阴性名词；遇到顾客怕太大吃不完，主动帮挑小棵能迅速拉近距离。"
+      "tip": "couve-flor 直译是“花甘蓝”，阴性名词；遇到顾客怕太大吃不完，主动帮挑小棵能迅速拉近距离。",
+      "nativeZh": "我帮您在下面箱子里找找，一般都会有小一点的。"
     },
     {
       "id": 20,
@@ -495,7 +514,8 @@ window.PHRASE_PACKS.market = {
           "zh": "是的，像土豆一样削皮，切薄片后过一下水就行。"
         }
       ],
-      "tip": "葡萄牙顾客对莲藕充满好奇，记住 descascar（削皮）和 às rodelas（切圆片），三句话就能教明白。"
+      "tip": "葡萄牙顾客对莲藕充满好奇，记住 descascar（削皮）和 às rodelas（切圆片），三句话就能教明白。",
+      "nativeZh": "这是莲藕，清炒特别脆，煲汤也很好喝。"
     },
     {
       "id": 21,
@@ -516,7 +536,8 @@ window.PHRASE_PACKS.market = {
           "zh": "不会，煮熟之后特别清甜，而且很吸汤汁的味道。"
         }
       ],
-      "tip": "日料爱好者常直接问 daikon，本地老人常说 nabo comprido，记住两个叫法都能秒懂顾客需求。"
+      "tip": "日料爱好者常直接问 daikon，本地老人常说 nabo comprido，记住两个叫法都能秒懂顾客需求。",
+      "nativeZh": "有的，就在那边胡萝卜旁边，又沉汁水又足。"
     },
     {
       "id": 22,
@@ -537,7 +558,8 @@ window.PHRASE_PACKS.market = {
           "zh": "会的，这很正常；削皮时最好戴手套，免得手痒。"
         }
       ],
-      "tip": "提醒顾客削山药戴手套（usar luvas）防手痒（comichão），这句贴心提醒会让外国顾客觉得你非常专业。"
+      "tip": "提醒顾客削山药戴手套（usar luvas）防手痒（comichão），这句贴心提醒会让外国顾客觉得你非常专业。",
+      "nativeZh": "小心削皮后可以煲汤或者清蒸，非常养胃。"
     },
     {
       "id": 23,
@@ -558,7 +580,8 @@ window.PHRASE_PACKS.market = {
           "zh": "不行，芋头一定要彻底煮熟才能吃。"
         }
       ],
-      "tip": "葡萄牙亚速尔和马德拉岛人本身就吃 inhame，很多葡国人买芋头也叫它 taro，注意提醒必须煮熟吃。"
+      "tip": "葡萄牙亚速尔和马德拉岛人本身就吃 inhame，很多葡国人买芋头也叫它 taro，注意提醒必须煮熟吃。",
+      "nativeZh": "很像的，煮熟或者蒸熟都行，里面粉糯绵密。"
     },
     {
       "id": 24,
@@ -579,7 +602,8 @@ window.PHRASE_PACKS.market = {
           "zh": "如果整根炒或者大火加一点点醋，就没那么黏。"
         }
       ],
-      "tip": "非洲、印度和巴西背景的顾客也常买秋葵；欧葡里“塑料盒装”常说 em cuvetes 或 em caixinhas。"
+      "tip": "非洲、印度和巴西背景的顾客也常买秋葵；欧葡里“塑料盒装”常说 em cuvetes 或 em caixinhas。",
+      "nativeZh": "有的，用盒子装着放在蔬菜冷柜里。"
     },
     {
       "id": 25,
@@ -600,7 +624,8 @@ window.PHRASE_PACKS.market = {
           "zh": "对，只要把两头的筋撕掉，快炒两三分钟就行。"
         }
       ],
-      "tip": "欧葡说荷兰豆常用 ervilhas-de-quebrar（字面“掰着吃的豌豆”），estaladiço 是极地道的欧葡“爽脆”词。"
+      "tip": "欧葡说荷兰豆常用 ervilhas-de-quebrar（字面“掰着吃的豌豆”），estaladiço 是极地道的欧葡“爽脆”词。",
+      "nativeZh": "在那边蔬菜冷柜里，特别翠绿爽脆。"
     },
     {
       "id": 26,
@@ -621,7 +646,8 @@ window.PHRASE_PACKS.market = {
           "zh": "切薄片后加点盐抓腌十分钟，再用水冲净就会淡很多。"
         }
       ],
-      "tip": "看到满身疙瘩（rugoso）的苦瓜，本地人常好奇发问；教他们用盐腌去苦，成交率会高很多。"
+      "tip": "看到满身疙瘩（rugoso）的苦瓜，本地人常好奇发问；教他们用盐腌去苦，成交率会高很多。",
+      "nativeZh": "是的，它有股独特的苦味，非常健康清火。"
     },
     {
       "id": 27,
@@ -642,7 +668,8 @@ window.PHRASE_PACKS.market = {
           "zh": "不是，它是味道很清淡的蔬菜，最适合配排骨或虾米煲汤。"
         }
       ],
-      "tip": "别让顾客误以为它是水果！提前说明是 um legume（蔬菜）、不甜，专门用来煲汤（para sopas）。"
+      "tip": "别让顾客误以为它是水果！提前说明是 um legume（蔬菜）、不甜，专门用来煲汤（para sopas）。",
+      "nativeZh": "我们都是切好块用保鲜膜包起来的，按公斤称重卖。"
     },
     {
       "id": 28,
@@ -663,7 +690,8 @@ window.PHRASE_PACKS.market = {
           "zh": "不用削，洗干净加蒜蓉、香醋和香油一拌就特别爽口。"
         }
       ],
-      "tip": "葡国本地黄瓜皮厚籽大，介绍中国黄瓜时强调 menos sementes（籽少）和 mais crocante（更脆）最戳痛点。"
+      "tip": "葡国本地黄瓜皮厚籽大，介绍中国黄瓜时强调 menos sementes（籽少）和 mais crocante（更脆）最戳痛点。",
+      "nativeZh": "这种脆得多，籽也少，而且外皮不苦。"
     },
     {
       "id": 29,
@@ -684,7 +712,8 @@ window.PHRASE_PACKS.market = {
           "zh": "两种都特别好吃，尤其是蒜蓉酱油烧茄子。"
         }
       ],
-      "tip": "欧葡拼作 beringela（用 g 不用 j）；读音里的 g 在 e 前发“日”音，近似“贝林热拉”。"
+      "tip": "欧葡拼作 beringela（用 g 不用 j）；读音里的 g 在 e 前发“日”音，近似“贝林热拉”。",
+      "nativeZh": "熟得快多了，皮很薄，而且几乎没什么籽。"
     },
     {
       "id": 30,
@@ -705,7 +734,8 @@ window.PHRASE_PACKS.market = {
           "zh": "如果要做青木瓜沙拉，趁现在又青又硬的时候刨丝最好吃。"
         }
       ],
-      "tip": "买青木瓜的客人八成要做泰式沙拉，可以顺带推一下店里的鱼露（molho de peixe）和花生。"
+      "tip": "买青木瓜的客人八成要做泰式沙拉，可以顺带推一下店里的鱼露（molho de peixe）和花生。",
+      "nativeZh": "有的，就在那边热带水果区，又青又硬实。"
     },
     {
       "id": 31,
@@ -726,7 +756,8 @@ window.PHRASE_PACKS.market = {
           "zh": "可以的，洗干净烤熟之后皮也会变得很软。"
         }
       ],
-      "tip": "葡国人本身超爱烤板栗，告诉他们 sabe a castanha（吃起来像板栗）立刻就能引起兴趣。"
+      "tip": "葡国人本身超爱烤板栗，告诉他们 sabe a castanha（吃起来像板栗）立刻就能引起兴趣。",
+      "nativeZh": "就是这种，放烤箱烤或者上锅蒸都特别甜糯绵密。"
     },
     {
       "id": 32,
@@ -747,7 +778,8 @@ window.PHRASE_PACKS.market = {
           "zh": "当然，小一点的通常更嫩，水分也没那么大。"
         }
       ],
-      "tip": "欧葡日常几乎只说 courgette（法语借词，读作“古尔热特”），绝不说巴葡的 abobrinha。"
+      "tip": "欧葡日常几乎只说 courgette（法语借词，读作“古尔热特”），绝不说巴葡的 abobrinha。",
+      "nativeZh": "就在那边蔬菜架上，茄子旁边。"
     },
     {
       "id": 33,
@@ -768,7 +800,8 @@ window.PHRASE_PACKS.market = {
           "zh": "装进这个小袋子就行，我在收银台直接给您称。"
         }
       ],
-      "tip": "在葡萄牙中餐文化里，蛋炒饭常叫 arroz chau-chau；欧葡散装称重叫 soltas ao quilo。"
+      "tip": "在葡萄牙中餐文化里，蛋炒饭常叫 arroz chau-chau；欧葡散装称重叫 soltas ao quilo。",
+      "nativeZh": "我们都是散装按公斤卖的，您需要多少拿多少就行。"
     },
     {
       "id": 34,
@@ -789,7 +822,8 @@ window.PHRASE_PACKS.market = {
           "zh": "价格写在牌子上了；如果需要多一点，我们还有两公斤装的袋子。"
         }
       ],
-      "tip": "葡国人买土豆最常问 para fritar（炸）还是 para cozer（煮），说 multiusos（通用型）最实用。"
+      "tip": "葡国人买土豆最常问 para fritar（炸）还是 para cozer（煮），说 multiusos（通用型）最实用。",
+      "nativeZh": "这种很百搭，无论水煮还是切丝清炒都很好吃。"
     },
     {
       "id": 35,
@@ -810,7 +844,8 @@ window.PHRASE_PACKS.market = {
           "zh": "太好了，拿来做番茄炒蛋特别鲜美。"
         }
       ],
-      "tip": "欧葡买菜常用 meio quilo（半公斤，即一斤）；sumarento（多汁）和 firme（硬实）是最实用的挑番茄词。"
+      "tip": "欧葡买菜常用 meio quilo（半公斤，即一斤）；sumarento（多汁）和 firme（硬实）是最实用的挑番茄词。",
+      "nativeZh": "前面箱子里的更熟、汁水更多，后面的硬实一些。"
     },
     {
       "id": 36,
@@ -831,7 +866,8 @@ window.PHRASE_PACKS.market = {
           "zh": "黄洋葱炒完更甜，不过紫洋葱味道也很香。"
         }
       ],
-      "tip": "cebola 是阴性，黄洋葱叫 cebola amarela，紫洋葱叫 cebola roxa，常摆在土豆和大蒜旁边。"
+      "tip": "cebola 是阴性，黄洋葱叫 cebola amarela，紫洋葱叫 cebola roxa，常摆在土豆和大蒜旁边。",
+      "nativeZh": "两种都有，黄的就在前面这里，紫的就在旁边。"
     },
     {
       "id": 37,
@@ -852,7 +888,8 @@ window.PHRASE_PACKS.market = {
           "zh": "这种网袋是按袋定价的，不用再称重。"
         }
       ],
-      "tip": "一整头大蒜叫 uma cabeça de alho，一瓣叫 um dente de alho；lh 读音接近“利”连读。"
+      "tip": "一整头大蒜叫 uma cabeça de alho，一瓣叫 um dente de alho；lh 读音接近“利”连读。",
+      "nativeZh": "两种都有：网袋装的干大蒜在货架上，剥好皮的在冷柜里。"
     },
     {
       "id": 38,
@@ -873,7 +910,8 @@ window.PHRASE_PACKS.market = {
           "zh": "放冰箱密封好大概能存两周，也可以直接冷冻保存。"
         }
       ],
-      "tip": "descascado 意为“去皮的”；很多忙碌上班族和餐馆采购进门就问 em vácuo（真空装）的蒜米。"
+      "tip": "descascado 意为“去皮的”；很多忙碌上班族和餐馆采购进门就问 em vácuo（真空装）的蒜米。",
+      "nativeZh": "在蔬菜冷柜里，有大袋也有小袋装。"
     },
     {
       "id": 39,
@@ -894,7 +932,8 @@ window.PHRASE_PACKS.market = {
           "zh": "特别新鲜，不管是做菜还是配柠檬泡茶都很香。"
         }
       ],
-      "tip": "gengibre 在欧葡常被买去泡茶（infusão）；注意两个 g 在 e/i 前都发卷舌“日”音。"
+      "tip": "gengibre 在欧葡常被买去泡茶（infusão）；注意两个 g 在 e/i 前都发卷舌“日”音。",
+      "nativeZh": "可以的，您需要多少拿多少，等下在收银台称重。"
     },
     {
       "id": 40,
@@ -915,7 +954,8 @@ window.PHRASE_PACKS.market = {
           "zh": "冷柜里有小盒装的新鲜小米辣，香料通道也有干的。"
         }
       ],
-      "tip": "piripiri 是葡萄牙国民级辣味词，用来指小米辣最地道；提醒顾客很辣用 bastante picante。"
+      "tip": "piripiri 是葡萄牙国民级辣味词，用来指小米辣最地道；提醒顾客很辣用 bastante picante。",
+      "nativeZh": "这个挺辣的，放半个或者一个就能给菜提很多味。"
     },
     {
       "id": 41,
@@ -936,7 +976,8 @@ window.PHRASE_PACKS.market = {
           "zh": "会的，辣味主要集中在籽和里面白色的筋上。"
         }
       ],
-      "tip": "malagueta 是欧葡最常用的“辣椒”统称，比 piripiri 稍大且温和些，配咖喱（caril）或炒菜很畅销。"
+      "tip": "malagueta 是欧葡最常用的“辣椒”统称，比 piripiri 稍大且温和些，配咖喱（caril）或炒菜很畅销。",
+      "nativeZh": "红辣椒个头大一点，没那么辣，很适合炒菜和做咖喱。"
     },
     {
       "id": 42,
@@ -957,7 +998,8 @@ window.PHRASE_PACKS.market = {
           "zh": "您可以把它们装进同一个袋子，每公斤单价是一样的。"
         }
       ],
-      "tip": "欧葡甜椒/菜椒一律叫 pimento（阳性），切忌说成巴葡 pimentão，也别和胡椒粉 pimenta（阴性）混淆。"
+      "tip": "欧葡甜椒/菜椒一律叫 pimento（阳性），切忌说成巴葡 pimentão，也别和胡椒粉 pimenta（阴性）混淆。",
+      "nativeZh": "一点都不辣，这是甜椒，拿来炒肉或炒蔬菜特别好。"
     },
     {
       "id": 43,
@@ -978,7 +1020,8 @@ window.PHRASE_PACKS.market = {
           "zh": "非常适合，肉厚汁多，放烤箱烤出来特别香。"
         }
       ],
-      "tip": "注意欧葡说“好吃/味道香”常用 saboroso 或 bom，不要用巴葡口语 gostoso。"
+      "tip": "注意欧葡说“好吃/味道香”常用 saboroso 或 bom，不要用巴葡口语 gostoso。",
+      "nativeZh": "是的，这种更甜，炒饭或者炒面时放进去颜色也特别好看。"
     },
     {
       "id": 44,
@@ -999,7 +1042,8 @@ window.PHRASE_PACKS.market = {
           "zh": "是的，带根卖；这样拿回家能保鲜更多天。"
         }
       ],
-      "tip": "Setúbal 和阿连特茹地区的人超级爱吃香菜，欧葡习惯用复数 os coentros，常配鱼汤和火锅蘸料。"
+      "tip": "Setúbal 和阿连特茹地区的人超级爱吃香菜，欧葡习惯用复数 os coentros，常配鱼汤和火锅蘸料。",
+      "nativeZh": "在香草冷藏架上，就在小葱正旁边。"
     },
     {
       "id": 45,
@@ -1020,7 +1064,8 @@ window.PHRASE_PACKS.market = {
           "zh": "菇脚偏硬，可以剪下来专门拿去吊汤提鲜。"
         }
       ],
-      "tip": "提醒顾客如果买鲜香菇在 frigorífico，干香菇在 corredor das mercearias（干货通道），一问一答很清晰。"
+      "tip": "提醒顾客如果买鲜香菇在 frigorífico，干香菇在 corredor das mercearias（干货通道），一问一答很清晰。",
+      "nativeZh": "冷柜里有新鲜的，干货区过道里也有干的。"
     },
     {
       "id": 46,
@@ -1041,7 +1086,8 @@ window.PHRASE_PACKS.market = {
           "zh": "把带土的根部切掉，撕成小撮快速冲一下水就行了。"
         }
       ],
-      "tip": "欧葡顾客常叫它 cogumelos fininhos（细蘑菇）或直接说 enoki，在 TikTok 网红食谱带火后销量很高。"
+      "tip": "欧葡顾客常叫它 cogumelos fininhos（细蘑菇）或直接说 enoki，在 TikTok 网红食谱带火后销量很高。",
+      "nativeZh": "就在那边鲜菇区，冷柜的第二层。"
     },
     {
       "id": 47,
@@ -1062,7 +1108,8 @@ window.PHRASE_PACKS.market = {
           "zh": "不用，放平底锅加黄油或酱油炒五分钟就刚好熟。"
         }
       ],
-      "tip": "店里常同时卖棕色蟹味菇（castanho）和白色海鲜菇（branco），记住 castanho 在欧葡就是棕色。"
+      "tip": "店里常同时卖棕色蟹味菇（castanho）和白色海鲜菇（branco），记住 castanho 在欧葡就是棕色。",
+      "nativeZh": "褐色的香味会更浓郁一点，不过两种拿来清炒都很棒。"
     },
     {
       "id": 48,
@@ -1083,7 +1130,8 @@ window.PHRASE_PACKS.market = {
           "zh": "昨天刚到的货，放冰箱冷藏能保鲜好几天。"
         }
       ],
-      "tip": "欧葡顾客常问 prazo de validade（保质期），鲜菌类只要外表干爽无黏液（bem secos e firmes）就非常新鲜。"
+      "tip": "欧葡顾客常问 prazo de validade（保质期），鲜菌类只要外表干爽无黏液（bem secos e firmes）就非常新鲜。",
+      "nativeZh": "做什么都行：放高汤、拉面里或者快炒都非常嫩滑。"
     },
     {
       "id": 49,
@@ -1104,7 +1152,8 @@ window.PHRASE_PACKS.market = {
           "zh": "切厚片用蒜煎香，出锅前淋一点照烧酱特别好吃。"
         }
       ],
-      "tip": "素食者特别爱买杏鲍菇，葡萄牙语里也常叫它 cogumelo-rei（菇王）或 cogumelo ostra-rei。"
+      "tip": "素食者特别爱买杏鲍菇，葡萄牙语里也常叫它 cogumelo-rei（菇王）或 cogumelo ostra-rei。",
+      "nativeZh": "是的，这是杏鲍菇；切片拿来煎烤，口感跟肉差不多。"
     },
     {
       "id": 50,
@@ -1125,7 +1174,8 @@ window.PHRASE_PACKS.market = {
           "zh": "是的，已经预煮过了；倒掉水冲洗干净直接下锅就行。"
         }
       ],
-      "tip": "欧葡说竹笋用 rebentos de bambu，不要用巴葡的 broto de bambu；escorrer a água 表示把袋里的水沥干。"
+      "tip": "欧葡说竹笋用 rebentos de bambu，不要用巴葡的 broto de bambu；escorrer a água 表示把袋里的水沥干。",
+      "nativeZh": "有的，冷藏区有真空包装的，另外也有罐头装的。"
     },
     {
       "id": 51,
@@ -1146,7 +1196,8 @@ window.PHRASE_PACKS.market = {
           "zh": "它比较嫩滑容易碎，更适合做汤、清蒸或者做麻婆豆腐。"
         }
       ],
-      "tip": "外国顾客常叫它 tofu sedoso（丝滑豆腐，即 silken tofu），问清用途再帮选嫩豆腐还是老豆腐最省心。"
+      "tip": "外国顾客常叫它 tofu sedoso（丝滑豆腐，即 silken tofu），问清用途再帮选嫩豆腐还是老豆腐最省心。",
+      "nativeZh": "有的，在豆腐冷柜最上面那层，蓝色盖子的就是。"
     },
     {
       "id": 52,
@@ -1167,7 +1218,8 @@ window.PHRASE_PACKS.market = {
           "zh": "是的，用厨房纸吸干压十分钟，煎出来会更金黄酥脆。"
         }
       ],
-      "tip": "欧洲素食顾客极爱买老豆腐，教他们用 papel de cozinha（厨房纸）吸水后再煎，实用度拉满。"
+      "tip": "欧洲素食顾客极爱买老豆腐，教他们用 papel de cozinha（厨房纸）吸水后再煎，实用度拉满。",
+      "nativeZh": "拿这款老豆腐吧，切块不容易碎，而且特别入味。"
     },
     {
       "id": 53,
@@ -1188,7 +1240,8 @@ window.PHRASE_PACKS.market = {
           "zh": "最好放汤里或酱汁里煮几分钟，里面吸饱汁水才香。"
         }
       ],
-      "tip": "油豆腐在冷柜里金黄显眼，向葡国顾客形容为 esponja de sabor（吸味海绵），他们一听就懂。"
+      "tip": "油豆腐在冷柜里金黄显眼，向葡国顾客形容为 esponja de sabor（吸味海绵），他们一听就懂。",
+      "nativeZh": "是的，都是炸好的，直接下汤、煮咖喱或者涮火锅都行。"
     },
     {
       "id": 54,
@@ -1209,7 +1262,8 @@ window.PHRASE_PACKS.market = {
           "zh": "这款是五香味的，特别香；旁边也有原味的。"
         }
       ],
-      "tip": "五香味欧葡说 cinco especiarias，开袋即食或切丝炒（cortar às tiras e saltear）最容易上手。"
+      "tip": "五香味欧葡说 cinco especiarias，开袋即食或切丝炒（cortar às tiras e saltear）最容易上手。",
+      "nativeZh": "这是用香料卤好入味的；切丝炒菜或者直接凉拌都可以。"
     },
     {
       "id": 55,
@@ -1230,7 +1284,8 @@ window.PHRASE_PACKS.market = {
           "zh": "对，在滚烫的汤里涮几秒钟就软了，特别吸汁。"
         }
       ],
-      "tip": "干腐竹要提醒泡发（pôr de molho），速冻响铃卷叫 rolos de soja，涮几秒（uns segundos）就能吃。"
+      "tip": "干腐竹要提醒泡发（pôr de molho），速冻响铃卷叫 rolos de soja，涮几秒（uns segundos）就能吃。",
+      "nativeZh": "先用温水泡二十分钟，然后再加到炖菜或者火锅里。"
     },
     {
       "id": 56,
@@ -1251,7 +1306,8 @@ window.PHRASE_PACKS.market = {
           "zh": "是的，先把袋子里的水倒掉，用自来水冲干净再用。"
         }
       ],
-      "tip": "减脂顾客也常问 massa shirataki（魔芋粉丝）；em fios 是魔芋丝，em nós 是魔芋结。"
+      "tip": "减脂顾客也常问 massa shirataki（魔芋粉丝）；em fios 是魔芋丝，em nós 是魔芋结。",
+      "nativeZh": "有的，粉丝状的和打结的都有，就在豆腐旁边的冷藏区。"
     },
     {
       "id": 57,
@@ -1272,7 +1328,8 @@ window.PHRASE_PACKS.market = {
           "zh": "日常做菜买这瓶生抽就行，最百搭。"
         }
       ],
-      "tip": "欧葡一律说 molho de soja，不要说巴葡的 shoyu；记住“生抽调味（dar sabor），老抽上色（dar cor）”。"
+      "tip": "欧葡一律说 molho de soja，不要说巴葡的 shoyu；记住“生抽调味（dar sabor），老抽上色（dar cor）”。",
+      "nativeZh": "生抽偏咸，用来调味提鲜；老抽更浓稠，主要是用来上色的。"
     },
     {
       "id": 58,
@@ -1293,7 +1350,8 @@ window.PHRASE_PACKS.market = {
           "zh": "放半茶匙就够上色了，也不会太咸。"
         }
       ],
-      "tip": "很多葡国顾客拿老抽当蘸料结果觉得太厚重，结账时主动提醒一声 para dar cor（用来上色）很加分。"
+      "tip": "很多葡国顾客拿老抽当蘸料结果觉得太厚重，结账时主动提醒一声 para dar cor（用来上色）很加分。",
+      "nativeZh": "不太建议，这款比较浓稠，主要是用来给红烧菜和拌面条上色的。"
     },
     {
       "id": 59,
@@ -1314,7 +1372,8 @@ window.PHRASE_PACKS.market = {
           "zh": "开盖就能用，鸡肉或三文鱼出锅前几分钟刷上去就行。"
         }
       ],
-      "tip": "照烧酱在 Setúbal 本地极受欢迎，推荐搭配三文鱼（salmão）或鸡肉（frango）几乎百发百中。"
+      "tip": "照烧酱在 Setúbal 本地极受欢迎，推荐搭配三文鱼（salmão）或鸡肉（frango）几乎百发百中。",
+      "nativeZh": "在调味酱料那条过道，中层货架上，酱油的旁边。"
     },
     {
       "id": 60,
@@ -1335,7 +1394,8 @@ window.PHRASE_PACKS.market = {
           "zh": "有的，旁边这瓶绿色标签的就是香菇做的素蚝油。"
         }
       ],
-      "tip": "不少客人怕蚝油腥，解释说 não sabe a peixe（没鱼腥味），并顺手提醒开盖放冰箱（no frigorífico）。"
+      "tip": "不少客人怕蚝油腥，解释说 não sabe a peixe（没鱼腥味），并顺手提醒开盖放冰箱（no frigorífico）。",
+      "nativeZh": "吃起来没有鱼腥味，味道很鲜浓还带点微甜，炒青菜特别香。"
     },
     {
       "id": 61,
@@ -1356,7 +1416,8 @@ window.PHRASE_PACKS.market = {
           "zh": "属于微辣特别香的那种，配米饭、煎蛋或饺子都绝了。"
         }
       ],
-      "tip": "外国顾客常叫它“瓶子上有老奶奶的辣酱”（a senhora no rótulo），香脆油辣椒（crocante）卖得最快。"
+      "tip": "外国顾客常叫它“瓶子上有老奶奶的辣酱”（a senhora no rótulo），香脆油辣椒（crocante）卖得最快。",
+      "nativeZh": "当然有，就是老干妈！我们有油辣椒、花生味的，还有风味豆豉的。"
     },
     {
       "id": 62,
@@ -1377,7 +1438,8 @@ window.PHRASE_PACKS.market = {
           "zh": "是的，小火用油煸炒一勺炒出红油，香味会浓很多。"
         }
       ],
-      "tip": "会做川菜的熟客常直接问 doubanjiang，注意提醒它偏咸，炒菜时酱油和盐要少放。"
+      "tip": "会做川菜的熟客常直接问 doubanjiang，注意提醒它偏咸，炒菜时酱油和盐要少放。",
+      "nativeZh": "有的，就在中国酱料这一排，这种红盖玻璃瓶的就是。"
     },
     {
       "id": 63,
@@ -1398,7 +1460,8 @@ window.PHRASE_PACKS.market = {
           "zh": "在二号通道醋的旁边，我们有小瓶和大瓶装。"
         }
       ],
-      "tip": "欧葡芝麻一定说 sésamo，绝不说巴葡的 gergelim；tostado 表示烘烤过的香油，不能用来高温油炸。"
+      "tip": "欧葡芝麻一定说 sésamo，绝不说巴葡的 gergelim；tostado 表示烘烤过的香油，不能用来高温油炸。",
+      "nativeZh": "这款是焙炒芝麻油，最好在出锅前滴几滴，才不会散掉香味。"
     },
     {
       "id": 64,
@@ -1419,7 +1482,8 @@ window.PHRASE_PACKS.market = {
           "zh": "柔和得多而且带点微甜，最适合做沙拉和糖醋汁。"
         }
       ],
-      "tip": "店里常有原味米醋和已调味的寿司醋（já temperado para sushi），买寿司米的客人顺手推一瓶准没错。"
+      "tip": "店里常有原味米醋和已调味的寿司醋（já temperado para sushi），买寿司米的客人顺手推一瓶准没错。",
+      "nativeZh": "这款白醋很不错；如果想更省事，我们还有调好味的寿司醋。"
     },
     {
       "id": 65,
@@ -1440,7 +1504,8 @@ window.PHRASE_PACKS.market = {
           "zh": "用镇江香醋兑一点生抽和辣椒油，蘸着吃绝配。"
         }
       ],
-      "tip": "向本地人介绍香醋时，拿他们熟悉的意大利黑醋（vinagre balsâmico）做对比，一秒就能听懂风味。"
+      "tip": "向本地人介绍香醋时，拿他们熟悉的意大利黑醋（vinagre balsâmico）做对比，一秒就能听懂风味。",
+      "nativeZh": "颜色跟它差不多，但风味更醇厚、没那么甜；蘸饺子吃最经典了。"
     },
     {
       "id": 66,
@@ -1461,7 +1526,8 @@ window.PHRASE_PACKS.market = {
           "zh": "没有，百分百原味，做咸口咖喱或甜品都可以。"
         }
       ],
-      "tip": "葡萄牙顾客做咖喱最看重浓稠度（bem cremoso），提醒他们开罐前摇匀（agitar bem antes de abrir）。"
+      "tip": "葡萄牙顾客做咖喱最看重浓稠度（bem cremoso），提醒他们开罐前摇匀（agitar bem antes de abrir）。",
+      "nativeZh": "有的，这个牌子的罐头椰浆含量很高，做出来的咖喱特别香浓。"
     },
     {
       "id": 67,
@@ -1482,7 +1548,8 @@ window.PHRASE_PACKS.market = {
           "zh": "够四到六个人吃，直接加热水或高汤煮开就行。"
         }
       ],
-      "tip": "卖火锅底料时最容易连带销售：顺便推荐冻羊肉卷、鱼丸、金针菇、老豆腐和麻酱蘸料。"
+      "tip": "卖火锅底料时最容易连带销售：顺便推荐冻羊肉卷、鱼丸、金针菇、老豆腐和麻酱蘸料。",
+      "nativeZh": "不吃辣的话可以选番茄味或菌菇味；喜欢吃辣就选四川麻辣味的。"
     },
     {
       "id": 68,
@@ -1503,7 +1570,8 @@ window.PHRASE_PACKS.market = {
           "zh": "可以的，而且粉状的在汤里和炒菜时融化得更快。"
         }
       ],
-      "tip": "欧葡常用 em pó 表示“粉状的”；相比西式汤块（cubos de caldo），鸡粉更容易控制用量且不抢味。"
+      "tip": "欧葡常用 em pó 表示“粉状的”；相比西式汤块（cubos de caldo），鸡粉更容易控制用量且不抢味。",
+      "nativeZh": "在调味品过道的最上层货架，盐和香料的旁边。"
     },
     {
       "id": 69,
@@ -1524,7 +1592,8 @@ window.PHRASE_PACKS.market = {
           "zh": "最后撒一小撮就足够把整道菜的鲜味提出来了。"
         }
       ],
-      "tip": "年轻美食博主常直接问英文缩略语 MSG 或品牌名 Ajinomoto，记住 uma pitada（一小撮）最地道。"
+      "tip": "年轻美食博主常直接问英文缩略语 MSG 或品牌名 Ajinomoto，记住 uma pitada（一小撮）最地道。",
+      "nativeZh": "有的，就在调味品区这边，透明袋子装的。"
     },
     {
       "id": 70,
@@ -1545,7 +1614,8 @@ window.PHRASE_PACKS.market = {
           "zh": "是的，用冷水淘两遍，加水比平时煮长粒米稍微少一点就行。"
         }
       ],
-      "tip": "葡萄牙本地常吃 arroz agulha（细长米）和 carolino（短圆米），香米口感介于两者之间且自带花香。"
+      "tip": "葡萄牙本地常吃 arroz agulha（细长米）和 carolino（短圆米），香米口感介于两者之间且自带花香。",
+      "nativeZh": "我们有一公斤、五公斤和十公斤装的，就在大米过道最里面。"
     },
     {
       "id": 71,
@@ -1566,7 +1636,8 @@ window.PHRASE_PACKS.market = {
           "zh": "用这种成功率高很多，普通米太散，卷起来容易散架。"
         }
       ],
-      "tip": "买寿司米的顾客往往顺手买海苔（alga nori）、米醋（vinagre de arroz）和竹帘（esteira de bambu）。"
+      "tip": "买寿司米的顾客往往顺手买海苔（alga nori）、米醋（vinagre de arroz）和竹帘（esteira de bambu）。",
+      "nativeZh": "这种短粒米是专门做寿司用的，煮出来软糯，卷寿司时很黏合。"
     },
     {
       "id": 72,
@@ -1587,7 +1658,8 @@ window.PHRASE_PACKS.market = {
           "zh": "有的，下面这一整排都不辣，有鸡肉、鲜虾和味噌口味。"
         }
       ],
-      "tip": "葡萄牙年轻人逛中超最爱挑泡面，主动帮分清 picante（辣）和 suave（不辣）区域能省很多解释时间。"
+      "tip": "葡萄牙年轻人逛中超最爱挑泡面，主动帮分清 picante（辣）和 suave（不辣）区域能省很多解释时间。",
+      "nativeZh": "这几款牛肉味的和韩国火鸡面都是大家最常买的。"
     },
     {
       "id": 73,
@@ -1608,7 +1680,8 @@ window.PHRASE_PACKS.market = {
           "zh": "选粉色奶油味或芝士味，辣酱包先放一半就行。"
         }
       ],
-      "tip": "粉袋 Buldak Carbonara 在葡萄牙学生群体里几乎人手一包，提醒他们辣酱包（saqueta de molho）先放一半。"
+      "tip": "粉袋 Buldak Carbonara 在葡萄牙学生群体里几乎人手一包，提醒他们辣酱包（saqueta de molho）先放一半。",
+      "nativeZh": "有的！就在韩国拉面那排货架上，不过注意这个真的很辣。"
     },
     {
       "id": 74,
@@ -1629,7 +1702,8 @@ window.PHRASE_PACKS.market = {
           "zh": "这种真空装放常温就行，冰柜里也有速冻乌冬面。"
         }
       ],
-      "tip": "欧葡说“常温保存”是 à temperatura ambiente，速冻冰柜常用 arca congeladora 或 congelador。"
+      "tip": "欧葡说“常温保存”是 à temperatura ambiente，速冻冰柜常用 arca congeladora 或 congelador。",
+      "nativeZh": "是的，这都是真空熟制的；开水煮两分钟或者直接下锅炒就行。"
     },
     {
       "id": 75,
@@ -1650,7 +1724,8 @@ window.PHRASE_PACKS.market = {
           "zh": "不含，只用大米粉和水做的，天然无麸质。"
         }
       ],
-      "tip": "欧洲很多顾客关注无麸质（sem glúten），告诉他们米粉不含麸质且泡软即可（não precisa de cozer muito）。"
+      "tip": "欧洲很多顾客关注无麸质（sem glúten），告诉他们米粉不含麸质且泡软即可（não precisa de cozer muito）。",
+      "nativeZh": "做泰式炒河粉推荐买这种五毫米中宽的；细粉一般是用来煮汤粉的。"
     },
     {
       "id": 76,
@@ -1671,7 +1746,8 @@ window.PHRASE_PACKS.market = {
           "zh": "用温水泡软十分钟，最后下锅稍微煮一下就好。"
         }
       ],
-      "tip": "外国顾客常叫粉丝 glass noodles 或 massa de vidro（玻璃面），一听“透明细面”直接拿龙口粉丝。"
+      "tip": "外国顾客常叫粉丝 glass noodles 或 massa de vidro（玻璃面），一听“透明细面”直接拿龙口粉丝。",
+      "nativeZh": "这就是绿豆粉丝，就在亚洲面条这排货架上。"
     },
     {
       "id": 77,
@@ -1692,7 +1768,8 @@ window.PHRASE_PACKS.market = {
           "zh": "是的，烤好可以直接卷；拆封后密封好免得受潮不脆。"
         }
       ],
-      "tip": "注意区分包寿司用的烤海苔（folhas de nori）和煲汤用的紫菜/裙带菜（wakame），免得顾客买错。"
+      "tip": "注意区分包寿司用的烤海苔（folhas de nori）和煲汤用的紫菜/裙带菜（wakame），免得顾客买错。",
+      "nativeZh": "有的，十片装和五十片装的都有，在那边寿司食材区。"
     },
     {
       "id": 78,
@@ -1713,7 +1790,8 @@ window.PHRASE_PACKS.market = {
           "zh": "最好先放沸水里焯两分钟，再拿来做凉拌菜。"
         }
       ],
-      "tip": "欧葡直译黑木耳为 orelha de pau（树耳朵）或 cogumelo preto，提醒只需抓一小把（um punhado pequeno）泡发。"
+      "tip": "欧葡直译黑木耳为 orelha de pau（树耳朵）或 cogumelo preto，提醒只需抓一小把（um punhado pequeno）泡发。",
+      "nativeZh": "泡发后会涨很多！拿一小把用温水泡二十分钟就够了。"
     },
     {
       "id": 79,
@@ -1734,7 +1812,8 @@ window.PHRASE_PACKS.market = {
           "zh": "不用，直接从冷冻室拿出来下锅煎或者上笼蒸就行。"
         }
       ],
-      "tip": "本地顾客大多说 gyozas（多指煎饺）或 dumplings；提醒他们千万别提前解冻，不然皮会粘成一团。"
+      "tip": "本地顾客大多说 gyozas（多指煎饺）或 dumplings；提醒他们千万别提前解冻，不然皮会粘成一团。",
+      "nativeZh": "白菜猪肉馅的，还有鸭肉和素菜馅的卖得最好，都在这个冰柜里。"
     },
     {
       "id": 80,
@@ -1755,7 +1834,8 @@ window.PHRASE_PACKS.market = {
           "zh": "对，垫张油纸蒸十分钟左右，这样不会粘底破皮。"
         }
       ],
-      "tip": "垫烘焙纸（papel vegetal）或白菜叶蒸小笼包防破皮露汤，这个小技巧葡萄牙顾客听了都会连连道谢。"
+      "tip": "垫烘焙纸（papel vegetal）或白菜叶蒸小笼包防破皮露汤，这个小技巧葡萄牙顾客听了都会连连道谢。",
+      "nativeZh": "有的，传统猪肉馅的，在饺子旁边的第二个立式冷冻柜里。"
     },
     {
       "id": 81,
@@ -1776,7 +1856,8 @@ window.PHRASE_PACKS.market = {
           "zh": "有的，这种绿盒子的是纯素的，配甜辣酱或酸甜酱特别好吃。"
         }
       ],
-      "tip": "葡萄牙家庭几乎家家都有空气炸锅（airfryer），告诉顾客可以直接空气炸锅烤，转化率极高。"
+      "tip": "葡萄牙家庭几乎家家都有空气炸锅（airfryer），告诉顾客可以直接空气炸锅烤，转化率极高。",
+      "nativeZh": "完全可以！喷一点油，烤十分钟就特别酥脆。"
     },
     {
       "id": 82,
@@ -1797,7 +1878,8 @@ window.PHRASE_PACKS.market = {
           "zh": "有黑芝麻、花生和红豆沙馅的，黑芝麻是最经典的。"
         }
       ],
-      "tip": "给外国顾客解释“浮起来就熟了”用 quando vierem ao de cima，既准确又形象，还提醒小心烫嘴。"
+      "tip": "给外国顾客解释“浮起来就熟了”用 quando vierem ao de cima，既准确又形象，还提醒小心烫嘴。",
+      "nativeZh": "不用解冻直接开水下锅煮；浮起来后再煮两分钟就好了。"
     },
     {
       "id": 83,
@@ -1818,7 +1900,8 @@ window.PHRASE_PACKS.market = {
           "zh": "提前一晚放冷藏，或常温放一小时，记得盖好别风干了。"
         }
       ],
-      "tip": "一定区分圆形（redonda，饺子皮）和方形（quadrada，云吞皮），并提醒解冻时盖住防干裂。"
+      "tip": "一定区分圆形（redonda，饺子皮）和方形（quadrada，云吞皮），并提醒解冻时盖住防干裂。",
+      "nativeZh": "在春卷旁边的冷冻柜里，有包煎饺的圆形皮和包云吞的方形皮。"
     },
     {
       "id": 84,
@@ -1839,7 +1922,8 @@ window.PHRASE_PACKS.market = {
           "zh": "有的，就是这袋橙色包装的；咬的时候小心里面爆汁很烫。"
         }
       ],
-      "tip": "包心鱼丸（recheadas com ovas / queijo）在欧葡年轻客群中非常畅销，买火锅底料时可顺带推荐。"
+      "tip": "包心鱼丸（recheadas com ovas / queijo）在欧葡年轻客群中非常畅销，买火锅底料时可顺带推荐。",
+      "nativeZh": "是的，无论涮火锅还是煮个快手汤面，放进去都很好吃。"
     },
     {
       "id": 85,
@@ -1860,7 +1944,8 @@ window.PHRASE_PACKS.market = {
           "zh": "切瓣配嫩豆腐和酱油凉拌，或者放进热白粥里煮。"
         }
       ],
-      "tip": "外国人对皮蛋（ovos de século，百年蛋）既好奇又犹豫，介绍配嫩豆腐或白粥（papa de arroz）最易接受。"
+      "tip": "外国人对皮蛋（ovos de século，百年蛋）既好奇又犹豫，介绍配嫩豆腐或白粥（papa de arroz）最易接受。",
+      "nativeZh": "皮蛋剥壳就能直接吃；咸鸭蛋的话您得看下盒子上写没写是熟的。"
     },
     {
       "id": 86,
@@ -1881,7 +1966,8 @@ window.PHRASE_PACKS.market = {
           "zh": "芒果味、抹茶味和草莓味每天都卖得特别快。"
         }
       ],
-      "tip": "欧葡冰淇淋叫 gelado（不是巴葡的 sorvete）；常温麻薯在零食架，冰淇淋麻薯在收银台旁冰柜。"
+      "tip": "欧葡冰淇淋叫 gelado（不是巴葡的 sorvete）；常温麻薯在零食架，冰淇淋麻薯在收银台旁冰柜。",
+      "nativeZh": "传统的在零食糖果那条过道，冰淇淋麻薯在收银台旁边的冰柜里。"
     },
     {
       "id": 87,
@@ -1902,7 +1988,8 @@ window.PHRASE_PACKS.market = {
           "zh": "罐装直接拉开就能喝，如果是家用套装，旁边就有粗吸管卖。"
         }
       ],
-      "tip": "顾客更常直接说 bubble tea 或 boba；欧葡吸管叫 palhinha（不是巴葡 canudo），快煮珍珠叫 pérolas de tapioca。"
+      "tip": "顾客更常直接说 bubble tea 或 boba；欧葡吸管叫 palhinha（不是巴葡 canudo），快煮珍珠叫 pérolas de tapioca。",
+      "nativeZh": "煮五分钟就能好的珍珠粉圆，还有饮料冷柜里开罐即饮的珍珠奶茶，我们都有。"
     },
     {
       "id": 88,
@@ -1923,7 +2010,8 @@ window.PHRASE_PACKS.market = {
           "zh": "别用刚滚开的沸水，容易发苦；八十度左右的热水冲最好喝。"
         }
       ],
-      "tip": "提醒用 80 度温热水而不是沸水（não use água a ferver），客人立刻觉得店员很懂茶道。"
+      "tip": "提醒用 80 度温热水而不是沸水（não use água a ferver），客人立刻觉得店员很懂茶道。",
+      "nativeZh": "绿罐这种粉更细，很适合做抹茶拿铁；大袋装的就很适合拿来做烘焙点心。"
     },
     {
       "id": 89,
@@ -1944,7 +2032,8 @@ window.PHRASE_PACKS.market = {
           "zh": "它是绿茶基底的，有一点点咖啡因，但比咖啡低得多。"
         }
       ],
-      "tip": "欧葡茶包叫 saquetas de chá，散叶茶叫 folhas soltas；黄色铁罐茉莉花茶（lata amarela）本地辨识度极高。"
+      "tip": "欧葡茶包叫 saquetas de chá，散叶茶叫 folhas soltas；黄色铁罐茉莉花茶（lata amarela）本地辨识度极高。",
+      "nativeZh": "就是黄罐的这一款，我们有散装茶叶也有茶包。"
     },
     {
       "id": 90,
@@ -1965,7 +2054,8 @@ window.PHRASE_PACKS.market = {
           "zh": "蜜桃味和青葡萄味最甜最顺口，冰镇着喝特别爽。"
         }
       ],
-      "tip": "卖酒注意葡萄牙法定购酒年龄为 18 岁，遇年轻面孔可礼貌核对证件（cartão de cidadão）；果味烧酒冰镇最畅销。"
+      "tip": "卖酒注意葡萄牙法定购酒年龄为 18 岁，遇年轻面孔可礼貌核对证件（cartão de cidadão）；果味烧酒冰镇最畅销。",
+      "nativeZh": "清酒是大米酿造的，冰饮或温热喝都行；烧酒度数轻一些，我们还有好几种冰镇水果味的。"
     },
     {
       "id": 91,
@@ -1986,7 +2076,8 @@ window.PHRASE_PACKS.market = {
           "zh": "新鲜生姜是按公斤卖的，您只拿一小块也可以。"
         }
       ],
-      "tip": "葡语超市一律按公斤（quilo）标价，不像国内按市斤，口头换算时别把半斤和一斤弄混。"
+      "tip": "葡语超市一律按公斤（quilo）标价，不像国内按市斤，口头换算时别把半斤和一斤弄混。",
+      "nativeZh": "这个商品按公斤算，我马上帮您称一下。"
     },
     {
       "id": 92,
@@ -2007,7 +2098,8 @@ window.PHRASE_PACKS.market = {
           "zh": "这些芒果不按公斤称，是按个卖的。"
         }
       ],
-      "tip": "听到顾客问 à unidade 时，表示对方在确认是不是按个算钱，直接点头或报单件价即可。"
+      "tip": "听到顾客问 à unidade 时，表示对方在确认是不是按个算钱，直接点头或报单件价即可。",
+      "nativeZh": "不用称，这件商品是按个卖的。"
     },
     {
       "id": 93,
@@ -2028,7 +2120,8 @@ window.PHRASE_PACKS.market = {
           "zh": "如果您拿半公斤，大约是两欧元。"
         }
       ],
-      "tip": "欧葡中 meio 读起来较短促，约等于中文一斤，顾客散称蔬菜肉丸时最常报这个分量。"
+      "tip": "欧葡中 meio 读起来较短促，约等于中文一斤，顾客散称蔬菜肉丸时最常报这个分量。",
+      "nativeZh": "好的，我给您在这个袋子里装大约半公斤。"
     },
     {
       "id": 94,
@@ -2049,7 +2142,8 @@ window.PHRASE_PACKS.market = {
           "zh": "比一百克多了一点点，介意吗？"
         }
       ],
-      "tip": "注意 gramas 在葡语里是阳性复数，说两百克要说 duzentos gramas，别说成 duzentas。"
+      "tip": "注意 gramas 在葡语里是阳性复数，说两百克要说 duzentos gramas，别说成 duzentas。",
+      "nativeZh": "没问题，我帮您称一百克看看有多少。"
     },
     {
       "id": 95,
@@ -2070,7 +2164,8 @@ window.PHRASE_PACKS.market = {
           "zh": "因为这包只有三百克，实付会比每公斤单价低。"
         }
       ],
-      "tip": "葡萄牙法规要求货架标价列出每公斤单价，顾客拿轻包装货品疑惑时指明这个词很管用。"
+      "tip": "葡萄牙法规要求货架标价列出每公斤单价，顾客拿轻包装货品疑惑时指明这个词很管用。",
+      "nativeZh": "标签上字体较大的那个数字是每公斤的价格。"
     },
     {
       "id": 96,
@@ -2091,7 +2186,8 @@ window.PHRASE_PACKS.market = {
           "zh": "很划算的，这袋大米今天正在促销。"
         }
       ],
-      "tip": "促销牌上常写 Promoção 或 Desconto，听到顾客问 está em promoção 就是确认有没有打折。"
+      "tip": "促销牌上常写 Promoção 或 Desconto，听到顾客问 está em promoção 就是确认有没有打折。",
+      "nativeZh": "是的，这一整个系列到周日都在搞促销。"
     },
     {
       "id": 97,
@@ -2112,7 +2208,8 @@ window.PHRASE_PACKS.market = {
           "zh": "因为是生鲜货品，建议买回去马上放冷藏。"
         }
       ],
-      "tip": "在葡语里 fresco 既指食物新鲜，也指饮料冰镇，结合上下文很快就能区分顾客的意思。"
+      "tip": "在葡语里 fresco 既指食物新鲜，也指饮料冰镇，结合上下文很快就能区分顾客的意思。",
+      "nativeZh": "是的，这是新鲜到货，今天早上刚到的。"
     },
     {
       "id": 98,
@@ -2133,7 +2230,8 @@ window.PHRASE_PACKS.market = {
           "zh": "往前走，醋就在第一排货架那儿。"
         }
       ],
-      "tip": "给顾客指路时配合手势比划第一排（primeiro）、第二排（segundo），对方立刻秒懂。"
+      "tip": "给顾客指路时配合手势比划第一排（primeiro）、第二排（segundo），对方立刻秒懂。",
+      "nativeZh": "酱料和调味品在第一条过道。"
     },
     {
       "id": 99,
@@ -2154,7 +2252,8 @@ window.PHRASE_PACKS.market = {
           "zh": "冷冻食品区在店里最深处靠右的位置。"
         }
       ],
-      "tip": "欧葡指路超高频组合，ao fundo 读作类似“奥风杜”，表示一直走到头、最里面。"
+      "tip": "欧葡指路超高频组合，ao fundo 读作类似“奥风杜”，表示一直走到头、最里面。",
+      "nativeZh": "沿着这条过道一直走，就在最里面的右手边。"
     },
     {
       "id": 100,
@@ -2175,7 +2274,8 @@ window.PHRASE_PACKS.market = {
           "zh": "走到过道尽头，在最里面左手边。"
         }
       ],
-      "tip": "记牢 direita（右）和 esquerda（左），哪怕其他词卡壳，抬手指方向加这句也能救场。"
+      "tip": "记牢 direita（右）和 esquerda（左），哪怕其他词卡壳，抬手指方向加这句也能救场。",
+      "nativeZh": "就在那边最里面左手边，饮料区附近。"
     },
     {
       "id": 101,
@@ -2196,7 +2296,8 @@ window.PHRASE_PACKS.market = {
           "zh": "您看左边那个冰柜，广式点心都在里面。"
         }
       ],
-      "tip": "欧葡说冰柜用 congelador 或 arca congeladora，切记别混用英文词 freezer。"
+      "tip": "欧葡说冰柜用 congelador 或 arca congeladora，切记别混用英文词 freezer。",
+      "nativeZh": "有的，最里面那个冷冻柜里有好几种选择。"
     },
     {
       "id": 102,
@@ -2217,7 +2318,8 @@ window.PHRASE_PACKS.market = {
           "zh": "如果您想要冰水，那边冷藏柜里有。"
         }
       ],
-      "tip": "葡萄牙本土只说 frigorífico，不要说巴葡的 geladeira；重音在第二个音节 rí 上。"
+      "tip": "葡萄牙本土只说 frigorífico，不要说巴葡的 geladeira；重音在第二个音节 rí 上。",
+      "nativeZh": "泡菜和冰镇饮料在靠墙那排冷柜里。"
     },
     {
       "id": 103,
@@ -2238,7 +2340,8 @@ window.PHRASE_PACKS.market = {
           "zh": "如果您够不到，我帮您从上层货架拿下来。"
         }
       ],
-      "tip": "prateleira 意思是货架层板，de cima 上层、do meio 中层、de baixo 下层，三个一起记。"
+      "tip": "prateleira 意思是货架层板，de cima 上层、do meio 中层、de baixo 下层，三个一起记。",
+      "nativeZh": "在最上层货架，就在盘子正上方。"
     },
     {
       "id": 104,
@@ -2259,7 +2362,8 @@ window.PHRASE_PACKS.market = {
           "zh": "请看下层货架，大桶酱油都摆在那里。"
         }
       ],
-      "tip": "顾客找大包装或重物时，视线常平视看不到底层，说这句并往下指非常高效。"
+      "tip": "顾客找大包装或重物时，视线常平视看不到底层，说这句并往下指非常高效。",
+      "nativeZh": "有的，大包装的放在最下层货架。"
     },
     {
       "id": 105,
@@ -2280,7 +2384,8 @@ window.PHRASE_PACKS.market = {
           "zh": "环保购物袋挂在收银台旁边。"
         }
       ],
-      "tip": "a caixa 是收银台，junto à caixa 表示紧挨着收银台，连读时 junto à 听起来像“润图啊”。"
+      "tip": "a caixa 是收银台，junto à caixa 表示紧挨着收银台，连读时 junto à 听起来像“润图啊”。",
+      "nativeZh": "有的，小零食和口香糖就在收银台旁边。"
     },
     {
       "id": 106,
@@ -2301,7 +2406,8 @@ window.PHRASE_PACKS.market = {
           "zh": "因为刷卡最低需要三欧元，这笔需要付现金。"
         }
       ],
-      "tip": "把这句和收银台贴的提示牌配合指向一起说，顾客通常立刻理解并改掏零钱。"
+      "tip": "把这句和收银台贴的提示牌配合指向一起说，顾客通常立刻理解并改掏零钱。",
+      "nativeZh": "不好意思，刷卡消费最低要满三欧元。"
     },
     {
       "id": 107,
@@ -2322,7 +2428,8 @@ window.PHRASE_PACKS.market = {
           "zh": "使用刷卡机总金额必须超过三欧元。"
         }
       ],
-      "tip": "本店硬规则是消费超过 3 欧才能刷卡，用 acima de três euros 表达最为精准无歧义。"
+      "tip": "本店硬规则是消费超过 3 欧才能刷卡，用 acima de três euros 表达最为精准无歧义。",
+      "nativeZh": "我们只接受满三欧元以上的刷卡支付。"
     },
     {
       "id": 108,
@@ -2343,7 +2450,8 @@ window.PHRASE_PACKS.market = {
           "zh": "小额消费我们只收现金。"
         }
       ],
-      "tip": "说 só em dinheiro 时记得顺手加一句 desculpa 或 se faz favor，语气立刻温和礼貌。"
+      "tip": "说 só em dinheiro 时记得顺手加一句 desculpa 或 se faz favor，语气立刻温和礼貌。",
+      "nativeZh": "三欧元以下只能付现金，实在不好意思。"
     },
     {
       "id": 109,
@@ -2364,7 +2472,8 @@ window.PHRASE_PACKS.market = {
           "zh": "一共四欧五，现金还是刷卡？"
         }
       ],
-      "tip": "只有当总价超过 3 欧元时才问这句；3 欧以下直接报总价并微笑等对方给现金即可。"
+      "tip": "只有当总价超过 3 欧元时才问这句；3 欧以下直接报总价并微笑等对方给现金即可。",
+      "nativeZh": "一共六块二。您付现金还是刷卡？"
     },
     {
       "id": 110,
@@ -2385,7 +2494,8 @@ window.PHRASE_PACKS.market = {
           "zh": "如果要打税号，请在我结账出单前把号码告诉我。"
         }
       ],
-      "tip": "葡萄牙法律要求收银员几乎每单必问是否打税号，务必在按最终出票键之前录入。"
+      "tip": "葡萄牙法律要求收银员几乎每单必问是否打税号，务必在按最终出票键之前录入。",
+      "nativeZh": "好的，我马上给您开带税号的发票。"
     },
     {
       "id": 111,
@@ -2406,7 +2516,8 @@ window.PHRASE_PACKS.market = {
           "zh": "如果不打税号，立刻就能出单。"
         }
       ],
-      "tip": "听到顾客说 Não, obrigado 或 Sem contribuinte，直接按普通出票键即可，无需再追问。"
+      "tip": "听到顾客说 Não, obrigado 或 Sem contribuinte，直接按普通出票键即可，无需再追问。",
+      "nativeZh": "好的，那我就不加税号直接开了。"
     },
     {
       "id": 112,
@@ -2427,7 +2538,8 @@ window.PHRASE_PACKS.market = {
           "zh": "如果您方便，也可以把带税号的卡给我看。"
         }
       ],
-      "tip": "葡语报 9 位税号常按“三位-三位-三位”连读，听不清时别硬猜，请对方慢读或亮手机。"
+      "tip": "葡语报 9 位税号常按“三位-三位-三位”连读，听不清时别硬猜，请对方慢读或亮手机。",
+      "nativeZh": "麻烦您报一下您的税号，好吗？"
     },
     {
       "id": 113,
@@ -2448,7 +2560,8 @@ window.PHRASE_PACKS.market = {
           "zh": "您要袋子，还是自己带了？"
         }
       ],
-      "tip": "欧葡中袋子叫 saco（不要用巴葡的 sacola），主动问这句能避免结完账顾客再补买袋子。"
+      "tip": "欧葡中袋子叫 saco（不要用巴葡的 sacola），主动问这句能避免结完账顾客再补买袋子。",
+      "nativeZh": "要袋子吗？塑料袋一毛钱一个。"
     },
     {
       "id": 114,
@@ -2469,7 +2582,8 @@ window.PHRASE_PACKS.market = {
           "zh": "我把一个塑料袋加进账单里。"
         }
       ],
-      "tip": "葡萄牙法律禁止免费提供轻型塑料袋，提醒收费价位（如 10 或 15 欧分）非常规范。"
+      "tip": "葡萄牙法律禁止免费提供轻型塑料袋，提醒收费价位（如 10 或 15 欧分）非常规范。",
+      "nativeZh": "塑料袋是十欧分一个。"
     },
     {
       "id": 115,
@@ -2490,7 +2604,8 @@ window.PHRASE_PACKS.market = {
           "zh": "您可以在这边屏幕上确认总金额。"
         }
       ],
-      "tip": "遇到复杂数字容易念错时，一边报 valor total 一边指一下收银屏给顾客看最稳妥。"
+      "tip": "遇到复杂数字容易念错时，一边报 valor total 一边指一下收银屏给顾客看最稳妥。",
+      "nativeZh": "总共是十二块三。"
     },
     {
       "id": 116,
@@ -2511,7 +2626,8 @@ window.PHRASE_PACKS.market = {
           "zh": "这是找您的硬币和纸币零钱。"
         }
       ],
-      "tip": "找零时把纸币和硬币分开递到顾客手里，顺口说出这句，避免漏找或被误解。"
+      "tip": "找零时把纸币和硬币分开递到顾客手里，顺口说出这句，避免漏找或被误解。",
+      "nativeZh": "谢谢，这是找您的零钱：一共七块二。"
     },
     {
       "id": 117,
@@ -2532,7 +2648,8 @@ window.PHRASE_PACKS.market = {
           "zh": "如果需要退换货，请留好您的小票。"
         }
       ],
-      "tip": "欧葡小票叫 talão 或 fatura，千万别说成巴葡的 nota fiscal 或 cupom。"
+      "tip": "欧葡小票叫 talão 或 fatura，千万别说成巴葡的 nota fiscal 或 cupom。",
+      "nativeZh": "好的，这是您的小票。谢谢惠顾！"
     },
     {
       "id": 118,
@@ -2553,7 +2670,8 @@ window.PHRASE_PACKS.market = {
           "zh": "屏幕显示金额时，贴卡或者刷手机都可以。"
         }
       ],
-      "tip": "encostar 原意是“靠上去、贴上去”，在葡萄牙收银台听到它就是提示去贴 POS 机。"
+      "tip": "encostar 原意是“靠上去、贴上去”，在葡萄牙收银台听到它就是提示去贴 POS 机。",
+      "nativeZh": "好了，已经准备就绪，您可以把卡贴在上面感应区了。"
     },
     {
       "id": 119,
@@ -2574,7 +2692,8 @@ window.PHRASE_PACKS.market = {
           "zh": "请输入密码然后按绿色键确认。"
         }
       ],
-      "tip": "提醒按绿色确认键可以说 carregue no verde，欧葡按按钮习惯用 carregar 而不是 apertar。"
+      "tip": "提醒按绿色确认键可以说 carregue no verde，欧葡按按钮习惯用 carregar 而不是 apertar。",
+      "nativeZh": "好的，请输入密码，然后按绿色确认键。"
     },
     {
       "id": 120,
@@ -2595,7 +2714,8 @@ window.PHRASE_PACKS.market = {
           "zh": "不好意思卡没刷过，您有别的卡或现金吗？"
         }
       ],
-      "tip": "刷卡失败别慌，先看 POS 机屏幕上是否打印 Recusado（拒付），再平和地请对方重试。"
+      "tip": "刷卡失败别慌，先看 POS 机屏幕上是否打印 Recusado（拒付），再平和地请对方重试。",
+      "nativeZh": "不好意思，刚才没刷过去。我们再试一次好吗？"
     },
     {
       "id": 121,
@@ -2616,7 +2736,8 @@ window.PHRASE_PACKS.market = {
           "zh": "如果有任何需要尽管说，我可以帮忙。"
         }
       ],
-      "tip": "顾客进店东张西望时微笑问一句 Posso ajudar?，对方若说 Estou só a ver 就是随便看看。"
+      "tip": "顾客进店东张西望时微笑问一句 Posso ajudar?，对方若说 Estou só a ver 就是随便看看。",
+      "nativeZh": "您好，早上好！请问需要帮您找点什么吗？"
     },
     {
       "id": 122,
@@ -2637,7 +2758,8 @@ window.PHRASE_PACKS.market = {
           "zh": "很遗憾这款断货了，不过我们有个相似牌子。"
         }
       ],
-      "tip": "如果缺货的商品是阴性名词（如 a massa），记得把词尾改成 está esgotada。"
+      "tip": "如果缺货的商品是阴性名词（如 a massa），记得把词尾改成 está esgotada。",
+      "nativeZh": "实在抱歉，这款今天卖完了。"
     },
     {
       "id": 123,
@@ -2658,7 +2780,8 @@ window.PHRASE_PACKS.market = {
           "zh": "新一批货下周就到，欢迎您到时候再过来看看。"
         }
       ],
-      "tip": "不知道确切星期几到货时，说 chega na próxima semana 既礼貌又给自己留足余地。"
+      "tip": "不知道确切星期几到货时，说 chega na próxima semana 既礼貌又给自己留足余地。",
+      "nativeZh": "我们已经订货了，下周就会到。"
     },
     {
       "id": 124,
@@ -2679,7 +2802,8 @@ window.PHRASE_PACKS.market = {
           "zh": "黑色包装那款很辣，粉色款稍微温和一点。"
         }
       ],
-      "tip": "葡萄牙人大多吃辣耐受度不高，看到他们拿超辣火鸡面或四川辣酱，提前提醒很加分。"
+      "tip": "葡萄牙人大多吃辣耐受度不高，看到他们拿超辣火鸡面或四川辣酱，提前提醒很加分。",
+      "nativeZh": "注意一下，这款真的非常辣。"
     },
     {
       "id": 125,
@@ -2700,7 +2824,8 @@ window.PHRASE_PACKS.market = {
           "zh": "别担心，这款泡菜不太辣。"
         }
       ],
-      "tip": "记好三个辣度梯队：não é picante（不辣）、pouco picante（微辣）、muito picante（很辣）。"
+      "tip": "记好三个辣度梯队：não é picante（不辣）、pouco picante（微辣）、muito picante（很辣）。",
+      "nativeZh": "那我推荐您买这款，微辣而且特别香。"
     },
     {
       "id": 126,
@@ -2721,7 +2846,8 @@ window.PHRASE_PACKS.market = {
           "zh": "您看包装上这个标志，标明了是无麸质的。"
         }
       ],
-      "tip": "涉及过敏原务必慎重，如果不确定是否真含麸质，请顾客亲自核对配料表，切勿盲目保证。"
+      "tip": "涉及过敏原务必慎重，如果不确定是否真含麸质，请顾客亲自核对配料表，切勿盲目保证。",
+      "nativeZh": "就在紧挨着的旁边，我们有卖无麸质版本的。"
     },
     {
       "id": 127,
@@ -2742,7 +2868,8 @@ window.PHRASE_PACKS.market = {
           "zh": "这款菌菇汤底是很棒的素食选项。"
         }
       ],
-      "tip": "注意不少亚洲方便面或调味酱含鱼露或虾粉，遇到纯素食顾客记得帮忙看一眼包装背面。"
+      "tip": "注意不少亚洲方便面或调味酱含鱼露或虾粉，遇到纯素食顾客记得帮忙看一眼包装背面。",
+      "nativeZh": "是的，这几款蔬菜味的非常适合作素食选择。"
     },
     {
       "id": 128,
@@ -2763,7 +2890,8 @@ window.PHRASE_PACKS.market = {
           "zh": "因为是亚洲进口食品，保质期有时按年-月-日排列。"
         }
       ],
-      "tip": "中国食品常印生产日期且按年月日排，葡萄牙习惯日/月/年且印到期日，帮顾客解释很实用。"
+      "tip": "中国食品常印生产日期且按年月日排，葡萄牙习惯日/月/年且印到期日，帮顾客解释很实用。",
+      "nativeZh": "保质期就印在背面这里。"
     },
     {
       "id": 129,
@@ -2784,7 +2912,8 @@ window.PHRASE_PACKS.market = {
           "zh": "这款酱放冷藏保存更能保鲜。"
         }
       ],
-      "tip": "葡语中 no frigorífico 是冷藏，no congelador 是冷冻，交代保存方法时千万别说反。"
+      "tip": "葡语中 no frigorífico 是冷藏，no congelador 是冷冻，交代保存方法时千万别说反。",
+      "nativeZh": "是的，开封后需要放进冰箱冷藏。"
     },
     {
       "id": 130,
@@ -2805,7 +2934,8 @@ window.PHRASE_PACKS.market = {
           "zh": "这些小年糕/米糕都是即食的，不需要加热。"
         }
       ],
-      "tip": "记住 pronto（阳性）、pronta（阴性），遇到即食海带丝、魔芋爽、卤蛋类零食特别常用。"
+      "tip": "记住 pronto（阳性）、pronta（阴性），遇到即食海带丝、魔芋爽、卤蛋类零食特别常用。",
+      "nativeZh": "这个已经是熟食了，撕开包装就能直接吃。"
     },
     {
       "id": 131,
@@ -2826,7 +2956,8 @@ window.PHRASE_PACKS.market = {
           "zh": "这款每公斤三欧五，不过您想拿多少都可以。"
         }
       ],
-      "tip": "报价格时直接替换数字即可，葡语口语常省略 cêntimos，直接说 três euros e cinquenta。"
+      "tip": "报价格时直接替换数字即可，葡语口语常省略 cêntimos，直接说 três euros e cinquenta。",
+      "nativeZh": "这件商品每公斤三块五。"
     },
     {
       "id": 132,
@@ -2847,7 +2978,8 @@ window.PHRASE_PACKS.market = {
           "zh": "这个商品是按件卖的不是按斤称，所以价格固定。"
         }
       ],
-      "tip": "遇到顾客拿着包菜或盒装菇类犹豫要不要称时，直接回这句能省去很多沟通时间。"
+      "tip": "遇到顾客拿着包菜或盒装菇类犹豫要不要称时，直接回这句能省去很多沟通时间。",
+      "nativeZh": "不用担心，这个是按个卖的，不按公斤算。"
     },
     {
       "id": 133,
@@ -2868,7 +3000,8 @@ window.PHRASE_PACKS.market = {
           "zh": "大约半公斤，行不行？要的话我也可以拿掉一个。"
         }
       ],
-      "tip": "欧葡口语中 está bom assim? 常缩读得很快像“什塔邦阿新”，意思是“这样行吗”。"
+      "tip": "欧葡口语中 está bom assim? 常缩读得很快像“什塔邦阿新”，意思是“这样行吗”。",
+      "nativeZh": "大约半公斤，这样够吗还是再给您多加一点？"
     },
     {
       "id": 134,
@@ -2889,7 +3022,8 @@ window.PHRASE_PACKS.market = {
           "zh": "按今天的折扣算，每公斤两欧五。"
         }
       ],
-      "tip": "顾客问 A quanto está...? 就是问“卖多少钱”，用 Fica a... 回答非常地道自然。"
+      "tip": "顾客问 A quanto está...? 就是问“卖多少钱”，用 Fica a... 回答非常地道自然。",
+      "nativeZh": "这个今天特价两块五一公斤。"
     },
     {
       "id": 135,
@@ -2910,7 +3044,8 @@ window.PHRASE_PACKS.market = {
           "zh": "放这儿就行，我帮您称一下看价格。"
         }
       ],
-      "tip": "Deixe-me（让我……）是欧葡非常礼貌的服务用语，遇到拿不准重量的单品随时都能用。"
+      "tip": "Deixe-me（让我……）是欧葡非常礼貌的服务用语，遇到拿不准重量的单品随时都能用。",
+      "nativeZh": "我放秤上帮您称一下，看看具体多少钱。"
     },
     {
       "id": 136,
@@ -2931,7 +3066,8 @@ window.PHRASE_PACKS.market = {
           "zh": "四百克，一共一欧八，您要这一袋吗？"
         }
       ],
-      "tip": "报完克数紧跟 fica por + 金额，顾客既透明又放心，适合所有散装称重商品。"
+      "tip": "报完克数紧跟 fica por + 金额，顾客既透明又放心，适合所有散装称重商品。",
+      "nativeZh": "一共四百克，算下来一块八。"
     },
     {
       "id": 137,
@@ -2952,7 +3088,8 @@ window.PHRASE_PACKS.market = {
           "zh": "您要分开装也可以，或者直接装同一个袋子称？"
         }
       ],
-      "tip": "葡萄牙顾客环保意识强，同价商品主动问一句放同一个袋子，显得细心又专业。"
+      "tip": "葡萄牙顾客环保意识强，同价商品主动问一句放同一个袋子，显得细心又专业。",
+      "nativeZh": "是的，价钱一样。需要我帮您装同一个袋子里一起称吗？"
     },
     {
       "id": 138,
@@ -2973,7 +3110,8 @@ window.PHRASE_PACKS.market = {
           "zh": "您往最里面走，冷冻货都在店尾的冰柜里。"
         }
       ],
-      "tip": "卧式冰柜在葡萄牙常叫 arca（复数 arcas），比单纯说 congelador 更接地气。"
+      "tip": "卧式冰柜在葡萄牙常叫 arca（复数 arcas），比单纯说 congelador 更接地气。",
+      "nativeZh": "冷冻食品在店最里面的冰柜里，一过去右手边就是。"
     },
     {
       "id": 139,
@@ -2994,7 +3132,8 @@ window.PHRASE_PACKS.market = {
           "zh": "椰汁罐装和其他冰镇饮料都在入口冷藏柜。"
         }
       ],
-      "tip": "根据自家店布局微调方位词：à entrada（门口）、à direita（右边）、ao fundo（最里面）。"
+      "tip": "根据自家店布局微调方位词：à entrada（门口）、à direita（右边）、ao fundo（最里面）。",
+      "nativeZh": "有的，冰镇饮料就在门口的冷柜里。"
     },
     {
       "id": 140,
@@ -3015,7 +3154,8 @@ window.PHRASE_PACKS.market = {
           "zh": "我们有好几个牌子，酱油都在第二排中层。"
         }
       ],
-      "tip": "molho de soja 是华人超市最高频词之一，可顺带记住 claro（生抽）和 escuro（老抽）。"
+      "tip": "molho de soja 是华人超市最高频词之一，可顺带记住 claro（生抽）和 escuro（老抽）。",
+      "nativeZh": "酱油在第二条过道，中间那层货架。"
     },
     {
       "id": 141,
@@ -3036,7 +3176,8 @@ window.PHRASE_PACKS.market = {
           "zh": "大米在最里左下层，如果太重我帮您搬。"
         }
       ],
-      "tip": "葡萄牙顾客爱买 arroz para sushi（寿司米）和 arroz jasmim（香米），这两个词常一起被问到。"
+      "tip": "葡萄牙顾客爱买 arroz para sushi（寿司米）和 arroz jasmim（香米），这两个词常一起被问到。",
+      "nativeZh": "有的，大米就在最里面左手边，下面几层货架上。"
     },
     {
       "id": 142,
@@ -3057,7 +3198,8 @@ window.PHRASE_PACKS.market = {
           "zh": "杯面和袋装都有，方便面就在右手边。"
         }
       ],
-      "tip": "logo ali 意思是“就在那儿不远处”，语气轻快亲切，指近处货架时特别好用。"
+      "tip": "logo ali 意思是“就在那儿不远处”，语气轻快亲切，指近处货架时特别好用。",
+      "nativeZh": "方便面就在那边右手边，我们有好多种口味。"
     },
     {
       "id": 143,
@@ -3078,7 +3220,8 @@ window.PHRASE_PACKS.market = {
           "zh": "如果想顺手带点小零食，都在收银台旁边。"
         }
       ],
-      "tip": "mesmo 放在方位前起强调作用，表示“就在紧挨着收银台那里”，很有本土口语感。"
+      "tip": "mesmo 放在方位前起强调作用，表示“就在紧挨着收银台那里”，很有本土口语感。",
+      "nativeZh": "糖果和零食就在收银台旁边，您可以随便看看。"
     },
     {
       "id": 144,
@@ -3099,7 +3242,8 @@ window.PHRASE_PACKS.market = {
           "zh": "如果您喜欢米饼，今天这几款正好特价。"
         }
       ],
-      "tip": "如果顾客差一点满 3 欧想凑单刷卡，顺口推一下收银台旁的特价小零食特别合适。"
+      "tip": "如果顾客差一点满 3 欧想凑单刷卡，顺口推一下收银台旁的特价小零食特别合适。",
+      "nativeZh": "是的，今天这几包都在做促销，非常划算。"
     },
     {
       "id": 145,
@@ -3120,7 +3264,8 @@ window.PHRASE_PACKS.market = {
           "zh": "跟我来吧，我带您去看咖喱酱在哪儿。"
         }
       ],
-      "tip": "看店初期记不住货架位置词汇时，这句堪称万能王牌，直接带人走过去最不容易出错。"
+      "tip": "看店初期记不住货架位置词汇时，这句堪称万能王牌，直接带人走过去最不容易出错。",
+      "nativeZh": "没关系，您跟我来，我带您过去看在哪里。"
     },
     {
       "id": 146,
@@ -3141,7 +3286,8 @@ window.PHRASE_PACKS.market = {
           "zh": "就这些还是再带点什么？那边还有冰饮料。"
         }
       ],
-      "tip": "结账起手第一句，语气温和自然；顾客说 É só isto 就表示全部扫完可以结算了。"
+      "tip": "结账起手第一句，语气温和自然；顾客说 É só isto 就表示全部扫完可以结算了。",
+      "nativeZh": "好的。就拿这些吗，还是再买点别的？"
     },
     {
       "id": 147,
@@ -3162,7 +3308,8 @@ window.PHRASE_PACKS.market = {
           "zh": "结账前问一下：要袋子吗？塑料袋十欧分。"
         }
       ],
-      "tip": "提前报清楚袋子价格（按店里实际单价调整数字），避免顾客看到小票多出钱产生误会。"
+      "tip": "提前报清楚袋子价格（按店里实际单价调整数字），避免顾客看到小票多出钱产生误会。",
+      "nativeZh": "需要袋子吗？塑料袋十欧分一个。"
     },
     {
       "id": 148,
@@ -3183,7 +3330,8 @@ window.PHRASE_PACKS.market = {
           "zh": "打小票之前问一下，需要打税号吗？"
         }
       ],
-      "tip": "忙的时候也可以简短礼貌地问 Com contribuinte?，葡萄牙所有超市收银员都这么说。"
+      "tip": "忙的时候也可以简短礼貌地问 Com contribuinte?，葡萄牙所有超市收银员都这么说。",
+      "nativeZh": "需要开具带税号的发票吗？"
     },
     {
       "id": 149,
@@ -3204,7 +3352,8 @@ window.PHRASE_PACKS.market = {
           "zh": "输入框打开了，麻烦您念一下税号。"
         }
       ],
-      "tip": "ditar 是口述、念给别人记的意思；听葡语数字吃力时，可以顺手递笔纸或看对方卡。"
+      "tip": "ditar 是口述、念给别人记的意思；听葡语数字吃力时，可以顺手递笔纸或看对方卡。",
+      "nativeZh": "好的，请您把税号报给我吧？"
     },
     {
       "id": 150,
@@ -3225,7 +3374,8 @@ window.PHRASE_PACKS.market = {
           "zh": "总共八欧四，您怎么付款？"
         }
       ],
-      "tip": "Ao todo 表示“总共、合计”，开口清晰稳重；记得熟记 0 到 99 的葡语数字读法。"
+      "tip": "Ao todo 表示“总共、合计”，开口清晰稳重；记得熟记 0 到 99 的葡语数字读法。",
+      "nativeZh": "总共八块四，谢谢。"
     },
     {
       "id": 151,
@@ -3246,7 +3396,8 @@ window.PHRASE_PACKS.market = {
           "zh": "全都扫好了，请问现金还是刷卡？"
         }
       ],
-      "tip": "顾客回答 com Multibanco 或 com cartão 都是刷卡，听清后再把金额发到 POS 机上。"
+      "tip": "顾客回答 com Multibanco 或 com cartão 都是刷卡，听清后再把金额发到 POS 机上。",
+      "nativeZh": "好的。请问您付现金还是刷卡？"
     },
     {
       "id": 152,
@@ -3267,7 +3418,8 @@ window.PHRASE_PACKS.market = {
           "zh": "不好意思，超过三欧才能刷卡，您带现金了吗？"
         }
       ],
-      "tip": "这句话是 Hello Supermercado 最高频必背金句，开头带 Desculpe 语气柔和不生硬。"
+      "tip": "这句话是 Hello Supermercado 最高频必背金句，开头带 Desculpe 语气柔和不生硬。",
+      "nativeZh": "不好意思，消费满三欧元以上才能刷卡。"
     },
     {
       "id": 153,
@@ -3288,7 +3440,8 @@ window.PHRASE_PACKS.market = {
           "zh": "不好意思，因为不满三欧，请用现金结账。"
         }
       ],
-      "tip": "用 Como é abaixo de...（因为低于……）解释原因，比干巴巴说不行更容易获得顾客体谅。"
+      "tip": "用 Como é abaixo de...（因为低于……）解释原因，比干巴巴说不行更容易获得顾客体谅。",
+      "nativeZh": "因为不到三欧元，麻烦您付现金，谢谢。"
     },
     {
       "id": 154,
@@ -3309,7 +3462,8 @@ window.PHRASE_PACKS.market = {
           "zh": "想刷卡只差一点就满三欧了，您可以顺手加瓶水或小零食。"
         }
       ],
-      "tip": "碰到确实忘带现金的本地顾客，这句既守住门店规则又给台阶下，成交率极高。"
+      "tip": "碰到确实忘带现金的本地顾客，这句既守住门店规则又给台阶下，成交率极高。",
+      "nativeZh": "如果您想刷卡的话，只差一点就够三欧元了；那边有些小零食可以凑单。"
     },
     {
       "id": 155,
@@ -3330,7 +3484,8 @@ window.PHRASE_PACKS.market = {
           "zh": "不好意思没有 MB Way，只收现金或三欧以上刷卡，实体卡可以吗？"
         }
       ],
-      "tip": "葡萄牙年轻人超爱问 MB Way，提前背熟这句一口气答清，免得来回反复解释。"
+      "tip": "葡萄牙年轻人超爱问 MB Way，提前背熟这句一口气答清，免得来回反复解释。",
+      "nativeZh": "不好意思，我们不支持 MB Way；满三欧元以上可以刷卡或付现金。"
     },
     {
       "id": 156,
@@ -3351,7 +3506,8 @@ window.PHRASE_PACKS.market = {
           "zh": "您正好有零钱吗？哪怕二十欧分也方便找零。"
         }
       ],
-      "tip": "trocado 指散钱、零钱，结尾加上 por acaso（请问正好……）语气特别客气地道。"
+      "tip": "trocado 指散钱、零钱，结尾加上 por acaso（请问正好……）语气特别客气地道。",
+      "nativeZh": "请问您身上有没有零钱？我这边小面额钞票不太够了。"
     },
     {
       "id": 157,
@@ -3372,7 +3528,8 @@ window.PHRASE_PACKS.market = {
           "zh": "找您两欧元，这是零钱和小票。"
         }
       ],
-      "tip": "递小票顺带说句 Obrigado（男）/ Obrigada（女）和 Bom dia / Boa tarde，好评满满。"
+      "tip": "递小票顺带说句 Obrigado（男）/ Obrigada（女）和 Bom dia / Boa tarde，好评满满。",
+      "nativeZh": "这是找您的零钱和小票。非常感谢，祝您今天愉快！"
     },
     {
       "id": 158,
@@ -3393,7 +3550,8 @@ window.PHRASE_PACKS.market = {
           "zh": "麻烦把卡贴在刷卡机屏幕上方感应一下。"
         }
       ],
-      "tip": "在葡萄牙刷卡机通常叫 terminal 或 máquina do Multibanco，说 terminal 简短标准。"
+      "tip": "在葡萄牙刷卡机通常叫 terminal 或 máquina do Multibanco，说 terminal 简短标准。",
+      "nativeZh": "好的，您可以把卡贴在 POS 机上感应一下。"
     },
     {
       "id": 159,
@@ -3414,7 +3572,8 @@ window.PHRASE_PACKS.market = {
           "zh": "刚刚没刷过，麻烦插卡输密码，我重新发一次金额。"
         }
       ],
-      "tip": "欧洲银行卡累计闪付几次后会强制要求插卡输 PIN，学会这句遇到刷不过能从容处理。"
+      "tip": "欧洲银行卡累计闪付几次后会强制要求插卡输 PIN，学会这句遇到刷不过能从容处理。",
+      "nativeZh": "哎呀，卡没刷成功；麻烦您插卡然后输入密码，好吗？"
     },
     {
       "id": 160,
@@ -3435,7 +3594,8 @@ window.PHRASE_PACKS.market = {
           "zh": "已经出单了，支付通过一切搞定，谢谢！"
         }
       ],
-      "tip": "看到 POS 机显示 Aprovado 再确认放行，别在还在连接网络时就误以为已经扣款成功。"
+      "tip": "看到 POS 机显示 Aprovado 再确认放行，别在还在连接网络时就误以为已经扣款成功。",
+      "nativeZh": "好了，付款成功，都妥了。谢谢，欢迎下次再来！"
     },
     {
       "id": 161,
@@ -3456,7 +3616,8 @@ window.PHRASE_PACKS.market = {
           "zh": "早上好！欢迎光临（对女性），请随便逛。"
         }
       ],
-      "tip": "在葡萄牙进小店互道问候是重要礼仪：中午 12 点前说 Bom dia，午饭后到傍晚说 Boa tarde。"
+      "tip": "在葡萄牙进小店互道问候是重要礼仪：中午 12 点前说 Bom dia，午饭后到傍晚说 Boa tarde。",
+      "nativeZh": "早上好！欢迎光临，请随便逛逛。"
     },
     {
       "id": 162,
@@ -3477,7 +3638,8 @@ window.PHRASE_PACKS.market = {
           "zh": "下午好！您有特别想找什么吗？今天刚到了些新品。"
         }
       ],
-      "tip": "欧葡直接用动词第三人称 Procura... 就足够礼貌，不需要加巴葡式的 Você。"
+      "tip": "欧葡直接用动词第三人称 Procura... 就足够礼貌，不需要加巴葡式的 Você。",
+      "nativeZh": "下午好！请问您想找什么特别的吗？我可以告诉您在哪儿。"
     },
     {
       "id": 163,
@@ -3498,7 +3660,8 @@ window.PHRASE_PACKS.market = {
           "zh": "如果不习惯吃辣，这瓶太辣了，旁边那瓶温和些。"
         }
       ],
-      "tip": "suave（柔和、温和）用来形容微辣或不冲口的酱料极其地道，记住它能应对很多口味咨询。"
+      "tip": "suave（柔和、温和）用来形容微辣或不冲口的酱料极其地道，记住它能应对很多口味咨询。",
+      "nativeZh": "这款酱特别辣，不过那边那款温和一些。"
     },
     {
       "id": 164,
@@ -3519,7 +3682,8 @@ window.PHRASE_PACKS.market = {
           "zh": "照烧酱一点都不辣，味道微微偏甜。"
         }
       ],
-      "tip": "não é nada... 是欧葡地道加强否定，意为“一点也不……”，介绍照烧酱、甜辣酱时极常用。"
+      "tip": "não é nada... 是欧葡地道加强否定，意为“一点也不……”，介绍照烧酱、甜辣酱时极常用。",
+      "nativeZh": "这个一点都不辣，带点微微的甜味。"
     },
     {
       "id": 165,
@@ -3540,7 +3704,8 @@ window.PHRASE_PACKS.market = {
           "zh": "除了豆腐之外，这款也是很棒的素食选择。"
         }
       ],
-      "tip": "葡萄牙素食群体不少，熟悉 tofu（豆腐）、legumes（蔬菜）、cogumelos（蘑菇）三个词就够用了。"
+      "tip": "葡萄牙素食群体不少，熟悉 tofu（豆腐）、legumes（蔬菜）、cogumelos（蘑菇）三个词就够用了。",
+      "nativeZh": "是的，这款很适合素食者，里面只用了蔬菜和蘑菇。"
     },
     {
       "id": 166,
@@ -3561,7 +3726,8 @@ window.PHRASE_PACKS.market = {
           "zh": "我看一下背面标签的配料，上面贴了葡语翻译。"
         }
       ],
-      "tip": "欧盟正规进口亚洲食品背面都贴有葡语配料贴纸，过敏原通常会加粗标出，直接查最稳妥。"
+      "tip": "欧盟正规进口亚洲食品背面都贴有葡语配料贴纸，过敏原通常会加粗标出，直接查最稳妥。",
+      "nativeZh": "我帮您看下背面标签上的配料表确认一下。"
     },
     {
       "id": 167,
@@ -3582,7 +3748,8 @@ window.PHRASE_PACKS.market = {
           "zh": "不用提前泡，沸水煮三分钟就好了。"
         }
       ],
-      "tip": "basta + 动词原形表示“只需要……就行”，是教顾客做菜时最简短实用的句型。"
+      "tip": "basta + 动词原形表示“只需要……就行”，是教顾客做菜时最简短实用的句型。",
+      "nativeZh": "做法特别简单：开水下锅煮三分钟就行了。"
     },
     {
       "id": 168,
@@ -3603,7 +3770,8 @@ window.PHRASE_PACKS.market = {
           "zh": "这饺子蒸或者平底锅煎五分钟都非常好吃。"
         }
       ],
-      "tip": "记住三个中餐烹饪高频词：cozer（水煮）、a vapor（蒸）、saltear na frigideira（平底锅煎炒）。"
+      "tip": "记住三个中餐烹饪高频词：cozer（水煮）、a vapor（蒸）、saltear na frigideira（平底锅煎炒）。",
+      "nativeZh": "这种煎饺拿来清蒸，或者平底锅放一丁点橄榄油煎一下都特别香。"
     },
     {
       "id": 169,
@@ -3624,7 +3792,8 @@ window.PHRASE_PACKS.market = {
           "zh": "蚝油没开封放柜子就行，开封后最好放冰箱冷藏。"
         }
       ],
-      "tip": "convém 表示“最好、适宜”，语气像朋友提醒一样自然，比强制命令听着舒服得多。"
+      "tip": "convém 表示“最好、适宜”，语气像朋友提醒一样自然，比强制命令听着舒服得多。",
+      "nativeZh": "开封之后最好放进冰箱里，这样能保存更久。"
     },
     {
       "id": 170,
@@ -3645,7 +3814,8 @@ window.PHRASE_PACKS.market = {
           "zh": "我去库房看过了，抱歉这款今天确实断货了。"
         }
       ],
-      "tip": "Peço desculpa 比单说 Desculpe 更正式恳切，在向顾客致歉缺货或等待时非常好用。"
+      "tip": "Peço desculpa 比单说 Desculpe 更正式恳切，在向顾客致歉缺货或等待时非常好用。",
+      "nativeZh": "实在抱歉，这件商品今天已经卖完了，暂时没货了。"
     },
     {
       "id": 171,
@@ -3666,7 +3836,8 @@ window.PHRASE_PACKS.market = {
           "zh": "如果您方便的话，补货下周二到，欢迎再来看看。"
         }
       ],
-      "tip": "前面加上 Em princípio（原则上、不出意外的话），万一物流晚一天也不会失信于顾客。"
+      "tip": "前面加上 Em princípio（原则上、不出意外的话），万一物流晚一天也不会失信于顾客。",
+      "nativeZh": "正常情况下，下周二就会补货到店。"
     },
     {
       "id": 172,
@@ -3687,7 +3858,8 @@ window.PHRASE_PACKS.market = {
           "zh": "这码扫不出来，我手动输价格免得让您久等。"
         }
       ],
-      "tip": "冰柜拿出的商品常因水汽结霜扫不出码，学会这句一边擦水或手输一边化解尴尬。"
+      "tip": "冰柜拿出的商品常因水汽结霜扫不出码，学会这句一边擦水或手输一边化解尴尬。",
+      "nativeZh": "哎，这个条形码扫不出来；我手动输入价格，稍等一下。"
     },
     {
       "id": 173,
@@ -3708,7 +3880,8 @@ window.PHRASE_PACKS.market = {
           "zh": "退换货请带好小票，另外冷藏冷冻食品不能退换。"
         }
       ],
-      "tip": "临时帮看店遇到复杂退货争议拿不准时，先确认小票并礼貌联系老板娘拍板。"
+      "tip": "临时帮看店遇到复杂退货争议拿不准时，先确认小票并礼貌联系老板娘拍板。",
+      "nativeZh": "如果需要退换货，麻烦您带好小票，并且保证商品未拆封。"
     },
     {
       "id": 174,
@@ -3729,7 +3902,8 @@ window.PHRASE_PACKS.market = {
           "zh": "不好意思请稍微慢一点说，我的葡语还在练习。"
         }
       ],
-      "tip": "欧葡吞音连读极快，听不懂别硬撑着点头，直接笑着说这句，当地人都会很耐心地放慢。"
+      "tip": "欧葡吞音连读极快，听不懂别硬撑着点头，直接笑着说这句，当地人都会很耐心地放慢。",
+      "nativeZh": "不好意思，您能说慢一点吗？"
     },
     {
       "id": 175,
@@ -3750,7 +3924,8 @@ window.PHRASE_PACKS.market = {
           "zh": "外面有点吵，抱歉没听清楚，能重复一下吗？"
         }
       ],
-      "tip": "欧葡表示“听懂/明白”首选 perceber，比 entender 更贴合葡萄牙本土日常习惯。"
+      "tip": "欧葡表示“听懂/明白”首选 perceber，比 entender 更贴合葡萄牙本土日常习惯。",
+      "nativeZh": "不好意思，我没太听明白。您能再说一遍吗？"
     },
     {
       "id": 176,
@@ -3771,7 +3946,8 @@ window.PHRASE_PACKS.market = {
           "zh": "我就这两周来搭把手看店，东西放哪儿都还在记呢。"
         }
       ],
-      "tip": "在 Setúbal 社区小店熟客很多，大方说出这句话通常立刻换来当地人的微笑和体谅。"
+      "tip": "在 Setúbal 社区小店熟客很多，大方说出这句话通常立刻换来当地人的微笑和体谅。",
+      "nativeZh": "她这几天休息去了。我只是这两周过来店里帮忙的，很多还在学。"
     },
     {
       "id": 177,
@@ -3792,7 +3968,8 @@ window.PHRASE_PACKS.market = {
           "zh": "不好意思我葡语还在入门，不过我尽力帮您。"
         }
       ],
-      "tip": "真诚比流利更重要，遇到复杂食谱或药理问题，大方亮出翻译软件沟通反而最准确。"
+      "tip": "真诚比流利更重要，遇到复杂食谱或药理问题，大方亮出翻译软件沟通反而最准确。",
+      "nativeZh": "抱歉，我葡语还不太流利，不过这款口味淡一点，那款味重一点。"
     },
     {
       "id": 178,
@@ -3813,7 +3990,8 @@ window.PHRASE_PACKS.market = {
           "zh": "方便用手机给我看张照片吗？那样找起来快得多。"
         }
       ],
-      "tip": "看店第一神器就是看图找货！切记欧葡手机叫 telemóvel，绝不要说成巴葡的 celular。"
+      "tip": "看店第一神器就是看图找货！切记欧葡手机叫 telemóvel，绝不要说成巴葡的 celular。",
+      "nativeZh": "麻烦您用手机给我看下照片可以吗？这样我一眼就能看出有没有货。"
     },
     {
       "id": 179,
@@ -3834,7 +4012,8 @@ window.PHRASE_PACKS.market = {
           "zh": "您指给我看要哪款，我马上帮您拿下来。"
         }
       ],
-      "tip": "apontar 意思是“用手指出来”，配合指认动作能瞬间解决绝大部分跨语言表达障碍。"
+      "tip": "apontar 意思是“用手指出来”，配合指认动作能瞬间解决绝大部分跨语言表达障碍。",
+      "nativeZh": "您能指给我看下您想找哪个商品吗？是这个吗？"
     },
     {
       "id": 180,
@@ -3855,7 +4034,8 @@ window.PHRASE_PACKS.market = {
           "zh": "我怕报错价，稍等一下，我马上帮您确认。"
         }
       ],
-      "tip": "欧葡常用 vou já + 动词原形表示“我马上就去……”，礼貌干脆，能稳住排队或询价顾客。"
+      "tip": "欧葡常用 vou já + 动词原形表示“我马上就去……”，礼貌干脆，能稳住排队或询价顾客。",
+      "nativeZh": "稍等一下，我马上在系统里帮您查一下价格。"
     }
   ]
 };

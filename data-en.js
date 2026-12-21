@@ -87,7 +87,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "PHaVE 高频榜首级短语动词！What's going on? 既可问“发生什么事了”，也可作熟人打招呼“最近咋样”，常缩读成 what's goin' on。",
       "tier": "core",
-      "rank": 1
+      "rank": 1,
+      "nativeZh": "不好意思打断一下——请继续！"
     },
     {
       "id": 434,
@@ -108,7 +109,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "美剧出现率最高的情绪感叹短语之一，全靠语调定意思：上扬表催促鼓励，拉长拖音表不敢相信或无语吐槽，口语常缩读为 c'mon。",
       "tier": "core",
-      "rank": 2
+      "rank": 2,
+      "nativeZh": "得了吧，你不会真这么早就走吧？"
     },
     {
       "id": 336,
@@ -129,7 +131,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "强调“通过询问、调查或意外得知原本不知道的信息”，比单纯的 know 更有动态获取感，口语常连读成 fine-dout。",
       "tier": "core",
-      "rank": 3
+      "rank": 3,
+      "nativeZh": "我给他们打个电话，问问到底怎么回事。"
     },
     {
       "id": 444,
@@ -150,7 +153,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "说“停电了”不用 electricity stopped，欧美人都直接说 The power went out。",
       "tier": "core",
-      "rank": 4
+      "rank": 4,
+      "nativeZh": "昨晚我们整个小区都停电了。"
     },
     {
       "id": 286,
@@ -171,7 +175,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "美音里 t 在元音间常闪音化，连读听起来像 ge-dup，听起床作息时极高频。",
       "tier": "core",
-      "rank": 5
+      "rank": 5,
+      "nativeZh": "周日我一直睡到中午才起。"
     },
     {
       "id": 285,
@@ -192,7 +197,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "连读作 wake-up，常听成 /weɪkʌp/；只指睁眼清醒，起身下床用 get up。",
       "tier": "core",
-      "rank": 6
+      "rank": 6,
+      "nativeZh": "我平时大概七点左右醒。"
     },
     {
       "id": 355,
@@ -213,7 +219,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美口语里最常用的“允许/请便”表达，比 Please do it 自然得多；Go ahead and + 动词 极其高频。",
       "tier": "core",
-      "rank": 7
+      "rank": 7,
+      "nativeZh": "介意我开一下窗吗？——完全不介意，开吧。"
     },
     {
       "id": 57,
@@ -234,7 +241,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "日常生活最高频万能短语之一，先牢记“接人、顺手买、接电话”这 3 个意思。",
       "tier": "core",
-      "rank": 8
+      "rank": 8,
+      "nativeZh": "我回家的路上顺便买点牛奶。"
     },
     {
       "id": 387,
@@ -255,7 +263,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "核心意象是“从隐蔽处显露出来”，涵盖新片/新品发布、拍照成像效果、真相曝光以及出柜等多个日常高频义项。",
       "tier": "core",
-      "rank": 9
+      "rank": 9,
+      "nativeZh": "她的新专辑这周五发行。"
     },
     {
       "id": 448,
@@ -276,7 +285,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "强调“寻找的过程”，而 find 强调“找到的结果”。进欧美商店时店员最常问 What are you looking for today?。",
       "tier": "core",
-      "rank": 10
+      "rank": 10,
+      "nativeZh": "你看见我钥匙了吗？我找遍了都没找到。"
     },
     {
       "id": 14,
@@ -297,7 +307,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "回复邀约时说 I can make it / I cannot make it，是最地道的母语表达。",
       "tier": "core",
-      "rank": 11
+      "rank": 11,
+      "nativeZh": "抱歉，我今晚去不了了。"
     },
     {
       "id": 15,
@@ -318,7 +329,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美日常使用率前十的短语，表赞同用 That makes sense，确认对方听懂用 Does that make sense?",
       "tier": "core",
-      "rank": 12
+      "rank": 12,
+      "nativeZh": "嗯，这完全说得通。"
     },
     {
       "id": 30,
@@ -339,7 +351,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "超级高频！无论是解难题、找原因还是搞懂操作，都可以用 figure out。",
       "tier": "core",
-      "rank": 13
+      "rank": 13,
+      "nativeZh": "我搞不明白这个 App 怎么用。"
     },
     {
       "id": 31,
@@ -360,7 +373,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "两个最常见意思：事态顺利发展（Everything will work out）和去健身。",
       "tier": "core",
-      "rank": 14
+      "rank": 14,
+      "nativeZh": "希望最后一切都能顺利解决。"
     },
     {
       "id": 29,
@@ -381,7 +395,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "强调“动脑筋琢磨出某个具体点子或方案”，比 think of 更有画面感。",
       "tier": "core",
-      "rank": 15
+      "rank": 15,
+      "nativeZh": "我们得想个更好的方案。"
     },
     {
       "id": 32,
@@ -402,7 +417,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "带有“应对棘手或烦人事务”的语感，日常抱怨很常用。",
       "tier": "core",
-      "rank": 16
+      "rank": 16,
+      "nativeZh": "我今天要处理的事情太多了。"
     },
     {
       "id": 36,
@@ -423,7 +439,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "猜谜猜不出来时，母语者最常脱口而出 I give up!",
       "tier": "core",
-      "rank": 17
+      "rank": 17,
+      "nativeZh": "我最近在努力戒掉碳酸饮料。"
     },
     {
       "id": 38,
@@ -444,7 +461,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "安装设备、约会议、搭帐篷、创业开店全都能用 set up，万能高频词。",
       "tier": "core",
-      "rank": 18
+      "rank": 18,
+      "nativeZh": "我明天给大家约个会。"
     },
     {
       "id": 41,
@@ -465,7 +483,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "表“经历低谷期”几乎固定用 go through a rough/tough time。",
       "tier": "core",
-      "rank": 19
+      "rank": 19,
+      "nativeZh": "他最近正经历一段非常艰难的时期。"
     },
     {
       "id": 19,
@@ -486,7 +505,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "表示出乎预料或兜兜转转后的最终结果，后面常接动词 -ing 或地点。",
       "tier": "core",
-      "rank": 20
+      "rank": 20,
+      "nativeZh": "我们最后还是决定待在家里。"
     },
     {
       "id": 20,
@@ -507,7 +527,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "口语里常直接省去 It，以 Turns out... 开头讲一个反转或新发现。",
       "tier": "core",
-      "rank": 21
+      "rank": 21,
+      "nativeZh": "结果发现他就住在我隔壁。"
     },
     {
       "id": 77,
@@ -528,7 +549,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "打电话或对话中让对方等一下，用 Hold on / Hang on 最地道。",
       "tier": "core",
-      "rank": 22
+      "rank": 22,
+      "nativeZh": "等一下，我查一下。"
     },
     {
       "id": 65,
@@ -549,7 +571,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "wear 表示“穿着”的状态，put on 强调“穿上去”的动作。",
       "tier": "core",
-      "rank": 23
+      "rank": 23,
+      "nativeZh": "穿上外套吧，外面冷死了。"
     },
     {
       "id": 66,
@@ -570,7 +593,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "take [时间] off 是职场请假最自然的说法，如 take a day off / take next week off。",
       "tier": "core",
-      "rank": 24
+      "rank": 24,
+      "nativeZh": "麻烦在门口脱一下鞋好吗？"
     },
     {
       "id": 63,
@@ -591,7 +615,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "给别人安利好东西、让对方看一眼手机屏幕时，最地道的就是 Check this out!",
       "tier": "core",
-      "rank": 25
+      "rank": 25,
+      "nativeZh": "你真应该去试试那家新开的咖啡店。"
     },
     {
       "id": 304,
@@ -612,7 +637,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "别直译 open the light，电器灯光用 turn on，连读 tur-non。",
       "tier": "core",
-      "rank": 26
+      "rank": 26,
+      "nativeZh": "能开一下空调吗？屋里好闷。"
     },
     {
       "id": 305,
@@ -633,7 +659,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "关灯、关火、关通知全用 turn off，切忌用 close；连读作 tur-noff。",
       "tier": "core",
-      "rank": 27
+      "rank": 27,
+      "nativeZh": "出门前别忘了关煤气灶。"
     },
     {
       "id": 34,
@@ -654,7 +681,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "除了“照顾人/宠物”，在欧美口语里说“这事包我身上/我来办妥”也极常用。",
       "tier": "core",
-      "rank": 28
+      "rank": 28,
+      "nativeZh": "别担心，订酒店的事交给我来办。"
     },
     {
       "id": 24,
@@ -675,7 +703,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "母语者超级爱用的语气柔化词，口语常连读为 kinda / sorta。",
       "tier": "core",
-      "rank": 29
+      "rank": 29,
+      "nativeZh": "我今天有点累。"
     },
     {
       "id": 16,
@@ -696,7 +725,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "可以放在句首，也可以放句尾缓冲语气，发短信时常缩写为 tbh。",
       "tier": "core",
-      "rank": 30
+      "rank": 30,
+      "nativeZh": "老实说，我对这部电影不太感冒。"
     },
     {
       "id": 27,
@@ -717,7 +747,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "切入一个新话题或突然想起某事时最常用的过渡词，发消息常简写 btw。",
       "tier": "core",
-      "rank": 31
+      "rank": 31,
+      "nativeZh": "对了，你收到我发的短信了吗？"
     },
     {
       "id": 17,
@@ -738,7 +769,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "单用就是完整回答 It depends.；后面要接具体条件就加上 on。",
       "tier": "core",
-      "rank": 32
+      "rank": 32,
+      "nativeZh": "嗯，这得看天气情况。"
     },
     {
       "id": 117,
@@ -759,7 +791,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "既可安慰对方“没关系”，也可自己改口说“算了不用了”；口语常省略结尾 d 音。",
       "tier": "core",
-      "rank": 33
+      "rank": 33,
+      "nativeZh": "等等，我在口袋里找到钥匙了——没事了！"
     },
     {
       "id": 118,
@@ -780,7 +813,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "万能随和回应，既能接 sorry 又能接 thanks，比 You're welcome 更显轻松亲切。",
       "tier": "core",
-      "rank": 34
+      "rank": 34,
+      "nativeZh": "不好意思我迟到了五分钟！——没事，我也刚到。"
     },
     {
       "id": 139,
@@ -801,7 +835,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "日常口语出镜率极高，可表“一定去/当然”，搭配 know/say for sure 则表“确切知道”。",
       "tier": "core",
-      "rank": 35
+      "rank": 35,
+      "nativeZh": "你去野餐吗？——去啊，必须去！"
     },
     {
       "id": 142,
@@ -822,7 +857,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比生硬说 No 柔和很多，用于委婉否定或降低反对语气，听力中 not 的 t 常吞音。",
       "tier": "core",
-      "rank": 36
+      "rank": 36,
+      "nativeZh": "派对玩得开心吗？——说实话，一般般吧。"
     },
     {
       "id": 273,
@@ -843,7 +879,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "语调上扬表“卧槽真的假的”，语气斩钉截铁则表“门儿都没有”，美剧出现率极高。",
       "tier": "core",
-      "rank": 37
+      "rank": 37,
+      "nativeZh": "不会吧！你居然在机场碰到他了？"
     },
     {
       "id": 81,
@@ -864,7 +901,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "口语常连读成 how-zit-goin'，作打招呼时回一句 Pretty good 即可。",
       "tier": "core",
-      "rank": 38
+      "rank": 38,
+      "nativeZh": "嗨，迈克，最近怎么样？"
     },
     {
       "id": 89,
@@ -885,7 +923,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "默认指来说话人家里或所在处，不必再加 to my house；come over 连读成 co-mover。",
       "tier": "core",
-      "rank": 39
+      "rank": 39,
+      "nativeZh": "今晚干脆来我家吃晚饭吧？"
     },
     {
       "id": 94,
@@ -906,7 +945,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "表示吵架后和好时常与 with 某人连用；make up 连读成 may-kup，注意结合语境区分化妆。",
       "tier": "core",
-      "rank": 40
+      "rank": 40,
+      "nativeZh": "他们昨晚大吵了一架，不过现在已经和好了。"
     },
     {
       "id": 98,
@@ -927,7 +967,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "安慰失恋或受挫朋友时的核心短语，后接 from 表示走出某段经历；连读成 moo-von。",
       "tier": "core",
-      "rank": 41
+      "rank": 41,
+      "nativeZh": "现在确实很痛，但你会慢慢走出来、继续向前看的。"
     },
     {
       "id": 124,
@@ -948,7 +989,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "聊天破冰问成长背景必用 Where did you grow up，作祈使句时则是吐槽对方太幼稚。",
       "tier": "core",
-      "rank": 42
+      "rank": 42,
+      "nativeZh": "我在波士顿郊外的一个小镇长大。"
     },
     {
       "id": 223,
@@ -969,7 +1011,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "look it up 连读成 loo-ki-tup；别和 things are looking up（好转）混淆。",
       "tier": "core",
-      "rank": 43
+      "rank": 43,
+      "nativeZh": "等一下，我在手机上查一下他们的营业时间。"
     },
     {
       "id": 222,
@@ -990,7 +1033,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "look into 连读成 loo-kin-to，职场回复客户或同事提问的万能礼貌金句。",
       "tier": "core",
-      "rank": 44
+      "rank": 44,
+      "nativeZh": "我马上帮你查一下包裹为什么延迟。"
     },
     {
       "id": 298,
@@ -1011,7 +1055,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 discard 口语化得多，也可说 throw out；连读自然滑出 /w/ 音。",
       "tier": "core",
-      "rank": 45
+      "rank": 45,
+      "nativeZh": "那盒过期牛奶你该扔掉了。"
     },
     {
       "id": 299,
@@ -1032,7 +1077,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "倒垃圾就说 take out the trash；连读作 ta-kout，生活剧极高频。",
       "tier": "core",
-      "rank": 46
+      "rank": 46,
+      "nativeZh": "天黑前能把垃圾倒一下吗？"
     },
     {
       "id": 318,
@@ -1053,7 +1099,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "能站立走动的大车用 get on，小轿车用 get in；美音常连读作 ge-don。",
       "tier": "core",
-      "rank": 47
+      "rank": 47,
+      "nativeZh": "这次一定要确认我们坐对车。"
     },
     {
       "id": 319,
@@ -1074,7 +1121,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "地铁借过常说 Are you getting off?；小轿车下车要用 get out。",
       "tier": "core",
-      "rank": 48
+      "rank": 48,
+      "nativeZh": "我下一站就下车。"
     },
     {
       "id": 464,
@@ -1095,7 +1143,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "电话沟通基础高频词，注意代词放中间说 call me back / call you back。",
       "tier": "core",
-      "rank": 49
+      "rank": 49,
+      "nativeZh": "我现在正在开车，十分钟后给你回电话行吗？"
     },
     {
       "id": 282,
@@ -1116,7 +1165,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "used to 读 /juːstə/（清音 s），接名词或 -ing；别和“过去常常”混了。",
       "tier": "core",
-      "rank": 50
+      "rank": 50,
+      "nativeZh": "我花了好一阵子才习惯六点起床。"
     },
     {
       "id": 449,
@@ -1137,7 +1187,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "与 take care of 几乎同义，但在英澳及日常口语中极其常见，常用于托人照看小孩、宠物、老人或物品。",
       "tier": "core",
-      "rank": 51
+      "rank": 51,
+      "nativeZh": "我出差这几天，能麻烦你帮我照看下狗吗？"
     },
     {
       "id": 491,
@@ -1158,7 +1209,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "两大核心用法：一是“占据时间/空间”，二是“开始学一项新爱好/运动”；另有 take someone up on an offer 表示“欣然接受提议”。",
       "tier": "core",
-      "rank": 52
+      "rank": 52,
+      "nativeZh": "真不好意思，今天占用了你这么多时间。"
     },
     {
       "id": 496,
@@ -1179,7 +1231,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "宾语是代词时必须放在中间（write it down，不能说 write down it）；口语里比 note down 或 record 更自然高频。",
       "tier": "core",
-      "rank": 53
+      "rank": 53,
+      "nativeZh": "等一下，我拿支笔把那个记下来。"
     },
     {
       "id": 499,
@@ -1200,7 +1253,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "除字面“转身/调头”外，职场和日常极常用 turn something around 表示“扭转颓势”或“在短时间内完成交付”。",
       "tier": "core",
-      "rank": 54
+      "rank": 54,
+      "nativeZh": "掉头吧，我觉得我们刚才开过入口了。"
     },
     {
       "id": 500,
@@ -1221,7 +1275,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "多义超级核心词：can't put it down（爱不释手）、put someone down（贬低打击某人）、put someone down for（帮某人登记报名）。",
       "tier": "core",
-      "rank": 55
+      "rank": 55,
+      "nativeZh": "那本书我一拿起来就放不下，一晚上就看完了。"
     },
     {
       "id": 497,
@@ -1242,7 +1297,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "bring back memories 是表达“勾起回忆”的固定黄金搭配；也常指商家“重新上架某款经典产品”（bring back a menu item）。",
       "tier": "core",
-      "rank": 56
+      "rank": 56,
+      "nativeZh": "听到那首歌真的勾起了好多回忆。"
     },
     {
       "id": 498,
@@ -1263,7 +1319,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "Looking back, ... 是口语复盘往事的极佳开场白；never look back 固定表示“勇往直前、绝不后悔”。",
       "tier": "core",
-      "rank": 57
+      "rank": 57,
+      "nativeZh": "回头看，搬到新城市是我做过最正确的决定。"
     },
     {
       "id": 493,
@@ -1284,7 +1341,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "被动语态 get held up 是解释迟到的万能句；口语喊 Hold up! 相当于“等一下/慢着”；问人近况还好吗常用 How are you holding up?。",
       "tier": "core",
-      "rank": 58
+      "rank": 58,
+      "nativeZh": "抱歉来晚了，路上堵车堵住了。"
     },
     {
       "id": 487,
@@ -1305,7 +1363,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "安慰丢东西的朋友必说 It'll turn up!，turn-up 连读顺畅，像 ter-nup。",
       "tier": "core",
-      "rank": 59
+      "rank": 59,
+      "nativeZh": "别慌，你的眼镜肯定就在家里哪个角落，总会找到的。"
     },
     {
       "id": 495,
@@ -1326,7 +1385,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "既可带贬义指“显摆/爱出风头”，也可带中性或轻松语气指“展示得意之作”；连字符形式 show-off 作名词指“爱炫耀的人”。",
       "tier": "core",
-      "rank": 60
+      "rank": 60,
+      "nativeZh": "别显摆了，我们都知道你买新车了。"
     },
     {
       "id": 71,
@@ -1347,7 +1407,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "会议或闲聊中“挑起/提到某话题”，用 bring up 比 mention 更自然。",
       "tier": "core",
-      "rank": 61
+      "rank": 61,
+      "nativeZh": "我想在会上提一下预算的事。"
     },
     {
       "id": 18,
@@ -1368,7 +1429,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "指出细节或善意提醒时非常自然，比 say 更精准。",
       "tier": "core",
-      "rank": 62
+      "rank": 62,
+      "nativeZh": "她指出了我报告里的一个错误。"
     },
     {
       "id": 59,
@@ -1389,7 +1451,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "家里缺柴米油盐、手机没电、没时间、没耐心，统统用 run out of。",
       "tier": "core",
-      "rank": 63
+      "rank": 63,
+      "nativeZh": "我们的咖啡喝完了。"
     },
     {
       "id": 33,
@@ -1410,7 +1473,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "后面接动词时要用 -ing 形式（put off doing sth）。",
       "tier": "core",
-      "rank": 64
+      "rank": 64,
+      "nativeZh": "我老是拖着不去看牙医。"
     },
     {
       "id": 40,
@@ -1431,7 +1495,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "不仅能扔旧物，还能摆脱坏习惯、感冒或烦人的念头。",
       "tier": "core",
-      "rank": 65
+      "rank": 65,
+      "nativeZh": "我得把这些旧衣服全都处理掉。"
     },
     {
       "id": 46,
@@ -1452,7 +1517,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "对正在气头上的人直接说 Calm down! 有时反而会火上浇油，可换成 Take a breath。",
       "tier": "core",
-      "rank": 66
+      "rank": 66,
+      "nativeZh": "喂，深呼吸，冷静一下。"
     },
     {
       "id": 56,
@@ -1473,7 +1539,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美男生/朋友道别时非常爱随口说一句 Take it easy!，意思等同于“保重/回头见”。",
       "tier": "core",
-      "rank": 67
+      "rank": 67,
+      "nativeZh": "这周末放轻松，好好休息一下。"
     },
     {
       "id": 4,
@@ -1494,7 +1561,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "口语里说“人来了没、到场了没”几乎都用 show up，比 appear 地道得多。",
       "tier": "core",
-      "rank": 68
+      "rank": 68,
+      "nativeZh": "他昨晚没来参加派对。"
     },
     {
       "id": 3,
@@ -1515,7 +1583,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "成年人约朋友玩不要用 play（那是小朋友过家家），用 hang out 最自然。",
       "tier": "core",
-      "rank": 69
+      "rank": 69,
+      "nativeZh": "这周六想一起出去逛逛吗？"
     },
     {
       "id": 5,
@@ -1536,7 +1605,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "表示“不期而遇”，不需要再多余加上 by accident。",
       "tier": "core",
-      "rank": 70
+      "rank": 70,
+      "nativeZh": "我在商场偶遇了一个老同学。"
     },
     {
       "id": 1,
@@ -1557,7 +1627,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "to 是介词，后面接名词或动词 -ing 形式，不要接动词原形。",
       "tier": "core",
-      "rank": 71
+      "rank": 71,
+      "nativeZh": "我真的好期待这周末见到你。"
     },
     {
       "id": 2,
@@ -1578,7 +1649,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "和某人叙旧用 catch up with sb；补进度/补觉用 catch up on sth。",
       "tier": "core",
-      "rank": 72
+      "rank": 72,
+      "nativeZh": "我们找时间尽快聚聚吧。"
     },
     {
       "id": 6,
@@ -1599,7 +1671,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "表示两人合得来可直接说 They get along well，英式英语也常用 get on with。",
       "tier": "core",
-      "rank": 73
+      "rank": 73,
+      "nativeZh": "我和室友们相处得特别好。"
     },
     {
       "id": 8,
@@ -1620,7 +1693,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "refuse 听起来偏生硬，日常拒绝邀请或提议用 turn down 更自然礼貌。",
       "tier": "core",
-      "rank": 74
+      "rank": 74,
+      "nativeZh": "我只好拒绝了他的工作邀请。"
     },
     {
       "id": 13,
@@ -1641,7 +1715,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "也可以说 stay in touch，意思完全相同，告别时极常用。",
       "tier": "core",
-      "rank": 75
+      "rank": 75,
+      "nativeZh": "一定要保持联系啊！"
     },
     {
       "id": 54,
@@ -1662,7 +1737,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "聊天问兴趣爱好时，比 be interested in 自然一百倍！",
       "tier": "core",
-      "rank": 76
+      "rank": 76,
+      "nativeZh": "我最近特别迷爵士乐。"
     },
     {
       "id": 55,
@@ -1683,7 +1759,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "后面可接名词、动词 -ing 或 it when... 从句，表达强烈反感。",
       "tier": "core",
-      "rank": 77
+      "rank": 77,
+      "nativeZh": "我最受不了别人吃东西吧唧嘴。"
     },
     {
       "id": 181,
@@ -1704,7 +1781,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "引出核心难点或转折原因的超高频口语垫话，后面停顿半拍再说实情，节奏非常地道。",
       "tier": "core",
-      "rank": 78
+      "rank": 78,
+      "nativeZh": "我是挺想去的，但问题是，我已经先答应我姐了。"
     },
     {
       "id": 179,
@@ -1725,7 +1803,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美聊天最高频的拉近距离口头禅，快读时整串缩成 y'know-wha-dai-mean，听力必熟。",
       "tier": "core",
-      "rank": 79
+      "rank": 79,
+      "nativeZh": "这地方是温馨，不是拥挤——你懂我意思吧？"
     },
     {
       "id": 178,
@@ -1746,7 +1825,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "解释或澄清自己刚说的话时极顺口，what I 连读闪音成 wha-dai，mean is 连读成 mee-niz。",
       "tier": "core",
-      "rank": 80
+      "rank": 80,
+      "nativeZh": "我的意思是，今天别急着签任何东西。"
     },
     {
       "id": 171,
@@ -1767,7 +1847,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "约有八九成把握时最爱用的表达，pretty 在这里表示“相当”，美音常闪音读作 pri-dy。",
       "tier": "core",
-      "rank": 81
+      "rank": 81,
+      "nativeZh": "我敢肯定我把墨镜落在你车上了。"
     },
     {
       "id": 173,
@@ -1788,7 +1869,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "既可带点乐观开放地表示“说不准哦”，也可摊手无奈吐槽“鬼知道”，全看语调起伏。",
       "tier": "core",
-      "rank": 82
+      "rank": 82,
+      "nativeZh": "说不定哪天我们还会搬到国外去呢，谁知道呢？"
     },
     {
       "id": 132,
@@ -1809,7 +1891,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "表示接受对方的理由或立场，不一定完全赞同但觉得合情合理；连读成 fai-re-nough。",
       "tier": "core",
-      "rank": 83
+      "rank": 83,
+      "nativeZh": "不想下雨天开车？完全理解。"
     },
     {
       "id": 133,
@@ -1830,7 +1913,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "讨论中肯定对方切中要害的观点时超好用，口语里 good 的 d 常不爆破直接接 point。",
       "tier": "core",
-      "rank": 84
+      "rank": 84,
+      "nativeZh": "说得对，我之前没考虑到停车费。"
     },
     {
       "id": 147,
@@ -1851,7 +1935,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "在两个选项之间做总结时极顺口，either 读 /ˈiːðər/ 或 /ˈaɪðər/ 在欧美都很自然。",
       "tier": "core",
-      "rank": 85
+      "rank": 85,
+      "nativeZh": "我们可以自己做饭或者点外卖，哪个我都行。"
     },
     {
       "id": 148,
@@ -1872,7 +1957,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "不仅表时间同步，在表达观点时常引出看似矛盾但并存的另一面，口语高频过渡词。",
       "tier": "core",
-      "rank": 86
+      "rank": 86,
+      "nativeZh": "我想省钱，但同时我也确实需要一台靠谱的笔记本电脑。"
     },
     {
       "id": 162,
@@ -1893,7 +1979,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "与 for example 完全同义，交替使用可避免重复单调；常放在句中或句尾作补充举例。",
       "tier": "core",
-      "rank": 87
+      "rank": 87,
+      "nativeZh": "有些习惯其实很容易改——比如多喝水。"
     },
     {
       "id": 180,
@@ -1914,7 +2001,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "委婉找理由、婉拒邀请或轻声解释难处时的绝佳缓冲句型，just 的 t 常省略不发。",
       "tier": "core",
-      "rank": 88
+      "rank": 88,
+      "nativeZh": "我很想帮忙，只是我这周实在排得满满的了。"
     },
     {
       "id": 240,
@@ -1935,7 +2023,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "美音 can't 尾音 t 常喉塞化不爆破，接 to do 或 for sth，日常聊天表达期待第一名。",
       "tier": "core",
-      "rank": 89
+      "rank": 89,
+      "nativeZh": "我简直等不及下周去度假了！"
     },
     {
       "id": 278,
@@ -1956,7 +2045,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "let it 连读成 le-dit，既有“放下心结”的大格局，也能在日常劝人“别计较小事”。",
       "tier": "core",
-      "rank": 90
+      "rank": 90,
+      "nativeZh": "那都是几个月前的事了，是时候翻篇了。"
     },
     {
       "id": 287,
@@ -1977,7 +2067,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "并非“关掉”，而是闹钟或警报响起；go off 连读时中间常带轻 /w/ 滑音。",
       "tier": "core",
-      "rank": 91
+      "rank": 91,
+      "nativeZh": "我的闹钟每天早上六点响。"
     },
     {
       "id": 302,
@@ -1998,7 +2089,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "既指把外套挂到衣架上，也指挂断电话；hang-up 连读自然，过去式是 hung up。",
       "tier": "core",
-      "rank": 92
+      "rank": 92,
+      "nativeZh": "把外套直接挂在前门旁边就行。"
     },
     {
       "id": 314,
@@ -2019,7 +2111,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "既指开车减速，也提醒人放慢语速或生活节奏；重音落在副词 down 上。",
       "tier": "core",
-      "rank": 93
+      "rank": 93,
+      "nativeZh": "开慢点，前面有测速摄像头。"
     },
     {
       "id": 320,
@@ -2040,7 +2133,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "旅行必用词，对应退房 check out；连读作 che-kin，托运行李也能用它。",
       "tier": "core",
-      "rank": 94
+      "rank": 94,
+      "nativeZh": "起飞前 24 小时就可以在网上值机了。"
     },
     {
       "id": 346,
@@ -2061,7 +2155,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "既指线上会听不清让人大声点，也指职场直言表态；连读作 spea-kup。",
       "tier": "core",
-      "rank": 95
+      "rank": 95,
+      "nativeZh": "你能稍微大声点吗？麦克风声音有点小。"
     },
     {
       "id": 351,
@@ -2082,7 +2177,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "美式填表常用 fill out，英式偏爱 fill in；连读作 fil-lout。",
       "tier": "core",
-      "rank": 96
+      "rank": 96,
+      "nativeZh": "麻烦这周五前把这张报销单填好交上来好吗？"
     },
     {
       "id": 367,
@@ -2103,7 +2199,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "谈工作量或婉拒加活的核心词，常与 bandwidth 连用；连读作 ta-kon。",
       "tier": "core",
-      "rank": 97
+      "rank": 97,
+      "nativeZh": "我觉得我现在真没精力再接一个项目了。"
     },
     {
       "id": 374,
@@ -2124,7 +2221,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "申请职位必带介词 for，不可直接接岗位名；口语里 for 常弱读成 /fər/。",
       "tier": "core",
-      "rank": 98
+      "rank": 98,
+      "nativeZh": "我在考虑申请那个高级产品经理的职位。"
     },
     {
       "id": 375,
@@ -2145,7 +2243,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "面试和改简历高频褒义词，连读作 stan-dout，作名词 standout 指佼佼者。",
       "tier": "core",
-      "rank": 99
+      "rank": 99,
+      "nativeZh": "加上实打实的数据指标，确实能让你的简历脱颖而出。"
     },
     {
       "id": 450,
@@ -2166,7 +2265,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "pay off 接债务表“还清”，不接宾语时常表“努力得到回报”，语境很好区分。",
       "tier": "core",
-      "rank": 100
+      "rank": 100,
+      "nativeZh": "我这个月终于把信用卡账单还清了。"
     },
     {
       "id": 457,
@@ -2187,7 +2287,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "开通水电网、会员、课程全能用，sign-up 连读像 sy-nup，极为高频。",
       "tier": "core",
-      "rank": 101
+      "rank": 101,
+      "nativeZh": "我刚在新住处办了光纤宽带。"
     },
     {
       "id": 385,
@@ -2208,7 +2309,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "点餐忌口常用 leave out，也可在美式快餐里说 hold the onions，v 与 out 连读。",
       "tier": "core",
-      "rank": 102
+      "rank": 102,
+      "nativeZh": "能别放香菜吗？我不太爱吃。"
     },
     {
       "id": 430,
@@ -2229,7 +2331,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 return 更口语日常，take it back 连读时 k 与 it 紧连，像 tay-kit-back。",
       "tier": "core",
-      "rank": 103
+      "rank": 103,
+      "nativeZh": "要是不合身，随时可以凭小票拿回来退换。"
     },
     {
       "id": 202,
@@ -2250,7 +2353,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "既可表示“遵守计划/预算”，也可表示“不换花样、继续选老样子”，k 遇 t 略失爆。",
       "tier": "core",
-      "rank": 104
+      "rank": 104,
+      "nativeZh": "过节期间想坚持控制饮食也太难了。"
     },
     {
       "id": 225,
@@ -2271,7 +2375,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "keep an eye on 快速连读成 kee-pa-nye-on，机场咖啡馆请人看东西最常用。",
       "tier": "core",
-      "rank": 105
+      "rank": 105,
+      "nativeZh": "嘿，能帮我看一下包吗？我马上回来。"
     },
     {
       "id": 228,
@@ -2292,7 +2397,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "put 的 t 在 together 前常叠合只发一次，既可指装家具，也可指写方案、攒局。",
       "tier": "core",
-      "rank": 106
+      "rank": 106,
+      "nativeZh": "我们花了整整三个小时才把这组宜家架子拼好。"
     },
     {
       "id": 95,
@@ -2313,7 +2419,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "指主动甩某人时说 break up with someone；break up 连读为 bray-kup，日常极高频。",
       "tier": "core",
-      "rank": 107
+      "rank": 107,
+      "nativeZh": "我听说利奥和玛雅上周分手了。"
     },
     {
       "id": 105,
@@ -2334,7 +2441,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "既可作动词词组，加连字符 get-together 还可作名词指小型聚会，日常极高频。",
       "tier": "core",
-      "rank": 108
+      "rank": 108,
+      "nativeZh": "我们下周真的得找时间聚一下。"
     },
     {
       "id": 114,
@@ -2355,7 +2463,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "用于日常无伤大雅的小失误，轻松承认错误不显沉重；严肃道歉时仍需用正式表达。",
       "tier": "core",
-      "rank": 109
+      "rank": 109,
+      "nativeZh": "哎呀，我发错链接了——我的锅！"
     },
     {
       "id": 127,
@@ -2376,7 +2485,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "家人朋友吐槽或调侃时超高频，put up 连读成 pu-dup，后接人或令人烦心的事。",
       "tier": "core",
-      "rank": 110
+      "rank": 110,
+      "nativeZh": "说真的，我真不知道你怎么能每天晚上忍受那种噪音。"
     },
     {
       "id": 7,
@@ -2397,7 +2507,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 depend on 更带情感和口语温度，常用于朋友间互相托付。",
       "tier": "core",
-      "rank": 111
+      "rank": 111,
+      "nativeZh": "你随时都可以指望我。"
     },
     {
       "id": 11,
@@ -2418,7 +2529,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "强调轻松、不用提前大动干戈的顺路拜访，类似还有 stop by。",
       "tier": "core",
-      "rank": 112
+      "rank": 112,
+      "nativeZh": "随时欢迎来串门。"
     },
     {
       "id": 21,
@@ -2439,7 +2551,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "Speaking of which（说到这个）是万能的丝滑转场句。",
       "tier": "core",
-      "rank": 113
+      "rank": 113,
+      "nativeZh": "说到吃的，我都快饿死了。"
     },
     {
       "id": 22,
@@ -2460,7 +2573,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "留有余地的礼貌说法，避免把话说得太绝对。",
       "tier": "core",
-      "rank": 114
+      "rank": 114,
+      "nativeZh": "据我所知，那家店九点关门。"
     },
     {
       "id": 25,
@@ -2481,7 +2595,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "完整版是 It is no wonder that...，日常直接用 No wonder + 完整句子。",
       "tier": "core",
-      "rank": 115
+      "rank": 115,
+      "nativeZh": "难怪你今天看起来这么累！"
     },
     {
       "id": 26,
@@ -2502,7 +2617,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "不用非得先说 on the one hand，直接用 on the other hand 引出对比完全自然。",
       "tier": "core",
-      "rank": 116
+      "rank": 116,
+      "nativeZh": "另一方面，住在市中心确实超级方便。"
     },
     {
       "id": 28,
@@ -2523,7 +2639,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "用来总结最重要的一点，聊人生、聊工作都特别地道。",
       "tier": "core",
-      "rank": 117
+      "rank": 117,
+      "nativeZh": "说到底，身体健康才是第一位的。"
     },
     {
       "id": 35,
@@ -2544,7 +2661,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 continue 更口语自然，常见表达还有 Keep calm and carry on。",
       "tier": "core",
-      "rank": 118
+      "rank": 118,
+      "nativeZh": "请继续，不用管我。"
     },
     {
       "id": 37,
@@ -2565,7 +2683,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "既可以指走路跟上脚步，也可以指跟上行业潮流或工作节奏。",
       "tier": "core",
-      "rank": 119
+      "rank": 119,
+      "nativeZh": "慢点！我跟不上你了。"
     },
     {
       "id": 39,
@@ -2586,7 +2705,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "英美都很常用，特别适合把一团乱麻的事“理顺搞定”。",
       "tier": "core",
-      "rank": 120
+      "rank": 120,
+      "nativeZh": "我得找银行把这个账单问题解决一下。"
     },
     {
       "id": 42,
@@ -2607,7 +2727,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 make a mistake 更生动接地气，是日常承认犯错的首选表达。",
       "tier": "core",
-      "rank": 121
+      "rank": 121,
+      "nativeZh": "糟糕，我把这次演示彻底搞砸了。"
     },
     {
       "id": 43,
@@ -2628,7 +2749,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "探店、试新软件、试新菜谱都可以用 try out。",
       "tier": "core",
-      "rank": 122
+      "rank": 122,
+      "nativeZh": "我们去尝尝那家新开的拉面店吧。"
     },
     {
       "id": 44,
@@ -2649,7 +2771,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "只是“减少”而不是完全戒掉（完全戒掉用 give up 或 cut out）。",
       "tier": "core",
-      "rank": 123
+      "rank": 123,
+      "nativeZh": "我最近在尽量少喝咖啡。"
     },
     {
       "id": 45,
@@ -2670,7 +2793,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "美剧里高频出现！看语境既能表极度恐慌，也能表惊喜到尖叫。",
       "tier": "core",
-      "rank": 124
+      "rank": 124,
+      "nativeZh": "发现找不到护照的时候，我整个人都慌了。"
     },
     {
       "id": 47,
@@ -2691,7 +2815,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "I can't get over... 是母语者表示“至今仍觉得太不可思议”的经典句型。",
       "tier": "core",
-      "rank": 125
+      "rank": 125,
+      "nativeZh": "她花了很长时间才走出前任的阴影。"
     },
     {
       "id": 48,
@@ -2712,7 +2837,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "cheer sb up 表示“哄某人开心”，代词放中间。",
       "tier": "core",
-      "rank": 126
+      "rank": 126,
+      "nativeZh": "振作点！没那么糟的。"
     },
     {
       "id": 50,
@@ -2733,7 +2859,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "中文常直译成 have pressure，欧美人90%的时候直接说 be stressed out。",
       "tier": "core",
-      "rank": 127
+      "rank": 127,
+      "nativeZh": "这次考试让我压力山大。"
     },
     {
       "id": 51,
@@ -2754,7 +2881,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "名词形式 a letdown 也非常常用，表示“令人扫兴的事”。",
       "tier": "core",
-      "rank": 128
+      "rank": 128,
+      "nativeZh": "我不想让我父母失望。"
     },
     {
       "id": 58,
@@ -2775,7 +2903,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "和 pick up 是一对黄金搭档：接人/取件用 pick up，送人/放东西用 drop off。",
       "tier": "core",
-      "rank": 129
+      "rank": 129,
+      "nativeZh": "你在前面拐角把我放下就行。"
     },
     {
       "id": 61,
@@ -2796,7 +2925,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "如果通宵一整夜没睡，可以说 pull an all-nighter 或 stay up all night。",
       "tier": "core",
-      "rank": 130
+      "rank": 130,
+      "nativeZh": "我昨晚熬夜到凌晨两点才睡。"
     },
     {
       "id": 64,
@@ -2817,7 +2947,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "小范围把凌乱的东西归位也常说 tidy up。",
       "tier": "core",
-      "rank": 131
+      "rank": 131,
+      "nativeZh": "吃完晚饭咱们一起把厨房收拾一下吧。"
     },
     {
       "id": 67,
@@ -2838,7 +2969,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "除了机器抛锚，break sth down 在职场里常指“把复杂问题/费用拆解清楚”。",
       "tier": "core",
-      "rank": 132
+      "rank": 132,
+      "nativeZh": "昨天我的车在高速公路上抛锚了。"
     },
     {
       "id": 68,
@@ -2859,7 +2991,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "衍生高频表达 get around to doing sth = 终于抽空去做一直拖着的事。",
       "tier": "core",
-      "rank": 133
+      "rank": 133,
+      "nativeZh": "在东京坐地铁出行特别方便。"
     },
     {
       "id": 69,
@@ -2880,7 +3013,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美职场邮件和 Slack 里的绝对顶流，比 contact 更友好温暖。",
       "tier": "core",
-      "rank": 134
+      "rank": 134,
+      "nativeZh": "有任何问题随时联系我。"
     },
     {
       "id": 70,
@@ -2901,7 +3035,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "跟进某件事用 follow up on sth，跟进某人用 follow up with sb。",
       "tier": "core",
-      "rank": 135
+      "rank": 135,
+      "nativeZh": "跟进一下我上周发给你的那封邮件。"
     },
     {
       "id": 72,
@@ -2922,7 +3057,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "开会快结束、下班收尾时必说短语，听起来非常专业干练。",
       "tier": "core",
-      "rank": 136
+      "rank": 136,
+      "nativeZh": "今天咱们就先收尾到这儿吧。"
     },
     {
       "id": 73,
@@ -2943,7 +3079,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "fill sb in (on sth) = 给别人同步最新情况，职场沟通超级好用！美式填表也常说 fill out。",
       "tier": "core",
-      "rank": 137
+      "rank": 137,
+      "nativeZh": "请在这张表格上填写你的详细信息。"
     },
     {
       "id": 74,
@@ -2964,7 +3101,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "交接工作、轮换开车都很常用，简洁有力。",
       "tier": "core",
-      "rank": 138
+      "rank": 138,
+      "nativeZh": "你不在的这段时间我来接手这个项目。"
     },
     {
       "id": 75,
@@ -2985,7 +3123,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "back sb up 表示“撑腰、力挺”，和职场同事配合时极常用。",
       "tier": "core",
-      "rank": 139
+      "rank": 139,
+      "nativeZh": "永远记得备份你的文件。"
     },
     {
       "id": 76,
@@ -3006,7 +3145,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "和 cancel 同义，在口语里 call off 更自然地道。",
       "tier": "core",
-      "rank": 140
+      "rank": 140,
+      "nativeZh": "因为暴风雨，他们只好取消了演唱会。"
     },
     {
       "id": 78,
@@ -3027,7 +3167,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "职场最常用礼貌句之一：I will get back to you by end of day（我今天下班前回复你）。",
       "tier": "core",
-      "rank": 141
+      "rank": 141,
+      "nativeZh": "我确认一下再回复你。"
     },
     {
       "id": 79,
@@ -3048,7 +3189,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 review 更口语，开会前过资料、考试前过笔记都可以用。",
       "tier": "core",
-      "rank": 142
+      "rank": 142,
+      "nativeZh": "咱们把幻灯片再过一遍吧。"
     },
     {
       "id": 83,
@@ -3069,7 +3211,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "听力里 what have 常缩读成 what've 或 whatcha，连着 been up to 语速非常快。",
       "tier": "core",
-      "rank": 143
+      "rank": 143,
+      "nativeZh": "那你最近都在忙些什么呢？"
     },
     {
       "id": 85,
@@ -3090,7 +3233,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "强调提前约好见一面，后接 with 某人；meet up 连读时 t 常发生闪音成 mee-dup。",
       "tier": "core",
-      "rank": 144
+      "rank": 144,
+      "nativeZh": "我们三点左右在咖啡店碰头吧。"
     },
     {
       "id": 99,
@@ -3111,7 +3255,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "常接 to 某人或 about 某事；open up 连读为 o-pe-nup，感情交流话题里极常见。",
       "tier": "core",
-      "rank": 145
+      "rank": 145,
+      "nativeZh": "花了好一阵子，不过他最后终于向我敞开心扉了。"
     },
     {
       "id": 102,
@@ -3132,7 +3277,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 leave 更轻松自然，常在聚会起身告辞时说；head out 连读时 d 轻弹成 hea-dout。",
       "tier": "core",
-      "rank": 146
+      "rank": 146,
+      "nativeZh": "时间不早了，我差不多该走了。"
     },
     {
       "id": 110,
@@ -3153,7 +3299,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "真心夸人时语调要上扬热情；如果语气冷淡平直则可能带讽刺，听力要留心语调。",
       "tier": "core",
-      "rank": 147
+      "rank": 147,
+      "nativeZh": "你终于跑完一次马拉松了？真棒！"
     },
     {
       "id": 112,
@@ -3174,7 +3321,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "夸人表现无懈可击时超高频，过去式 nailed it 常连读成 nay-ldit，夸朋友超好用。",
       "tier": "core",
-      "rank": 148
+      "rank": 148,
+      "nativeZh": "别紧张，你肯定能完美拿下的！"
     },
     {
       "id": 120,
@@ -3195,7 +3343,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "多指体力或手头具体的小忙，也常说 lend someone a hand，语气比 help 更生活化。",
       "tier": "core",
-      "rank": 149
+      "rank": 149,
+      "nativeZh": "嘿，能搭把手帮我拎一下这些菜吗？"
     },
     {
       "id": 121,
@@ -3216,7 +3365,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "请求帮忙的经典开场白，前面常加 quick 或 huge 修饰程度，回礼时说 owe you a favor。",
       "tier": "core",
-      "rank": 150
+      "rank": 150,
+      "nativeZh": "嘿，能帮我个小忙吗？"
     },
     {
       "id": 137,
@@ -3237,7 +3387,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "地道美式爽快回应，既能表达“那必须的”，也常用来热情回应“谢谢你”。",
       "tier": "core",
-      "rank": 151
+      "rank": 151,
+      "nativeZh": "对演唱会期待吗？——那必须的！"
     },
     {
       "id": 138,
@@ -3258,7 +3409,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "表高度肯定，可放句首、句尾或单独作答；注意 doubt 中的字母 b 不发音。",
       "tier": "core",
-      "rank": 152
+      "rank": 152,
+      "nativeZh": "毫无疑问，她是团队里最出色的设计师。"
     },
     {
       "id": 141,
@@ -3279,7 +3431,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "委婉反驳绝对化结论的利器，语气理性不生硬；necessarily 重音在第三音节 se 上。",
       "tier": "core",
-      "rank": 153
+      "rank": 153,
+      "nativeZh": "更贵？那可不一定质量就更好。"
     },
     {
       "id": 143,
@@ -3300,7 +3453,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "表达不太相信某事会发生，doubt it 连读时 t 闪音听起来像 dou-dit，简洁地道。",
       "tier": "core",
-      "rank": 154
+      "rank": 154,
+      "nativeZh": "你觉得中午之前雨会停吗？——我看悬。"
     },
     {
       "id": 145,
@@ -3321,7 +3475,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "吐槽完帮人或某事找补一句时超好用，显得你客观大度；to 常弱读成 /tə/。",
       "tier": "core",
-      "rank": 155
+      "rank": 155,
+      "nativeZh": "平心而论，她当时也就只有两天时间准备。"
     },
     {
       "id": 152,
@@ -3342,7 +3497,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "在提批评、提意见或说敏感话题前先打预防针，缓冲语气非常有效，高频口语垫话。",
       "tier": "core",
-      "rank": 156
+      "rank": 156,
+      "nativeZh": "别误会，我很爱我的家人，但我只是需要自己的空间。"
     },
     {
       "id": 158,
@@ -3363,7 +3519,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "用来把复杂的话翻译成大白话，或戳破潜台词；in other 连读为 i-no-ther。",
       "tier": "core",
-      "rank": 157
+      "rank": 157,
+      "nativeZh": "他们正在重组团队——换句话说，有些岗位要调整了。"
     },
     {
       "id": 159,
@@ -3384,7 +3541,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "跳过冗长过程直接抛结局的口语神器，完整版是 to make a long story short，口语常缩成三词。",
       "tier": "core",
-      "rank": 158
+      "rank": 158,
+      "nativeZh": "长话短说，我们没赶上渡轮，只好在那儿过夜了。"
     },
     {
       "id": 164,
@@ -3405,7 +3563,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "用来层层叠加坏消息或好福利，极具画面感；top of 连读成 to-pəv，情绪递进很强。",
       "tier": "core",
-      "rank": 159
+      "rank": 159,
+      "nativeZh": "我本来就起晚了，雪上加霜的是车还打不着火。"
     },
     {
       "id": 165,
@@ -3426,7 +3585,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "顺带甩出一个更有分量的补充论据，to 常弱读成 /tə/，口语中比 besides 更有强调感。",
       "tier": "core",
-      "rank": 160
+      "rank": 160,
+      "nativeZh": "这套公寓又亮堂又宽敞，更别提离公园还那么近。"
     },
     {
       "id": 168,
@@ -3447,7 +3607,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "直接放句首接从句，省去 that 更顺口；表高概率推测，比 It is likely that 轻松多了。",
       "tier": "core",
-      "rank": 161
+      "rank": 161,
+      "nativeZh": "十有八九他们已经出发去机场了。"
     },
     {
       "id": 172,
@@ -3468,7 +3629,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "不想轻易下结论或确实看不准局势时的万能回应，口语常省略 it's 直接说 Hard to say。",
       "tier": "core",
-      "rank": 162
+      "rank": 162,
+      "nativeZh": "那家新开的咖啡馆能撑下去吗？——老实讲，真不好说。"
     },
     {
       "id": 176,
@@ -3489,7 +3651,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "中间常加 straight 加强语气即 get straight to the point，催朋友别铺垫太长时超好用。",
       "tier": "core",
-      "rank": 163
+      "rank": 163,
+      "nativeZh": "我们只有五分钟时间，所以咱们直奔主题吧。"
     },
     {
       "id": 183,
@@ -3510,7 +3673,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "口语常把 make up 连读成 may-kup，后面接 to do 或疑问词从句都很自然。",
       "tier": "core",
-      "rank": 164
+      "rank": 164,
+      "nativeZh": "我还是拿不定主意该买哪台笔记本电脑。"
     },
     {
       "id": 195,
@@ -3531,7 +3695,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "口语常说 pull it off，连读为 pul-li-toff，也指“驾驭某种大胆穿搭”。",
       "tier": "core",
-      "rank": 165
+      "rank": 165,
+      "nativeZh": "真不敢相信你居然一天就搞定了。"
     },
     {
       "id": 199,
@@ -3552,7 +3717,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "get 的 t 遇到 b 常省去爆破，听起来像 ge-by，常用来谦虚描述语言或技能水平。",
       "tier": "core",
-      "rank": 166
+      "rank": 166,
+      "nativeZh": "我西班牙语不算好，但日常应付一下没问题。"
     },
     {
       "id": 206,
@@ -3573,7 +3739,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "call it a 连读成 cal-li-da，晚上收工或聚会散场也可说 call it a night。",
       "tier": "core",
-      "rank": 167
+      "rank": 167,
+      "nativeZh": "快七点了，今天就这样收工吧。"
     },
     {
       "id": 209,
@@ -3594,7 +3761,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "连读成 ste-pup，高频搭配 step up one's game 表示“提升实力、更卖力”。",
       "tier": "core",
-      "rank": 168
+      "rank": 168,
+      "nativeZh": "我们经理生病的时候，萨拉真是挺身而出扛起了担子。"
     },
     {
       "id": 211,
@@ -3615,7 +3783,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "快速连读成 gi-vi-da，比 try it 更地道，同义口语还有 give it a try。",
       "tier": "core",
-      "rank": 169
+      "rank": 169,
+      "nativeZh": "我从来没玩过攀岩，但我愿意试一试。"
     },
     {
       "id": 215,
@@ -3636,7 +3805,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "clear up 连读成 clea-rup，一词多用：澄清问题、天气转晴、皮肤或感冒好转都能用。",
       "tier": "core",
-      "rank": 170
+      "rank": 170,
+      "nativeZh": "我打电话是想把误会解释清楚。"
     },
     {
       "id": 219,
@@ -3657,7 +3827,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "mix up 连读成 mik-sup，名词形式 a mix-up 也极高频，表示“一次乌龙/搞混”。",
       "tier": "core",
-      "rank": 171
+      "rank": 171,
+      "nativeZh": "不好意思，我老是把你和你哥的名字搞混。"
     },
     {
       "id": 220,
@@ -3678,7 +3849,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 mess up 语气更重、更随性，适合跟熟人吐槽，正式商务场合慎用。",
       "tier": "core",
-      "rank": 172
+      "rank": 172,
+      "nativeZh": "我今天做报告的时候真是彻底搞砸了。"
     },
     {
       "id": 224,
@@ -3699,7 +3871,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "日常提醒防出错超高频，比 check again 更自然，后可直接接名词或 that/if 从句。",
       "tier": "core",
-      "rank": 173
+      "rank": 173,
+      "nativeZh": "出发前我再核对一遍航班时间。"
     },
     {
       "id": 226,
@@ -3720,7 +3893,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "watch out 连读成 wat-chout，单独喊 Watch out! 就是“小心/当心！”。",
       "tier": "core",
-      "rank": 174
+      "rank": 174,
+      "nativeZh": "出去的时候当心台阶结冰滑倒。"
     },
     {
       "id": 233,
@@ -3741,7 +3915,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "口语常说 make it up to sb（补偿某人），如 I'll make it up to you。",
       "tier": "core",
-      "rank": 175
+      "rank": 175,
+      "nativeZh": "真抱歉错过了你的生日，我请你吃顿饭补偿一下吧。"
     },
     {
       "id": 254,
@@ -3762,7 +3937,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "常换成 drive me nuts 或 up the wall，吐槽让人抓狂的小习惯最顺口。",
       "tier": "core",
-      "rank": 176
+      "rank": 176,
+      "nativeZh": "这龟速 Wi-Fi 快把我逼疯了！"
     },
     {
       "id": 259,
@@ -3783,7 +3959,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "口语常缩读成 gimme a break，既可表“求放过”，也常带翻白眼语气表“少来这套”。",
       "tier": "core",
-      "rank": 177
+      "rank": 177,
+      "nativeZh": "一瓶水十美元？拜托，别逗了！"
     },
     {
       "id": 269,
@@ -3804,7 +3981,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "take it 连读成 tay-kit，职场或朋友间劝人“对事不对人、别玻璃心”的高频表达。",
       "tier": "core",
-      "rank": 178
+      "rank": 178,
+      "nativeZh": "别往心里去，他今天看谁都脾气冲。"
     },
     {
       "id": 270,
@@ -3825,7 +4003,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "形容好到令人震撼或匪夷所思，形容词 mind-blowing（炸裂惊艳的）也同样高频。",
       "tier": "core",
-      "rank": 179
+      "rank": 179,
+      "nativeZh": "结尾那个剧情反转简直太震撼我了！"
     },
     {
       "id": 276,
@@ -3846,7 +4025,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "hang in 连读成 hang-ngin，朋友抱怨累、生病或水逆时，说这句安慰最暖最自然。",
       "tier": "core",
-      "rank": 180
+      "rank": 180,
+      "nativeZh": "再撑一下，马上就到周末了！"
     },
     {
       "id": 9,
@@ -3867,7 +4047,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "注意人称代词必须夹在中间：ask her out（不能说 ask out her）。",
       "tier": "core",
-      "rank": 181
+      "rank": 181,
+      "nativeZh": "他终于约她出去了。"
     },
     {
       "id": 23,
@@ -3888,7 +4069,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "反义表达是 in the short run（从短期来看）。",
       "tier": "core",
-      "rank": 182
+      "rank": 182,
+      "nativeZh": "从长远来看，买一把好椅子还是很值的。"
     },
     {
       "id": 49,
@@ -3909,7 +4091,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 tired of 情绪更强烈，表达忍耐到达极限，常说 be/get fed up with。",
       "tier": "core",
-      "rank": 183
+      "rank": 183,
+      "nativeZh": "这连绵不断的雨天真让人受够了。"
     },
     {
       "id": 52,
@@ -3930,7 +4113,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "形容词用 burned out 或 burnt out，名词形式是 burnout。",
       "tier": "core",
-      "rank": 184
+      "rank": 184,
+      "nativeZh": "最近工作把我彻底榨干了，整个人都精疲力竭。"
     },
     {
       "id": 53,
@@ -3951,7 +4135,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "非常轻松随性的口语，有时直接简说 chill（比如 Let us just chill tonight）。",
       "tier": "core",
-      "rank": 185
+      "rank": 185,
+      "nativeZh": "这周日我只想在家里躺平放空。"
     },
     {
       "id": 60,
@@ -3972,7 +4157,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "sleep late 容易被理解成“很晚才去睡”，表达“睡懒觉”一定要用 sleep in。",
       "tier": "core",
-      "rank": 186
+      "rank": 186,
+      "nativeZh": "我明天要睡个懒觉。"
     },
     {
       "id": 62,
@@ -3993,7 +4179,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "反义是 eat in（在家吃），点外卖则是 order in / get takeout。",
       "tier": "core",
-      "rank": 187
+      "rank": 187,
+      "nativeZh": "今晚想出去吃吗？"
     },
     {
       "id": 101,
@@ -4014,7 +4201,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "聚会挽留人或说明自己要多留会儿时很地道，stick around 连读为 sti-ka-round。",
       "tier": "core",
-      "rank": 188
+      "rank": 188,
+      "nativeZh": "先别急着走，再待一会儿——我们马上要切蛋糕了！"
     },
     {
       "id": 125,
@@ -4035,7 +4223,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "反义词是 look down on（看不起）；look up to 三个短词连读流畅，重音落在 up 上。",
       "tier": "core",
-      "rank": 189
+      "rank": 189,
+      "nativeZh": "我一直都很敬佩我哥哥。"
     },
     {
       "id": 136,
@@ -4056,7 +4245,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "不是真要对方细讲，而是强烈附和吐槽“我太有同感了”，重音落在 tell 和 bout 上。",
       "tier": "core",
-      "rank": 190
+      "rank": 190,
+      "nativeZh": "周五晚上的交通简直堵到怀疑人生。——谁说不是呢！"
     },
     {
       "id": 146,
@@ -4077,7 +4267,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "衔接前后转折的高级口语过渡语，先肯定前文再引出“但是”，比单用 but 更有层次。",
       "tier": "core",
-      "rank": 191
+      "rank": 191,
+      "nativeZh": "公寓是小了点。不过话又说回来，这地段真是没得挑。"
     },
     {
       "id": 149,
@@ -4098,7 +4289,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "引出意想不到或带点反差感的事实，常整串连读成 be-lee-vi-dor-not，节奏明快。",
       "tier": "core",
-      "rank": 192
+      "rank": 192,
+      "nativeZh": "信不信由你，我长这么大还从没坐过飞机。"
     },
     {
       "id": 153,
@@ -4119,7 +4311,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "哪怕没人真问你，也常用来自然引出个人直率看法，比 In my opinion 更有闲聊口语味。",
       "tier": "core",
-      "rank": 193
+      "rank": 193,
+      "nativeZh": "要我说，他们当初真该保留原来的设计。"
     },
     {
       "id": 155,
@@ -4140,7 +4333,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "聊着聊着突然灵光一现想到新关联时必用，come to 连读常听起来像 come-da。",
       "tier": "core",
-      "rank": 194
+      "rank": 194,
+      "nativeZh": "这么一说，我好像整周也没见过杰克了。"
     },
     {
       "id": 157,
@@ -4161,7 +4355,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "当场反悔或改主意时超地道，常和 actually 连用，点餐、商量计划时极高频。",
       "tier": "core",
-      "rank": 195
+      "rank": 195,
+      "nativeZh": "我们走着去吧——算了，仔细想想，外面实在太冷了。"
     },
     {
       "id": 167,
@@ -4182,7 +4377,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "前半句通常含否定含义，后接程度更夸张的事；let alone 连读成 le-da-lone。",
       "tier": "core",
-      "rank": 196
+      "rank": 196,
+      "nativeZh": "我连读一章的时间都挤不出来，更别提读完一整本书了。"
     },
     {
       "id": 184,
@@ -4203,7 +4399,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "源自即兴演奏，play it 常连读成 play-yit，t 轻轻弹舌或弱化，欧美约局超高频。",
       "tier": "core",
-      "rank": 197
+      "rank": 197,
+      "nativeZh": "咱们别把计划定得太死，到时候随机应变吧。"
     },
     {
       "id": 187,
@@ -4224,7 +4421,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "常搭配 to 表示缩小到某个具体数量，代词 it/them 必须夹在 narrow 和 down 中间。",
       "tier": "core",
-      "rank": 198
+      "rank": 198,
+      "nativeZh": "我们把范围缩小到了三位候选人。"
     },
     {
       "id": 188,
@@ -4245,7 +4443,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "连读成 roo-lout；否定式 wouldn't rule out 常委婉表示“有可能”。",
       "tier": "core",
-      "rank": 199
+      "rank": 199,
+      "nativeZh": "医生排除了严重感染的可能。"
     },
     {
       "id": 204,
@@ -4266,7 +4465,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "形容克服疲惫或阻力硬撑到底，常用于健身、熬夜赶工或度过低谷期。",
       "tier": "core",
-      "rank": 200
+      "rank": 200,
+      "nativeZh": "我两条腿都酸得发烫了，但最后那一英里还是咬牙挺过来了。"
     },
     {
       "id": 229,
@@ -4287,7 +4487,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "set aside 连读成 se-ta-side，美音 t 弹舌成轻 d 音，留时间或存钱都极地道。",
       "tier": "core",
-      "rank": 201
+      "rank": 201,
+      "nativeZh": "我尽量每个月都存一点应急资金。"
     },
     {
       "id": 235,
@@ -4308,7 +4509,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "hang of it 连读成 hang-ngo-vit，指通过实操摸清窍门，比 master 谦虚。",
       "tier": "core",
-      "rank": 202
+      "rank": 202,
+      "nativeZh": "开手动挡一开始挺费劲的，不过我现在总算摸到门道了。"
     },
     {
       "id": 236,
@@ -4329,7 +4531,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "from scratch 可单用，如 cook from scratch 指“用新鲜食材从头现做”。",
       "tier": "core",
-      "rank": 203
+      "rank": 203,
+      "nativeZh": "我的笔记本电脑死机了，我只好从头再来。"
     },
     {
       "id": 239,
@@ -4350,7 +4553,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "用来真诚夸赞别人的小举动特别管用，比 thank you 更能拉近距离、传递喜悦。",
       "tier": "core",
-      "rank": 204
+      "rank": 204,
+      "nativeZh": "看到你的消息真是让我一整天都开心起来了。"
     },
     {
       "id": 252,
@@ -4371,7 +4575,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "既可表达抓狂崩溃，也可表达演唱会或惊喜现场“兴奋到炸裂”，全靠语境区分。",
       "tier": "core",
-      "rank": 205
+      "rank": 205,
+      "nativeZh": "这客服的等待音乐要是再放一分钟，我真要崩溃了。"
     },
     {
       "id": 253,
@@ -4392,7 +4597,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "get on 连读成 ge-don，形容被某个反复出现的小事磨得越来越烦躁，吐槽必背。",
       "tier": "core",
-      "rank": 206
+      "rank": 206,
+      "nativeZh": "他嚼东西那么大声，真的快把我烦死了。"
     },
     {
       "id": 258,
@@ -4413,7 +4619,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "and 弱读成 n，听起来像 si-kn-tired，语气比单纯 tired of 强烈十倍。",
       "tier": "core",
-      "rank": 207
+      "rank": 207,
+      "nativeZh": "每天吃一模一样的午饭，我都快吃吐了。"
     },
     {
       "id": 261,
@@ -4434,7 +4641,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "连读成 ha-de-nough，常说 I've had enough! 表示耐心彻底耗尽。",
       "tier": "core",
-      "rank": 208
+      "rank": 208,
+      "nativeZh": "他老是找各种借口，我真是受够了。"
     },
     {
       "id": 275,
@@ -4455,7 +4663,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "字面“从晴空冒出来”，out of 缩读成 ou-da，突然联系久未谋面的人开场极好用。",
       "tier": "core",
-      "rank": 209
+      "rank": 209,
+      "nativeZh": "昨天我一个高中朋友突然毫无征兆地给我发了条短信。"
     },
     {
       "id": 283,
@@ -4476,7 +4685,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "主语必须是“事物/人”，表示从无感或嫌弃变成真香，比 like it gradually 地道百倍。",
       "tier": "core",
-      "rank": 210
+      "rank": 210,
+      "nativeZh": "这张专辑一开始我还不确定喜不喜欢，但现在越听越上头。"
     },
     {
       "id": 284,
@@ -4497,7 +4707,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "settle in 连读成 se-tle-in，既可问候搬家/入职适应得怎样，也指窝在沙发上准备放松。",
       "tier": "core",
-      "rank": 211
+      "rank": 211,
+      "nativeZh": "你在新住处安顿得怎么样了？"
     },
     {
       "id": 289,
@@ -4518,7 +4729,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "口语常夸张形容累到秒睡，并非真晕倒；passed out 连读听起来像 pas-tout。",
       "tier": "core",
-      "rank": 212
+      "rank": 212,
+      "nativeZh": "我累坏了，往沙发上一倒就睡死过去了。"
     },
     {
       "id": 295,
@@ -4539,7 +4751,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "既指鞋衣磨坏，也常以 worn out 表精疲力竭；口语连读成 wea-rout。",
       "tier": "core",
-      "rank": 213
+      "rank": 213,
+      "nativeZh": "我的跑鞋已经彻底磨坏了。"
     },
     {
       "id": 297,
@@ -4560,7 +4773,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "家务高频词，美音连读时 t 闪音化像 pu-daway，收衣服收碗筷都用它。",
       "tier": "core",
-      "rank": 214
+      "rank": 214,
+      "nativeZh": "帮我把买回来的食材和日用品归置一下吧。"
     },
     {
       "id": 309,
@@ -4581,7 +4795,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "既可说人快迟到，也能说航班、地铁晚点，比 be late 多一层“正在耽搁中”的缓冲感。",
       "tier": "core",
-      "rank": 215
+      "rank": 215,
+      "nativeZh": "不好意思，我可能要晚到一会儿——堵在路上了。"
     },
     {
       "id": 310,
@@ -4602,7 +4817,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "临时停路边或被交警拦停都用它；连读成 pul-lover，坐网约车超实用。",
       "tier": "core",
-      "rank": 216
+      "rank": 216,
+      "nativeZh": "能靠边停一下吗？我得看下地图。"
     },
     {
       "id": 313,
@@ -4623,7 +4839,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "吐槽路怒和危险变道的地道表达，代词放中间（cut me off）；也可指打断别人说话。",
       "tier": "core",
-      "rank": 217
+      "rank": 217,
+      "nativeZh": "那家伙居然连转向灯都不打就直接别我车！"
     },
     {
       "id": 315,
@@ -4644,7 +4861,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "与 slow down 互为反义，美音连读作 spee-dup，开车提速或办事加快都常用。",
       "tier": "core",
-      "rank": 218
+      "rank": 218,
+      "nativeZh": "能开快一点点吗？我们快赶不上飞机了。"
     },
     {
       "id": 316,
@@ -4665,7 +4883,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "加油站加满油或接满水杯都用 fill up，连读成 fil-lup，自然又省词。",
       "tier": "core",
-      "rank": 219
+      "rank": 219,
+      "nativeZh": "咱们在加油站停一下，把油加满吧。"
     },
     {
       "id": 323,
@@ -4686,7 +4905,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "不仅指旅游打包行李，搬家或野餐收摊也能用；连读作 pa-kup，重音在 up。",
       "tier": "core",
-      "rank": 220
+      "rank": 220,
+      "nativeZh": "明天的旅行我行李还没收拾呢。"
     },
     {
       "id": 324,
@@ -4707,7 +4927,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "健身热身、天气回暖、进屋取暖一词搞定；连读成 war-mup，作名词写 warm-up。",
       "tier": "core",
-      "rank": 221
+      "rank": 221,
+      "nativeZh": "举铁之前一定要先热身五分钟。"
     },
     {
       "id": 325,
@@ -4728,7 +4949,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "指运动后缓和拉伸或天气降温；cooled down 里的两个 d 音常同化合并。",
       "tier": "core",
-      "rank": 222
+      "rank": 222,
+      "nativeZh": "狠跑一顿之后记得拉伸、做一下冷身放松。"
     },
     {
       "id": 328,
@@ -4749,7 +4971,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "同 sign in；动词分开写 log in，连读 lo-gin，名词常合写 login。",
       "tier": "core",
-      "rank": 223
+      "rank": 223,
+      "nativeZh": "我忘了密码，登录不进去。"
     },
     {
       "id": 331,
@@ -4770,7 +4993,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "通话卡顿救命句：You're cutting out! 美音常连读成 cu-dout。",
       "tier": "core",
-      "rank": 224
+      "rank": 224,
+      "nativeZh": "喂，你那头声音断断续续的——好像是我进隧道了。"
     },
     {
       "id": 341,
@@ -4791,7 +5015,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "常用 walk sb through sth，强调手把手按顺序讲，汇报 PPT 极高频。",
       "tier": "core",
-      "rank": 225
+      "rank": 225,
+      "nativeZh": "我带你过一遍更新后的演示文稿。"
     },
     {
       "id": 347,
@@ -4812,7 +5037,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "常搭 point/message，强调信息真正传达进对方心里，而不仅是说完。",
       "tier": "core",
-      "rank": 226
+      "rank": 226,
+      "nativeZh": "我不太确定刚才开会时有没有把我的意思表达清楚。"
     },
     {
       "id": 353,
@@ -4833,7 +5059,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "两层职场核心义：推迟日程，或礼貌顶回不合理需求；名词 pushback 指阻力。",
       "tier": "core",
-      "rank": 227
+      "rank": 227,
+      "nativeZh": "我们能把会议往后推迟三十分钟吗？"
     },
     {
       "id": 356,
@@ -4854,7 +5081,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "汇报风险高频词，常搭 schedule 或 on + 任务，比 fail 更客观温和。",
       "tier": "core",
-      "rank": 228
+      "rank": 228,
+      "nativeZh": "我们进度开始有点落后了。"
     },
     {
       "id": 357,
@@ -4875,7 +5103,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "形象表达“稳稳压住工作量不被淹没”，面试或自我总结时用来夸执行力非常地道。",
       "tier": "core",
-      "rank": 229
+      "rank": 229,
+      "nativeZh": "旺季的时候要兼顾好所有事情真不容易。"
     },
     {
       "id": 359,
@@ -4896,7 +5125,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "用于踩点交稿或极限赶飞机；美音里 cut it 常闪音连读成 cu-dit，极高频。",
       "tier": "core",
-      "rank": 230
+      "rank": 230,
+      "nativeZh": "这次提交咱们时间卡得有点太紧了。"
     },
     {
       "id": 361,
@@ -4917,7 +5147,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "中间可换具体天数如 take Friday off；职场带薪休假常简称 PTO。",
       "tier": "core",
-      "rank": 231
+      "rank": 231,
+      "nativeZh": "我打算下个月休几天假。"
     },
     {
       "id": 363,
@@ -4938,7 +5169,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "强调关键时刻主动补位或出面解围，连读作 ste-pin，夸同事救场超好用。",
       "tier": "core",
-      "rank": 232
+      "rank": 232,
+      "nativeZh": "谢谢你今天临时顶上来主持演示。"
     },
     {
       "id": 364,
@@ -4959,7 +5191,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "既指工作上众人搭把手分担，也常指聚餐、买礼物时大家一起凑钱；连读作 pit-chin。",
       "tier": "core",
-      "rank": 233
+      "rank": 233,
+      "nativeZh": "只要大家齐心协力搭把手，五点前肯定能搞定。"
     },
     {
       "id": 365,
@@ -4980,7 +5213,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 cooperate 有活力，搭 with + 人、on + 事，连读 tea-mup。",
       "tier": "core",
-      "rank": 234
+      "rank": 234,
+      "nativeZh": "咱们干脆联手做这次客户提案吧？"
     },
     {
       "id": 378,
@@ -5001,7 +5235,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "谈报价或排期极显情商，用 meet sb halfway，比 compromise 友好。",
       "tier": "core",
-      "rank": 235
+      "rank": 235,
+      "nativeZh": "八折我们实在做不到，不过可以各退一步，给你打九折。"
     },
     {
       "id": 383,
@@ -5022,7 +5257,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "点餐问配菜最地道的表达，不用说 include，直接问 What does it come with?",
       "tier": "core",
-      "rank": 236
+      "rank": 236,
+      "nativeZh": "这个汉堡是配薯条还是配沙拉？"
     },
     {
       "id": 386,
@@ -5043,7 +5279,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "点咖啡要少冰少糖说 go easy on the ice/syrup，比 less 更自然礼貌。",
       "tier": "core",
-      "rank": 237
+      "rank": 237,
+      "nativeZh": "我的拿铁能少放点冰吗？"
     },
     {
       "id": 418,
@@ -5064,7 +5301,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "强调彻底消耗光、不浪费，use 浊音 /z/ 与 up 连读听起来像 you-zup。",
       "tier": "core",
-      "rank": 238
+      "rank": 238,
+      "nativeZh": "我做了些莎莎酱，把冰箱里多余的番茄消耗掉。"
     },
     {
       "id": 421,
@@ -5085,7 +5323,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "店员常说 We're sold out，sold out 连读听起来像 sole-dout。",
       "tier": "core",
-      "rank": 239
+      "rank": 239,
+      "nativeZh": "他们家的羊角面包通常早上十点前就卖光了。"
     },
     {
       "id": 423,
@@ -5106,7 +5345,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "注意区分：on sale 是“打折促销”，for sale 是“待售/出售中”，千万别混用。",
       "tier": "core",
-      "rank": 240
+      "rank": 240,
+      "nativeZh": "拿两盒吧，今天草莓打折。"
     },
     {
       "id": 435,
@@ -5127,7 +5367,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "动词 rip off 表“坑人”，名词 a rip-off 表“天价坑货”，口语极其高频。",
       "tier": "core",
-      "rank": 241
+      "rank": 241,
+      "nativeZh": "一瓶水卖十二美元？他们这简直是明抢啊！"
     },
     {
       "id": 441,
@@ -5148,7 +5389,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 clean 更强调“把里面东西腾空”，clear 尾音 r 顺滑连向 out。",
       "tier": "core",
-      "rank": 242
+      "rank": 242,
+      "nativeZh": "我整个周末都在清理那间多余的卧室。"
     },
     {
       "id": 445,
@@ -5169,7 +5411,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "超级万能的口语短语，说电器抽风、车子异常或旧病复发都能用，act 尾音 t 常弱化。",
       "tier": "core",
-      "rank": 243
+      "rank": 243,
+      "nativeZh": "这 Wi-Fi 整个上午都一直在抽风。"
     },
     {
       "id": 460,
@@ -5190,7 +5433,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "强调经过一番追查才找到，查丢件、找证件、找负责人都超好用。",
       "tier": "core",
-      "rank": 244
+      "rank": 244,
+      "nativeZh": "我一直在联系航空公司，想追查我丢失的行李。"
     },
     {
       "id": 462,
@@ -5211,7 +5455,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "吐槽客服电话打不通最地道表达，常接 a live agent / a real person（人工客服）。",
       "tier": "core",
-      "rank": 245
+      "rank": 245,
+      "nativeZh": "光是为了接通一个人工客服就花了我四十分钟。"
     },
     {
       "id": 465,
@@ -5232,7 +5477,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "北美日常高频口语，常连读压缩成 get-a-hold-of，比 contact 更有急切感。",
       "tier": "core",
-      "rank": 246
+      "rank": 246,
+      "nativeZh": "我找了我房东一整天了，一直联系不上。"
     },
     {
       "id": 468,
@@ -5253,7 +5499,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "只用于感冒等常见小病，不确定得了啥病直接说 come down with something。",
       "tier": "core",
-      "rank": 247
+      "rank": 247,
+      "nativeZh": "我嗓子有点发痒干涩，估计是要感冒了。"
     },
     {
       "id": 476,
@@ -5274,7 +5521,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "日常口语几乎全说 throw up，vomit 太偏医学书卷气，threw-up 连读顺滑。",
       "tier": "core",
-      "rank": 248
+      "rank": 248,
+      "nativeZh": "我估计是食物中毒了，昨晚吐了两次。"
     },
     {
       "id": 482,
@@ -5295,7 +5543,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "迟到解释或吐槽办事排长队高频句，stuck-in 连读听起来像 stu-kin。",
       "tier": "core",
-      "rank": 249
+      "rank": 249,
+      "nativeZh": "抱歉迟到了，高速上堵得一塌糊涂。"
     },
     {
       "id": 488,
@@ -5316,7 +5565,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "公交地铁广播和失物招领高频短语，比 forget something at 更精准表达“落下”。",
       "tier": "core",
-      "rank": 250
+      "rank": 250,
+      "nativeZh": "再检查一遍座位，别落下什么东西。"
     },
     {
       "id": 10,
@@ -5337,7 +5587,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "非常高频的美式生活口语，朋友之间说“放鸽子”最常用。",
       "tier": "scene",
-      "rank": 251
+      "rank": 251,
+      "nativeZh": "他在最后一刻放了我鸽子。"
     },
     {
       "id": 12,
@@ -5358,7 +5609,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "只用于描述刚认识时非常合拍，常搭配 right away / immediately。",
       "tier": "scene",
-      "rank": 252
+      "rank": 252,
+      "nativeZh": "我们一见如故。"
     },
     {
       "id": 80,
@@ -5379,7 +5631,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "也可以说 turn in，两个在美式英语中都极高频。",
       "tier": "scene",
-      "rank": 253
+      "rank": 253,
+      "nativeZh": "我最晚周五前得交报告。"
     },
     {
       "id": 82,
@@ -5400,7 +5653,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "熟人久别重逢的固定寒暄，语法看似松散但欧美极其常用，重音在 long 和 see。",
       "tier": "scene",
-      "rank": 254
+      "rank": 254,
+      "nativeZh": "哇，汤姆！好久不见！"
     },
     {
       "id": 84,
@@ -5421,7 +5675,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "grab a 连读成 gra-ba，指轻松吃顿便饭而非正式大餐，约饭用它最不显拘束。",
       "tier": "scene",
-      "rank": 255
+      "rank": 255,
+      "nativeZh": "看完电影要不要去吃点东西？"
     },
     {
       "id": 86,
@@ -5442,7 +5697,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "常与 take a 搭配，委婉推掉邀约同时表达诚意想改期，比直接拒绝礼貌得多。",
       "tier": "scene",
-      "rank": 256
+      "rank": 256,
+      "nativeZh": "我今晚忙得要死，能改天再约吗？"
     },
     {
       "id": 87,
@@ -5463,7 +5719,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "表示爽快答应参加，反义表达是 count me out；口语中 count 的 t 常常弱化不爆破。",
       "tier": "scene",
-      "rank": 257
+      "rank": 257,
+      "nativeZh": "这周末去海边玩？算我一个！"
     },
     {
       "id": 88,
@@ -5484,7 +5741,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "用于初次见面或气氛拘谨时缓解尴尬，break the 连读自然，the 在 ice 前读 /ði/。",
       "tier": "scene",
-      "rank": 258
+      "rank": 258,
+      "nativeZh": "他一上来就讲了个笑话来打破僵局。"
     },
     {
       "id": 90,
@@ -5505,7 +5763,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 visit 随性得多，暗示停留时间短且顺路，后面既能接人住处也能接具体地点。",
       "tier": "scene",
-      "rank": 259
+      "rank": 259,
+      "nativeZh": "我下班后顺路去你家把钥匙放那儿。"
     },
     {
       "id": 91,
@@ -5526,7 +5785,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "带点轻松随意的语气，常用于临时加入别人的计划；tag along 连读为 ta-galong。",
       "tier": "scene",
-      "rank": 260
+      "rank": 260,
+      "nativeZh": "介意我跟你一起去农贸市场吗？"
     },
     {
       "id": 92,
@@ -5547,7 +5807,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "常用来表达问候或顺便照看，三个词快速连读成 che-ki-non，听力里容易听成一串。",
       "tier": "scene",
-      "rank": 261
+      "rank": 261,
+      "nativeZh": "我就是想问候一下，看看你感觉怎么样。"
     },
     {
       "id": 93,
@@ -5568,7 +5829,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "指并非因为吵架，而是随时间、距离或生活变化自然疏远，语气平和客观。",
       "tier": "scene",
-      "rank": 262
+      "rank": 262,
+      "nativeZh": "我们大学时是最好的朋友，不过后来渐渐疏远了。"
     },
     {
       "id": 96,
@@ -5589,7 +5851,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "中间常加 hard 表示深深爱上，即 fall hard for；注意也有“上当受骗”的意思，看语境。",
       "tier": "scene",
-      "rank": 263
+      "rank": 263,
+      "nativeZh": "他们一聊上天，他就喜欢上她了。"
     },
     {
       "id": 97,
@@ -5610,7 +5873,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "后常接 with someone，代词必须放中间如 set me up；口语中 set 的 t 常弱化。",
       "tier": "scene",
-      "rank": 264
+      "rank": 264,
+      "nativeZh": "我表姐想撮合我和她的邻居。"
     },
     {
       "id": 100,
@@ -5631,7 +5895,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "口语里更常说 I've got your back 或 I got your back，表达铁哥们般的绝对支持。",
       "tier": "scene",
-      "rank": 265
+      "rank": 265,
+      "nativeZh": "别担心这次会议，我永远挺你。"
     },
     {
       "id": 103,
@@ -5652,7 +5917,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "专指去车站、机场或门口送行，代词放中间如 see him off，常带温暖不舍的语气。",
       "tier": "scene",
-      "rank": 266
+      "rank": 266,
+      "nativeZh": "全家人一起去机场给她送行。"
     },
     {
       "id": 104,
@@ -5673,7 +5939,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "客人告辞时主人的礼貌表达，walk you 连读时 k+y 轻柔过渡，显得体贴周到。",
       "tier": "scene",
-      "rank": 267
+      "rank": 267,
+      "nativeZh": "等一下，我送你到车旁。"
     },
     {
       "id": 106,
@@ -5694,7 +5961,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美办派对几乎不说 hold a party，地道固定搭配就是 throw a party，连读成 throw-wa。",
       "tier": "scene",
-      "rank": 268
+      "rank": 268,
+      "nativeZh": "我们要给妈妈办个六十岁惊喜派对。"
     },
     {
       "id": 107,
@@ -5715,7 +5983,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "指比平时穿得体面正式，相反穿得随便叫 dress down；连读时 dress up 读作 dre-sup。",
       "tier": "scene",
-      "rank": 269
+      "rank": 269,
+      "nativeZh": "今晚吃饭需要穿正式点吗，还是随便穿就行？"
     },
     {
       "id": 108,
@@ -5736,7 +6005,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美不说 go AA，聚餐平摊最地道的是 split the bill 或 split the check，餐厅点单必备。",
       "tier": "scene",
-      "rank": 270
+      "rank": 270,
+      "nativeZh": "我们直接平摊账单吧？"
     },
     {
       "id": 109,
@@ -5757,7 +6027,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "简短大方的请客表达，也常说 it's on me；my treat 语调轻松，适合朋友间互相请客。",
       "tier": "scene",
-      "rank": 271
+      "rank": 271,
+      "nativeZh": "把钱包收起来，今晚这顿我请。"
     },
     {
       "id": 111,
@@ -5778,7 +6049,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "极具美式热情的赞美口头禅，to 常弱读成 /də/，听起来像 way-da-go。",
       "tier": "scene",
-      "rank": 272
+      "rank": 272,
+      "nativeZh": "你一次就考过驾照了？太牛了！"
     },
     {
       "id": 113,
@@ -5799,7 +6071,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "夸衣服、发型或生活方式衬托某人气质时很自然，比 fit 更强调风格与气质相配。",
       "tier": "scene",
-      "rank": 273
+      "rank": 273,
+      "nativeZh": "这个短发造型真的很适合你！"
     },
     {
       "id": 115,
@@ -5820,7 +6093,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "道歉后顺带提补偿的高情商搭配，make it up to 常连读飞快，听起来像 may-ki-dup-to。",
       "tier": "scene",
-      "rank": 274
+      "rank": 274,
+      "nativeZh": "真抱歉错过了你的演出，让我好好补偿你一下。"
     },
     {
       "id": 116,
@@ -5841,7 +6115,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "用于化解小矛盾或拒绝别人后缓和气氛，表示彼此都不芥蒂，社交润滑剂。",
       "tier": "scene",
-      "rank": 275
+      "rank": 275,
+      "nativeZh": "我知道我们刚才意见不合，别往心里去，好吗？"
     },
     {
       "id": 119,
@@ -5862,7 +6137,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "回应感谢时地道又礼貌，口语中 don't 的 t 不爆破，mention it 连读成 men-shə-nit。",
       "tier": "scene",
-      "rank": 276
+      "rank": 276,
+      "nativeZh": "太感谢你捎我一程了！——客气什么。"
     },
     {
       "id": 122,
@@ -5883,7 +6159,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "注意 company 在这里指“陪伴”而非“公司”，没有冠词 a，直接说 keep me company。",
       "tier": "scene",
-      "rank": 277
+      "rank": 277,
+      "nativeZh": "你等的时候，介意我坐这儿陪你吗？"
     },
     {
       "id": 123,
@@ -5904,7 +6181,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "专指晚辈在样貌、脾气或习惯上随长辈，不能反过来说父母 take after 孩子。",
       "tier": "scene",
-      "rank": 278
+      "rank": 278,
+      "nativeZh": "你儿子性格真的很像他爸爸。"
     },
     {
       "id": 126,
@@ -5925,7 +6203,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 grow apart 冲突更强，指因为争执而决裂；英美都常用，后常接 over 说明导火索。",
       "tier": "scene",
-      "rank": 279
+      "rank": 279,
+      "nativeZh": "她因为房租没交的事跟室友闹翻了。"
     },
     {
       "id": 128,
@@ -5946,7 +6225,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "常用于约会或重要约定中对方失约且没提前打招呼，被动语态 get stood up 极常见。",
       "tier": "scene",
-      "rank": 280
+      "rank": 280,
+      "nativeZh": "我在餐厅等了一个小时——我觉得他放我鸽子了。"
     },
     {
       "id": 129,
@@ -5967,7 +6247,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "现代社交和恋爱聊天里的超高频动词，指毫无交代就彻底不回信息，像幽灵一样消失。",
       "tier": "scene",
-      "rank": 281
+      "rank": 281,
+      "nativeZh": "我们约会过两次，感觉挺好的，结果他直接把我拉黑消失了。"
     },
     {
       "id": 130,
@@ -5988,7 +6269,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 contact 随性年轻得多，多指发短信或社交软件联系；hit me up 中 hit 的 t 弱化。",
       "tier": "scene",
-      "rank": 282
+      "rank": 282,
+      "nativeZh": "下次来芝加哥记得联系我！"
     },
     {
       "id": 131,
@@ -6009,7 +6291,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "日常聊手机沟通必用，同理打电话回拨叫 call someone back，代词永远夹在中间。",
       "tier": "scene",
-      "rank": 283
+      "rank": 283,
+      "nativeZh": "抱歉昨晚忘了回你信息！"
     },
     {
       "id": 134,
@@ -6030,7 +6313,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 I agree 更亲切有共鸣感，常接 on that 或 on + 话题；口语里 I'm 弱读成 /əm/。",
       "tier": "scene",
-      "rank": 284
+      "rank": 284,
+      "nativeZh": "这点我同意，居家办公省了好多时间。"
     },
     {
       "id": 135,
@@ -6051,7 +6335,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "字面是“不能更同意了”，实际表极度赞成；口语常省略主语 I，couldn't 的 t 吞音。",
       "tier": "scene",
-      "rank": 285
+      "rank": 285,
+      "nativeZh": "睡个好觉比什么都强——我太赞同了。"
     },
     {
       "id": 140,
@@ -6072,7 +6357,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "英美都很爱用的夸赞词，指判断、描述或味道分毫不差；spot on 连读成 spo-ton。",
       "tier": "scene",
-      "rank": 286
+      "rank": 286,
+      "nativeZh": "你模仿我们经理真是模仿得太像了！"
     },
     {
       "id": 144,
@@ -6093,7 +6379,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "高情商委婉反对句式，不直接顶撞对方，后面常顺接自己的温和看法，语调平缓。",
       "tier": "scene",
-      "rank": 287
+      "rank": 287,
+      "nativeZh": "考试难得离谱吗？——倒也不至于吧。"
     },
     {
       "id": 150,
@@ -6114,7 +6401,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "用来补充细节或轻微纠正对方猜测，matter of 常快速弱读成 ma-de-rəv，听感很流畅。",
       "tier": "scene",
-      "rank": 288
+      "rank": 288,
+      "nativeZh": "你去过那家咖啡馆吗？——说起来，我刚从那儿回来！"
     },
     {
       "id": 151,
@@ -6135,7 +6423,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "常搭配 just 说成 just to be clear，用于确认关键细节或提前避免误解，沟通极实用。",
       "tier": "scene",
-      "rank": 289
+      "rank": 289,
+      "nativeZh": "先说清楚，你不是要我周日加班吧？"
     },
     {
       "id": 154,
@@ -6156,7 +6445,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "表达清晰立场时非常自然，way I 之间平滑过渡，常在提出理性分析前使用。",
       "tier": "scene",
-      "rank": 290
+      "rank": 290,
+      "nativeZh": "依我看，试试看也没什么损失。"
     },
     {
       "id": 156,
@@ -6177,7 +6467,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "被对方一句话点醒、突然反应过来时脱口而出，that you 易连读成 tha-tchu。",
       "tier": "scene",
-      "rank": 291
+      "rank": 291,
+      "nativeZh": "经你这么一提，厨房确实有点怪味。"
     },
     {
       "id": 160,
@@ -6198,7 +6489,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "口语总结收尾时比 in conclusion 自然得多，三个词连读顺滑，听起来像 aw-li-nall。",
       "tier": "scene",
-      "rank": 292
+      "rank": 292,
+      "nativeZh": "虽然下了点雨，但总的来说，我们周末过得棒极了。"
     },
     {
       "id": 161,
@@ -6219,7 +6511,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "表达“绝大多数情况如此，不排除少数例外”，说话留有余地，比 mostly 更具口语节奏感。",
       "tier": "scene",
-      "rank": 293
+      "rank": 293,
+      "nativeZh": "总体来说，我的邻居们都挺安静的。"
     },
     {
       "id": 163,
@@ -6240,7 +6533,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "解释原因时超自然的开头，后面常配 for another，就算只说一个理由也能单独使用。",
       "tier": "scene",
-      "rank": 294
+      "rank": 294,
+      "nativeZh": "我不想搬去那儿——首先，那边的冬天冷得要命。"
     },
     {
       "id": 166,
@@ -6261,7 +6555,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "说到一半灵机一动提出更优方案时脱口而出，常接在 or 后面，美式口语里极其高频。",
       "tier": "scene",
-      "rank": 295
+      "rank": 295,
+      "nativeZh": "你可以把文件发我邮箱——或者干脆直接放进共享文件夹里，这样更省事。"
     },
     {
       "id": 169,
@@ -6282,7 +6577,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "不确定但想给个合理推断时的常用起手式，guess is 连读成 gue-siz，语气自然不武断。",
       "tier": "scene",
-      "rank": 296
+      "rank": 296,
+      "nativeZh": "我猜他是忘了查语音信箱。"
     },
     {
       "id": 170,
@@ -6303,7 +6599,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "强调没查资料、纯凭脑袋里第一反应估算，既防说错留余地，又是播客采访超高频表达。",
       "tier": "scene",
-      "rank": 297
+      "rank": 297,
+      "nativeZh": "我随口一猜，大概四十美元左右吧。"
     },
     {
       "id": 174,
@@ -6324,7 +6621,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 interrupt 听起来友好积极得多，开会或聊天想礼貌插话时说 Sorry to jump in 超实用。",
       "tier": "scene",
-      "rank": 298
+      "rank": 298,
+      "nativeZh": "不好意思插一句，你们刚才是说火车晚点了吗？"
     },
     {
       "id": 175,
@@ -6345,7 +6643,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "可指礼貌打断（Sorry to cut in），也指不礼貌插嘴或插队；cut in 连读成 cu-din。",
       "tier": "scene",
-      "rank": 299
+      "rank": 299,
+      "nativeZh": "很抱歉打断一下，但我们时间不多了。"
     },
     {
       "id": 177,
@@ -6366,7 +6665,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "聊天说到一半突然卡壳忘词的绝配表达，把思绪比作一列火车，画面感十足且超高频。",
       "tier": "scene",
-      "rank": 300
+      "rank": 300,
+      "nativeZh": "等一下，刚才那声刺耳的警笛把我思路打断了。"
     },
     {
       "id": 182,
@@ -6387,7 +6687,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "准备吐露真心话或有点不好意思的实情时用，口语里 tell you 常轻滑连读成 tell-ya。",
       "tier": "scene",
-      "rank": 301
+      "rank": 301,
+      "nativeZh": "老实说，打这个电话前我挺紧张的。"
     },
     {
       "id": 185,
@@ -6408,7 +6709,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "sleep on it 三个词紧密连读成 slee-po-nit，婉拒当场拍板时说这句最体面。",
       "tier": "scene",
-      "rank": 302
+      "rank": 302,
+      "nativeZh": "谢谢你的提议——让我考虑一晚，明天再给你答复。"
     },
     {
       "id": 186,
@@ -6429,7 +6731,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "pros and cons 里 and 常弱读成 n，听起来像 pro-zn-cons，做选择时高频使用。",
       "tier": "scene",
-      "rank": 303
+      "rank": 303,
+      "nativeZh": "换工作前，我们得先权衡一下利弊。"
     },
     {
       "id": 189,
@@ -6450,7 +6753,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "连读成 pla-na-head，比 make a plan in advance 简洁顺口得多。",
       "tier": "scene",
-      "rank": 304
+      "rank": 304,
+      "nativeZh": "想买到便宜机票，真的得提前规划。"
     },
     {
       "id": 190,
@@ -6471,7 +6775,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "map out 连读为 ma-pout，既可用于规划旅行路线，也常用于拆解项目步骤。",
       "tier": "scene",
-      "rank": 305
+      "rank": 305,
+      "nativeZh": "咱们坐下来，把自驾游的路线好好规划一下。"
     },
     {
       "id": 191,
@@ -6492,7 +6797,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "暗含“经过一番比较犹豫后才拍板”，注意区别于 settle for（无奈将就）。",
       "tier": "scene",
-      "rank": 306
+      "rank": 306,
+      "nativeZh": "看了十套公寓后，我们终于定了这一套。"
     },
     {
       "id": 192,
@@ -6513,7 +6819,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "口语极常用 think it/this through，强调从头到尾把后果想明白，别冲动。",
       "tier": "scene",
-      "rank": 307
+      "rank": 307,
+      "nativeZh": "我觉得你这事没考虑周全。"
     },
     {
       "id": 193,
@@ -6534,7 +6841,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "right in 连读成 righ-tin，美音 t 弹舌，开会或播客直奔主题时的万能开场。",
       "tier": "scene",
-      "rank": 308
+      "rank": 308,
+      "nativeZh": "时间紧迫，咱们直接切入正题吧。"
     },
     {
       "id": 194,
@@ -6555,7 +6863,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "形容推开第一步让事情滚动起来，后接具体事项时常用介词 on。",
       "tier": "scene",
-      "rank": 309
+      "rank": 309,
+      "nativeZh": "我今天就把邀请发出去，先把这事启动起来。"
     },
     {
       "id": 196,
@@ -6576,7 +6885,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "多带贬义，指牺牲质量或跳过步骤来省时省钱，cut 中的 t 常发喉塞音不爆破。",
       "tier": "scene",
-      "rank": 310
+      "rank": 310,
+      "nativeZh": "一眼就能看出，承包商刷漆时偷工减料了。"
     },
     {
       "id": 197,
@@ -6597,7 +6907,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "wing it 连读成 wing-ngit，超地道口语，比 improvise 听起来轻松随性得多。",
       "tier": "scene",
-      "rank": 311
+      "rank": 311,
+      "nativeZh": "我没时间排练，待会儿就临场发挥吧。"
     },
     {
       "id": 198,
@@ -6618,7 +6929,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "也可以不带 with 直接说 make do，表示“先将就一下”，k 在 d 前常失去爆破。",
       "tier": "scene",
-      "rank": 312
+      "rank": 312,
+      "nativeZh": "黄油用完了，我们只好用橄榄油凑合一下。"
     },
     {
       "id": 200,
@@ -6639,7 +6951,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "shortcut 本身可数，既指物理抄近道，也指学习或工作中的省事捷径。",
       "tier": "scene",
-      "rank": 313
+      "rank": 313,
+      "nativeZh": "为了避开堵车，我们从公园抄了近路。"
     },
     {
       "id": 201,
@@ -6660,7 +6973,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美日常依然高频使用，语速快时 with one 常弱读连成 wi-thwun。",
       "tier": "scene",
-      "rank": 314
+      "rank": 314,
+      "nativeZh": "骑车上班让我能一举两得。"
     },
     {
       "id": 203,
@@ -6681,7 +6995,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "区别于 follow up（跟进），它强调有始有终，常与 on 或 with 搭配。",
       "tier": "scene",
-      "rank": 315
+      "rank": 315,
+      "nativeZh": "他点子很多，但很少坚持做完。"
     },
     {
       "id": 205,
@@ -6702,7 +7017,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "三个词连读成 kee-pa-tit，美音中间 t 弹舌，鼓励别人“别停、继续干”超地道。",
       "tier": "scene",
-      "rank": 316
+      "rank": 316,
+      "nativeZh": "你的发音进步好大，继续加油！"
     },
     {
       "id": 207,
@@ -6723,7 +7039,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "源自拳击赛教练扔白毛巾认输，比 give up 更生动，带有“折腾累了决定放弃”的画面感。",
       "tier": "scene",
-      "rank": 317
+      "rank": 317,
+      "nativeZh": "失败了三次之后，我都准备认输放弃了。"
     },
     {
       "id": 208,
@@ -6744,7 +7061,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "back out 连读成 ba-kout，后接具体事情或约定用介词 of，指退出已答应的事。",
       "tier": "scene",
-      "rank": 318
+      "rank": 318,
+      "nativeZh": "她在最后一刻临时退出了这趟旅行。"
     },
     {
       "id": 210,
@@ -6765,7 +7083,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "all out 连读成 al-lout，不仅指拼尽全力，也常形容办派对、送礼时特别舍得花心思。",
       "tier": "scene",
-      "rank": 319
+      "rank": 319,
+      "nativeZh": "我们邻居每年万圣节都特别用心布置，全力以赴。"
     },
     {
       "id": 212,
@@ -6786,7 +7105,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "连读成 fik-sup，除了修房子和收拾屋子，fix sb up with 还是“牵线撮合”。",
       "tier": "scene",
-      "rank": 320
+      "rank": 320,
+      "nativeZh": "他们买了一栋老房子，自己动手翻修了一下。"
     },
     {
       "id": 213,
@@ -6807,7 +7127,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "patch things up 专指“修补裂痕、重归于好”，比 repair a relationship 自然。",
       "tier": "scene",
-      "rank": 321
+      "rank": 321,
+      "nativeZh": "我们用强力胶带把帐篷上的破洞补上了。"
     },
     {
       "id": 214,
@@ -6828,7 +7149,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "美音 iron 读 eye-ern，喻指“熨平小褶皱”，常接 details 或 kinks。",
       "tier": "scene",
-      "rank": 322
+      "rank": 322,
+      "nativeZh": "我们只需要把合同里的几个细节再敲定顺一下。"
     },
     {
       "id": 216,
@@ -6849,7 +7171,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "straighten 中间 t 喉塞音化读 straigh-en，处理账单或流程出错超常用。",
       "tier": "scene",
-      "rank": 323
+      "rank": 323,
+      "nativeZh": "我得给银行打个电话，把这个账单错误理清楚。"
     },
     {
       "id": 217,
@@ -6870,7 +7193,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "连读成 swa-pout，搭配 swap out A for B（把 A 换成 B），比 replace 口语。",
       "tier": "scene",
-      "rank": 324
+      "rank": 324,
+      "nativeZh": "这个食谱里，你可以直接用蜂蜜代替糖。"
     },
     {
       "id": 218,
@@ -6891,7 +7215,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "连读成 swit-cho-ver，加个 over 更有“从旧方案彻底转向新方案”的感觉。",
       "tier": "scene",
-      "rank": 325
+      "rank": 325,
+      "nativeZh": "我们整个办公室上个月都换用 Teams 了。"
     },
     {
       "id": 221,
@@ -6912,7 +7237,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "slip up 连读成 sli-pup，强调无心之失或小失误，语气比 screw up 温和许多。",
       "tier": "scene",
-      "rank": 326
+      "rank": 326,
+      "nativeZh": "嘿，谁都有出错的时候，别放在心上。"
     },
     {
       "id": 227,
@@ -6933,7 +7259,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "run it by 连读成 ru-nit-by，职场和家庭商量事情都超级自然，毫不生硬。",
       "tier": "scene",
-      "rank": 327
+      "rank": 327,
+      "nativeZh": "发出去之前，先让我给老板过目一下。"
     },
     {
       "id": 230,
@@ -6954,7 +7281,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "连读成 hol-do-fon，后接名词或动名词 -ing，语气比 delay 轻松随意。",
       "tier": "scene",
-      "rank": 328
+      "rank": 328,
+      "nativeZh": "我想等降价了再买新手机。"
     },
     {
       "id": 231,
@@ -6975,7 +7303,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "size up 连读成 sai-zup，形容快速估算对手实力、局势难易或新人的分量。",
       "tier": "scene",
-      "rank": 329
+      "rank": 329,
+      "nativeZh": "他迅速环顾四周，打量了一下房间里的情况。"
     },
     {
       "id": 232,
@@ -6996,7 +7325,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "测评视频和日常对比好坏超高频，stack up 连读成 sta-kup，常用于问句或否定句。",
       "tier": "scene",
-      "rank": 330
+      "rank": 330,
+      "nativeZh": "这款平价相机跟专业版比起来怎么样？"
     },
     {
       "id": 234,
@@ -7017,7 +7347,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "专指“以前学过但有点生疏，现在快速温习”，brush up on 连读成 bru-shu-pon。",
       "tier": "scene",
-      "rank": 331
+      "rank": 331,
+      "nativeZh": "去巴黎旅游前，我真得赶紧恶补一下法语。"
     },
     {
       "id": 237,
@@ -7038,7 +7369,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "英美都很常用的兴奋表达，常搭配 about 或 when 从句，比 very happy 生动得多。",
       "tier": "scene",
-      "rank": 332
+      "rank": 332,
+      "nativeZh": "收到录用通知时，她高兴坏了。"
     },
     {
       "id": 238,
@@ -7059,7 +7391,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "常简说 I'm so pumped!，pumped up 连读成 pump-tup，美式口语超高频。",
       "tier": "scene",
-      "rank": 333
+      "rank": 333,
+      "nativeZh": "我对今晚的演唱会超级期待！"
     },
     {
       "id": 241,
@@ -7080,7 +7413,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "cloud nine 里 d 在 n 前常弱化失爆，多形容获得人生喜事后的持续幸福感。",
       "tier": "scene",
-      "rank": 334
+      "rank": 334,
+      "nativeZh": "自从通过律师资格考试后，他一直乐得跟在云端似的。"
     },
     {
       "id": 242,
@@ -7101,7 +7435,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "lighten up 连读成 ligh-te-nup，劝熟人别太较真时很好用，注意语气要带点笑意。",
       "tier": "scene",
-      "rank": 335
+      "rank": 335,
+      "nativeZh": "得了吧，放轻松点——就开个玩笑而已！"
     },
     {
       "id": 243,
@@ -7122,7 +7457,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "形容别只盯着烦心事，多看看自己已经拥有的好运气，欧美日常谈心态很常用。",
       "tier": "scene",
-      "rank": 336
+      "rank": 336,
+      "nativeZh": "工作是挺忙乱的，不过大家平平安安的我就很知足了。"
     },
     {
       "id": 244,
@@ -7143,7 +7479,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "安慰别人倒霉时高频开场白，后面常紧跟 at least（起码……）引出好消息。",
       "tier": "scene",
-      "rank": 337
+      "rank": 337,
+      "nativeZh": "往好的一面想——至少我们不用冒雨通勤。"
     },
     {
       "id": 245,
@@ -7164,7 +7501,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "连读成 o-nedge，搭配 be / put sb on edge，精准形容一触即发的焦虑。",
       "tier": "scene",
-      "rank": 338
+      "rank": 338,
+      "nativeZh": "大家都在等公司的公告，心里都绷着一根弦。"
     },
     {
       "id": 246,
@@ -7185,7 +7523,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "并非真的脚冷，而是大事临头突然胆怯发怵，常见于结婚、辞职、创业、表白前。",
       "tier": "scene",
-      "rank": 339
+      "rank": 339,
+      "nativeZh": "就在签店铺租约前，他临阵退缩了。"
     },
     {
       "id": 247,
@@ -7206,7 +7545,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "最常用于否定句 Don't lose sleep over it，安慰人“别为这破事纠结失眠”。",
       "tier": "scene",
-      "rank": 340
+      "rank": 340,
+      "nativeZh": "别为一封内部邮件里的小错别字失眠了。"
     },
     {
       "id": 248,
@@ -7227,7 +7567,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "口语常简说 I've got butterflies，既可指上台发怵，也可指约会前甜蜜的小鹿乱撞。",
       "tier": "scene",
-      "rank": 341
+      "rank": 341,
+      "nativeZh": "我上台演讲前还是会心里直打鼓。"
     },
     {
       "id": 249,
@@ -7248,7 +7589,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "weight off 连读 weigh-toff，也常说 off my chest，表彻底卸下重担。",
       "tier": "scene",
-      "rank": 342
+      "rank": 342,
+      "nativeZh": "把税报完之后，我心里一块大石头总算落地了。"
     },
     {
       "id": 250,
@@ -7269,7 +7611,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "动词 breathe 读长音 /briːð/，sigh 中 gh 不发音，sigh of 连读 sai-yov。",
       "tier": "scene",
-      "rank": 343
+      "rank": 343,
+      "nativeZh": "飞机终于落地时，大家都松了一口气。"
     },
     {
       "id": 251,
@@ -7290,7 +7633,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "也极常用被动 get all worked up（气炸/急坏），worked up 连读成 work-tup。",
       "tier": "scene",
-      "rank": 344
+      "rank": 344,
+      "nativeZh": "结果还没出来呢，别自己先吓自己。"
     },
     {
       "id": 255,
@@ -7311,7 +7655,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "像高压锅放气一样释放郁闷，口语常在中间加 some 说 blow off some steam。",
       "tier": "scene",
-      "rank": 345
+      "rank": 345,
+      "nativeZh": "工作上忙活了糟心的一天后，我去健身房发泄一下。"
     },
     {
       "id": 256,
@@ -7332,7 +7677,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "指忍无可忍突然爆发，比 get angry 更有“压不住火气失控”的画面感。",
       "tier": "scene",
-      "rank": 346
+      "rank": 346,
+      "nativeZh": "我很少见他发脾气，所以这次肯定不是小事。"
     },
     {
       "id": 257,
@@ -7353,7 +7699,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "snap at 连读成 sna-pat，精准形容那种突然、短促、带刺儿的回怼或发火。",
       "tier": "scene",
-      "rank": 347
+      "rank": 347,
+      "nativeZh": "喂，别冲我发火，我也是想帮忙！"
     },
     {
       "id": 260,
@@ -7374,7 +7721,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "what a 连读 wha-da，完整版是 a pain in the neck，吐槽烦心事超顺嘴。",
       "tier": "scene",
-      "rank": 348
+      "rank": 348,
+      "nativeZh": "什么，我们得寄纸质表格？天哪，好麻烦！"
     },
     {
       "id": 262,
@@ -7395,7 +7743,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "像逆着猫毛撸一样让人膈应，委婉表达“莫名觉得某人/某句话不舒服”时特别地道。",
       "tier": "scene",
-      "rank": 349
+      "rank": 349,
+      "nativeZh": "我也说不上来具体哪里不对，但他那句话让我心里很不舒服。"
     },
     {
       "id": 263,
@@ -7416,7 +7765,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "常说 I'm kicking myself for... 或 I could kick myself，懊悔感拉满。",
       "tier": "scene",
-      "rank": 350
+      "rank": 350,
+      "nativeZh": "我真恨不得扇自己一巴掌，当初票便宜的时候怎么没买呢。"
     },
     {
       "id": 264,
@@ -7437,7 +7787,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "常搭 over/about，安慰内耗的朋友说 Don't beat yourself up 很暖心。",
       "tier": "scene",
-      "rank": 351
+      "rank": 351,
+      "nativeZh": "嘿，别自责了——这种事谁都可能遇上。"
     },
     {
       "id": 265,
@@ -7458,7 +7809,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "字面“把脚塞进嘴里”，专指不小心说了戳人痛处或超尴尬的话，自嘲神句。",
       "tier": "scene",
-      "rank": 352
+      "rank": 352,
+      "nativeZh": "唉，我今晚吃饭时真是说错话了。"
     },
     {
       "id": 266,
@@ -7479,7 +7831,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "几乎只用于否定 never live it/that down，live it 连读 li-vit，社死必备。",
       "tier": "scene",
-      "rank": 353
+      "rank": 353,
+      "nativeZh": "这下我可永远洗不清了——朋友们都已经把视频存下来了。"
     },
     {
       "id": 267,
@@ -7500,7 +7853,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "out of 口语常缩读成 ou-da，形容和周围环境气场不合的局促感，比 awkward 更精准。",
       "tier": "scene",
-      "rank": 354
+      "rank": 354,
+      "nativeZh": "大家都穿着西装，我穿条牛仔裤感觉格格不入。"
     },
     {
       "id": 268,
@@ -7521,7 +7875,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "laugh it off 连读成 la-fi-toff，体现洒脱不较真、用幽默化解尴尬的高情商心态。",
       "tier": "scene",
-      "rank": 355
+      "rank": 355,
+      "nativeZh": "他在楼梯上绊了一跤，不过自己笑笑就过去了。"
     },
     {
       "id": 271,
@@ -7542,7 +7897,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "caught off 连读 caugh-toff，主动 catch sb 和被动 be caught off guard 都常用。",
       "tier": "scene",
-      "rank": 356
+      "rank": 356,
+      "nativeZh": "他突然这么一问，彻底把我问懵了。"
     },
     {
       "id": 272,
@@ -7563,7 +7919,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "多用被动 be taken aback by，连读成 tay-ke-na-back，偏意外震惊。",
       "tier": "scene",
-      "rank": 357
+      "rank": 357,
+      "nativeZh": "老实说，她的语气让我有点吃惊。"
     },
     {
       "id": 274,
@@ -7584,7 +7941,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "at a 连读成 a-da，既可用于感动惊喜到哽咽，也可用于看到离谱场面彻底无语。",
       "tier": "scene",
-      "rank": 358
+      "rank": 358,
+      "nativeZh": "我真不知道该说什么好了——太谢谢你们大家了！"
     },
     {
       "id": 277,
@@ -7605,7 +7963,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "sweat it 连读 swea-dit，比 No problem 更贴心，专门化解对方的愧疚。",
       "tier": "scene",
-      "rank": 359
+      "rank": 359,
+      "nativeZh": "就五块钱的事，真的别放在心上。"
     },
     {
       "id": 279,
@@ -7626,7 +7985,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "字面“把灰尘掸掉”，brush it off 连读成 bru-shi-toff，形容心理强大、不内耗。",
       "tier": "scene",
-      "rank": 360
+      "rank": 360,
+      "nativeZh": "他说话挺无礼的，但她没往心里去，一笑置之。"
     },
     {
       "id": 280,
@@ -7647,7 +8007,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "既可对别人说“振作/稳住”，也常说 pull myself together 自勉收拾崩溃情绪。",
       "tier": "scene",
-      "rank": 361
+      "rank": 361,
+      "nativeZh": "深吸一口气，振作起来——你可以的。"
     },
     {
       "id": 281,
@@ -7668,7 +8029,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "end of the 常弱读连成 en-do-the，安慰焦虑或自责的人“放宽心没大事”的经典句。",
       "tier": "scene",
-      "rank": 362
+      "rank": 362,
+      "nativeZh": "嘿，驾照考挂一次又不是世界末日。"
     },
     {
       "id": 288,
@@ -7689,7 +8051,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "强调非主观计划、迷迷糊糊打盹，doze-off 连读极顺滑，常见于看剧或坐车场景。",
       "tier": "scene",
-      "rank": 363
+      "rank": 363,
+      "nativeZh": "看电影的时候我肯定是打了个盹。"
     },
     {
       "id": 290,
@@ -7710,7 +8073,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "晚上结束聚会、追剧或家务准备休息时最地道的收尾句，call-it-a 连读成流畅的一串音。",
       "tier": "scene",
-      "rank": 364
+      "rank": 364,
+      "nativeZh": "我累坏了，今天就到这儿吧，先睡了。"
     },
     {
       "id": 291,
@@ -7731,7 +8095,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 wash my face 更体面，涵盖洗漱、补妆和换衣；连读作 freshe-nup。",
       "tier": "scene",
-      "rank": 365
+      "rank": 365,
+      "nativeZh": "给我五分钟，晚饭前我先去洗漱整理一下。"
     },
     {
       "id": 292,
@@ -7752,7 +8117,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "冬天叮嘱人保暖的头号地道短语，自带“里三层外三层裹紧”的画面感，bundle-up 连读。",
       "tier": "scene",
-      "rank": 366
+      "rank": 366,
+      "nativeZh": "一定要多穿点——外面冷透了。"
     },
     {
       "id": 293,
@@ -7773,7 +8139,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "专指试穿衣物，代词必须放中间（try it on），区别于试用体验的 try out。",
       "tier": "scene",
-      "rank": 367
+      "rank": 367,
+      "nativeZh": "我能试穿一下这件夹克吗？"
     },
     {
       "id": 294,
@@ -7794,7 +8161,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "拉上拉链用 zip up，拉开用 unzip；连读作 zi-pup，出门穿外套高频。",
       "tier": "scene",
-      "rank": 368
+      "rank": 368,
+      "nativeZh": "把外套拉链拉上，外面风特别大。"
     },
     {
       "id": 296,
@@ -7815,7 +8183,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "侧重杂物归位弄整齐，比大扫除轻量；tidy up 连读中间常带轻 /j/ 音。",
       "tier": "scene",
-      "rank": 369
+      "rank": 369,
+      "nativeZh": "趁他们还没到，我先把客厅收拾一下。"
     },
     {
       "id": 300,
@@ -7836,7 +8205,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "专指擦拭台面、桌子、健身器械等平整表面，比单纯说 clean 更精准有画面感。",
       "tier": "scene",
-      "rank": 370
+      "rank": 370,
+      "nativeZh": "做完饭我会把厨房台面擦干净的。"
     },
     {
       "id": 301,
@@ -7857,7 +8227,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "美式多指饭前洗手洗脸，英式常指洗碗；wash-up 连读清晰，注意结合语境分辨。",
       "tier": "scene",
-      "rank": 371
+      "rank": 371,
+      "nativeZh": "去洗洗手，晚饭马上就好了。"
     },
     {
       "id": 303,
@@ -7878,7 +8249,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "拔插头用 unplug；plug in 连读作 plu-gin，找插座充手机电脑必说。",
       "tier": "scene",
-      "rank": 372
+      "rank": 372,
+      "nativeZh": "我笔记本电脑快没电了，哪儿能插电？"
     },
     {
       "id": 307,
@@ -7899,7 +8271,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 rain heavily 地道得多，口语常简说 It's pouring，表倾盆大雨。",
       "tier": "scene",
-      "rank": 373
+      "rank": 373,
+      "nativeZh": "拿把伞，外面正下着瓢泼大雨呢。"
     },
     {
       "id": 308,
@@ -7920,7 +8293,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "自驾游出发或做客告辞回家都爱用，美音里 hit 的 t 常失去爆破，听感紧凑利落。",
       "tier": "scene",
-      "rank": 374
+      "rank": 374,
+      "nativeZh": "天不早了，咱们最好赶紧出发吧。"
     },
     {
       "id": 311,
@@ -7941,7 +8315,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "指车开到目的地门口稳稳停住，pull-up 连读流畅；坐车或等网约车到门口时高频出现。",
       "tier": "scene",
-      "rank": 375
+      "rank": 375,
+      "nativeZh": "我们叫的 Uber 刚好在外面停下来了。"
     },
     {
       "id": 312,
@@ -7962,7 +8337,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "与 pull in（驶入）相对，出车位、进主路或火车离站都用它，连读 pul-lout。",
       "tier": "scene",
-      "rank": 376
+      "rank": 376,
+      "nativeZh": "小心——那辆白色 SUV 正准备开出来。"
     },
     {
       "id": 317,
@@ -7983,7 +8359,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 take the bus 更轻快地道，连读听起来像 ho-pon，通勤出行极高频。",
       "tier": "scene",
-      "rank": 377
+      "rank": 377,
+      "nativeZh": "咱们直接坐地铁吧，比开车快。"
     },
     {
       "id": 321,
@@ -8004,7 +8381,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 land 更有旅途播报和日常报平安的真实语感，常用于给接机亲友发消息说刚落地。",
       "tier": "scene",
-      "rank": 378
+      "rank": 378,
+      "nativeZh": "我们的航班刚刚降落在洛杉矶。"
     },
     {
       "id": 322,
@@ -8025,7 +8403,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "名词 stopover 指中转停留时间；动词 stop over 连读流畅，订机票常聊。",
       "tier": "scene",
-      "rank": 379
+      "rank": 379,
+      "nativeZh": "我们会在东京转机停留几个小时。"
     },
     {
       "id": 326,
@@ -8046,7 +8425,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "健身聊消耗热量或带娃放电都极地道；连读成 bur-noff，比 consume 自然。",
       "tier": "scene",
-      "rank": 380
+      "rank": 380,
+      "nativeZh": "我得去慢跑一下，把刚才那顿大餐的热量消耗掉。"
     },
     {
       "id": 327,
@@ -8067,7 +8447,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "现代英语“刷手机/刷信息流”最地道表达，比 look at my phone 精准得多。",
       "tier": "scene",
-      "rank": 381
+      "rank": 381,
+      "nativeZh": "我刚才就躺在床上刷手机呢。"
     },
     {
       "id": 329,
@@ -8088,7 +8469,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "与 log out 通用，退出具体账户加 of；连读听起来像 sigh-nout。",
       "tier": "scene",
-      "rank": 382
+      "rank": 382,
+      "nativeZh": "用完别忘了退出登录。"
     },
     {
       "id": 330,
@@ -8109,7 +8491,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "强调把电充起来，日常也常单用 charge；连读作 char-jup，也可指人回血。",
       "tier": "scene",
-      "rank": 383
+      "rank": 383,
+      "nativeZh": "出门前让我先把手机充会儿电。"
     },
     {
       "id": 332,
@@ -8130,7 +8513,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美职场邮件和 Slack 最高频寒暄开场之一，强调快速简短地对一下近况，而非开长会。",
       "tier": "scene",
-      "rank": 384
+      "rank": 384,
+      "nativeZh": "明天跟客户开会前，想先跟你简单碰个头。"
     },
     {
       "id": 333,
@@ -8151,7 +8535,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "开会控场与跟进神词，接人用 with，接议题用 to，邮件口语都极高频。",
       "tier": "scene",
-      "rank": 385
+      "rank": 385,
+      "nativeZh": "等拿到最终数据后，咱们再回头讨论这个。"
     },
     {
       "id": 334,
@@ -8172,7 +8557,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "跨部门协作高频词，拉人知情参与；连读作 loo-pin，反义是 leave out。",
       "tier": "scene",
-      "rank": 386
+      "rank": 386,
+      "nativeZh": "把 Sarah 也拉进来吧，好让她知道这个变动。"
     },
     {
       "id": 335,
@@ -8193,7 +8579,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "外企团队高频词，连读作 sin-kup，作名词 quick sync 指快速碰头会。",
       "tier": "scene",
-      "rank": 387
+      "rank": 387,
+      "nativeZh": "你有十分钟时间，咱们就第三季度的发布同步一下进度吗？"
     },
     {
       "id": 337,
@@ -8214,7 +8601,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "同事传文件比 send 更轻快，美音常闪音连读成 shoo-dover。",
       "tier": "scene",
-      "rank": 388
+      "rank": 388,
+      "nativeZh": "这个电话一挂，我马上把 PPT 发给你。"
     },
     {
       "id": 338,
@@ -8235,7 +8623,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "电话会说 jump on a call，接急活说 jump on it。",
       "tier": "scene",
-      "rank": 389
+      "rank": 389,
+      "nativeZh": "我得赶紧跟客户开个短会。"
     },
     {
       "id": 339,
@@ -8256,7 +8645,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "开会暖场和项目启动必用，连读作 ki-koff，启动会叫 kickoff meeting。",
       "tier": "scene",
-      "rank": 390
+      "rank": 390,
+      "nativeZh": "咱们先回顾一下上周的目标，正式开始今天的会吧。"
     },
     {
       "id": 340,
@@ -8277,7 +8667,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "开会切入正题必说 Let's dive right in，连读顺滑，干练不生硬。",
       "tier": "scene",
-      "rank": 391
+      "rank": 391,
+      "nativeZh": "时间不多了，咱们直接进入议程吧。"
     },
     {
       "id": 342,
@@ -8298,7 +8689,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "画面感是“把钉子钉死”，专指把悬而未决的时间、方案或合同细节彻底落定。",
       "tier": "scene",
-      "rank": 392
+      "rank": 392,
+      "nativeZh": "我们必须在周五前把发布日期敲定下来。"
     },
     {
       "id": 343,
@@ -8319,7 +8711,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 discuss 多一层“反复掰扯、最终谈出方案”的语感，连读作 ha-shout。",
       "tier": "scene",
-      "rank": 393
+      "rank": 393,
+      "nativeZh": "我们花了两个小时才把项目范围敲定清楚。"
     },
     {
       "id": 344,
@@ -8340,7 +8733,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "固定用法 bounce sth off sb，语气谦逊，表示趁想法未成熟先找人碰撞。",
       "tier": "scene",
-      "rank": 394
+      "rank": 394,
+      "nativeZh": "有空吗？我想找你聊聊几个想法，听听你的意见。"
     },
     {
       "id": 345,
@@ -8361,7 +8755,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 interrupt 友好，指善意补充；常说 Feel free to...",
       "tier": "scene",
-      "rank": 395
+      "rank": 395,
+      "nativeZh": "如果我漏了什么，欢迎随时补充。"
     },
     {
       "id": 348,
@@ -8382,7 +8777,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "跨团队沟通和开会总结王牌句式，常与 be on the same page 互换。",
       "tier": "scene",
-      "rank": 396
+      "rank": 396,
+      "nativeZh": "咱们打个简短的电话，对齐一下想法吧。"
     },
     {
       "id": 349,
@@ -8403,7 +8799,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "邮件结尾必用 Keep me posted! 也可说 in the loop。",
       "tier": "scene",
-      "rank": 397
+      "rank": 397,
+      "nativeZh": "谢谢你帮忙跟进，有进展请随时告诉我。"
     },
     {
       "id": 350,
@@ -8424,7 +8821,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "新入职或半路接手必用，get-up-to 连读紧凑，也可用于帮别人同步背景。",
       "tier": "scene",
-      "rank": 398
+      "rank": 398,
+      "nativeZh": "给我一天时间熟悉一下这个新代码库。"
     },
     {
       "id": 352,
@@ -8445,7 +8843,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "专指走流程拿到领导或相关部门的最终审批放行，sign-off-on 三个词连读自然流畅。",
       "tier": "scene",
-      "rank": 399
+      "rank": 399,
+      "nativeZh": "我们现在就等财务部批准预算了。"
     },
     {
       "id": 354,
@@ -8466,7 +8865,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "别误解为推迟！时间轴里 move up 是提前，推迟用 push back。",
       "tier": "scene",
-      "rank": 400
+      "rank": 400,
+      "nativeZh": "他们把截止日期提前到了周三。"
     },
     {
       "id": 358,
@@ -8487,7 +8887,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "切忌直译 catch the deadline，地道搭配是 meet（赶上）或 miss。",
       "tier": "scene",
-      "rank": 401
+      "rank": 401,
+      "nativeZh": "我们得加紧干，才能赶上礼拜五的截止日期。"
     },
     {
       "id": 360,
@@ -8508,7 +8909,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "即便现在多发消息请病假，欧美仍统称 call in sick，连读 cal-lin。",
       "tier": "scene",
-      "rank": 402
+      "rank": 402,
+      "nativeZh": "我醒来发烧了，只好请病假。"
     },
     {
       "id": 362,
@@ -8529,7 +8931,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "请假交接必说，表同事互相照应顶班，比 replace me 亲切且无替代感。",
       "tier": "scene",
-      "rank": 403
+      "rank": 403,
+      "nativeZh": "我周五不在，你能帮我顶一下班吗？"
     },
     {
       "id": 366,
@@ -8550,7 +8953,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "像接力赛交接棒一样，专指按流程把任务交给下一棒；名词 handoff 在产品研发中极常见。",
       "tier": "scene",
-      "rank": 404
+      "rank": 404,
+      "nativeZh": "今晚我会把最终文件移交给开发团队。"
     },
     {
       "id": 368,
@@ -8571,7 +8975,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 work overtime 更具认可感，put in 表投入，连读作 pu-din。",
       "tier": "scene",
-      "rank": 405
+      "rank": 405,
+      "nativeZh": "为了按时上线，团队真是加班加点拼了。"
     },
     {
       "id": 369,
@@ -8592,7 +8997,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "对应上班打卡 clock in，远程办公常幽默表“下线收工”，连读 clo-kout。",
       "tier": "scene",
-      "rank": 406
+      "rank": 406,
+      "nativeZh": "我今天五点准时下班打卡。"
     },
     {
       "id": 370,
@@ -8613,7 +9019,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "专指把口头讨论整理成书面文档，名词 write-up 指纪要；美音连读 wri-dup。",
       "tier": "scene",
-      "rank": 407
+      "rank": 407,
+      "nativeZh": "我会把会议纪要整理好，发到 Slack 上。"
     },
     {
       "id": 371,
@@ -8634,7 +9041,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "多用于高管、负责人主动体面辞去职位，比 quit 更正式得体，常搭配 from + 职位。",
       "tier": "scene",
-      "rank": 408
+      "rank": 408,
+      "nativeZh": "我们副总裁本季度末就要卸任了。"
     },
     {
       "id": 372,
@@ -8655,7 +9063,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "专指公司降本或重组裁员，不同于因个人过错被开除（fire）；名词常用复数 layoffs。",
       "tier": "scene",
-      "rank": 409
+      "rank": 409,
+      "nativeZh": "公司上周裁掉了百分之十的员工。"
     },
     {
       "id": 373,
@@ -8676,7 +9085,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美标准离职说法 give two weeks' notice，比 I quit 专业。",
       "tier": "scene",
-      "rank": 410
+      "rank": 410,
+      "nativeZh": "我这周五就提交离职通知，提前两周报备。"
     },
     {
       "id": 376,
@@ -8697,7 +9107,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 get a job 多“凭竞争拿下”的成就感，也常说 land a client。",
       "tier": "scene",
-      "rank": 411
+      "rank": 411,
+      "nativeZh": "恭喜你拿到梦想公司的录用通知！"
     },
     {
       "id": 377,
@@ -8718,7 +9129,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "谈薪资、谈合同条件超高频，反义为 off the table（没得谈/彻底排除）。",
       "tier": "scene",
-      "rank": 412
+      "rank": 412,
+      "nativeZh": "这个职位有签字奖金可以谈吗？"
     },
     {
       "id": 379,
@@ -8739,7 +9151,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "点餐时店员常问 For here or to go? 或 Dine in?，连读听起来像 dy-nin。",
       "tier": "scene",
-      "rank": 413
+      "rank": 413,
+      "nativeZh": "我们要在这里堂食，谢谢。"
     },
     {
       "id": 380,
@@ -8760,7 +9173,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "与 eat out（下馆子）相对，order 与 in 连读时 r 音自然滑向 in。",
       "tier": "scene",
-      "rank": 414
+      "rank": 414,
+      "nativeZh": "我太累了不想做饭，今晚咱们点外卖吧。"
     },
     {
       "id": 381,
@@ -8781,7 +9195,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "口语中 book a table 比 make a reservation 更短更顺口，book-a 连读轻快。",
       "tier": "scene",
-      "rank": 415
+      "rank": 415,
+      "nativeZh": "我要不要订个晚上七点、四个人坐的位子？"
     },
     {
       "id": 382,
@@ -8802,7 +9217,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "wait on 专指餐厅或商店服务客人，wait on 的 t 浊化轻读，听起来像 way-don。",
       "tier": "scene",
-      "rank": 416
+      "rank": 416,
+      "nativeZh": "我们的服务员人真好，一整晚都在周到地招呼我们。"
     },
     {
       "id": 384,
@@ -8823,7 +9239,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美点沙拉或汉堡高频句，the 弱读，整体连成 on-the-side 节奏紧凑。",
       "tier": "scene",
-      "rank": 417
+      "rank": 417,
+      "nativeZh": "我要一份凯撒沙拉，酱汁麻烦单独装好吗？"
     },
     {
       "id": 388,
@@ -8844,7 +9261,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "北美用 top off，英国常用 top up；连读时 p 音直接滑入 off，听作 ta-poff。",
       "tier": "scene",
-      "rank": 418
+      "rank": 418,
+      "nativeZh": "有空的时候能帮我把咖啡续满吗？"
     },
     {
       "id": 389,
@@ -8865,7 +9283,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "the house 在餐饮语境里指店家本身，听懂 on the house 就知道这杯免单。",
       "tier": "scene",
-      "rank": 419
+      "rank": 419,
+      "nativeZh": "不好意思让您久等了，这轮酒水算店里请的。"
     },
     {
       "id": 390,
@@ -8886,7 +9305,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "夸食物饮料最地道的句子之一，hit 尾音 t 常失爆，连读听起来像 hi-the-spot。",
       "tier": "scene",
-      "rank": 420
+      "rank": 420,
+      "nativeZh": "那杯冰咖啡喝下去真是太爽了。"
     },
     {
       "id": 391,
@@ -8907,7 +9327,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "招呼朋友开饭非常热情自然，dig 与 in 连读像 di-gin，绝不只是字面“挖”。",
       "tier": "scene",
-      "rank": 421
+      "rank": 421,
+      "nativeZh": "开饭啦——大家动筷子吧！"
     },
     {
       "id": 392,
@@ -8928,7 +9349,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "非正式幽默口语，常接 on + 食物，过去式 pigged out 连读听起来像 pig-dout。",
       "tier": "scene",
-      "rank": 422
+      "rank": 422,
+      "nativeZh": "我们昨晚大吃了一顿塔可和玉米片，吃得太爽了。"
     },
     {
       "id": 393,
@@ -8949,7 +9371,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "原意“擦亮”，引申为把盘子吃得像擦亮一样干净，polished off 的 t 音连向 off。",
       "tier": "scene",
-      "rank": 423
+      "rank": 423,
+      "nativeZh": "他十分钟就扫光了一整盒甜甜圈。"
     },
     {
       "id": 394,
@@ -8970,7 +9393,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "常说 wash down + 食物 + with 饮品，吃药配水也能用 wash it down。",
       "tier": "scene",
-      "rank": 424
+      "rank": 424,
+      "nativeZh": "我们吃着汉堡，配着冰根汁汽水。"
     },
     {
       "id": 395,
@@ -8991,7 +9415,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "画面感很强，指像小动物一样一点点吃，nibble-on 连读时 l 音滑向 on。",
       "tier": "scene",
-      "rank": 425
+      "rank": 425,
+      "nativeZh": "我带了些坚果，开车路上可以零嘴儿解闷。"
     },
     {
       "id": 396,
@@ -9012,7 +9437,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "snack 直接作动词用非常地道，snack-on 连读听起来像 sna-kon。",
       "tier": "scene",
-      "rank": 426
+      "rank": 426,
+      "nativeZh": "我下午一般会吃点杏仁当零食。"
     },
     {
       "id": 397,
@@ -9033,7 +9459,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "fill up on 三个短词常连成一片，听起来像 fi-lu-pon，餐厅里高频出现。",
       "tier": "scene",
-      "rank": 427
+      "rank": 427,
+      "nativeZh": "主菜还没上呢，别光吃面包吃饱了。"
     },
     {
       "id": 398,
@@ -9054,7 +9481,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "seconds 在餐桌上固定指第二份饭菜，也可以说 go back for seconds。",
       "tier": "scene",
-      "rank": 428
+      "rank": 428,
+      "nativeZh": "这咖喱太好吃了——介意我再来一碗吗？"
     },
     {
       "id": 399,
@@ -9075,7 +9503,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "room 这里是不可数名词“空间”，不是房间；for 弱读作 fer，语速很快。",
       "tier": "scene",
-      "rank": 429
+      "rank": 429,
+      "nativeZh": "记得留点肚子吃甜点啊！"
     },
     {
       "id": 400,
@@ -9096,7 +9525,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "日常夸张说法，比 very hungry 地道百倍，口语里常加 literally 加强语气。",
       "tier": "scene",
-      "rank": 430
+      "rank": 430,
+      "nativeZh": "什么时候吃午饭？我简直饿扁了。"
     },
     {
       "id": 401,
@@ -9117,7 +9547,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "表示“撑到不行”最常用词，注意不要在正式或英式某些语境乱用，日常饭后很自然。",
       "tier": "scene",
-      "rank": 431
+      "rank": 431,
+      "nativeZh": "我就不吃甜点了，谢谢——我已经撑得不行了。"
     },
     {
       "id": 402,
@@ -9138,7 +9569,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "字面是“有颗甜牙”，可加 big/huge 修饰程度，sweet 的 t 常吞音。",
       "tier": "scene",
-      "rank": 432
+      "rank": 432,
+      "nativeZh": "我特别爱吃甜食，每次看到蛋糕都拒绝不了。"
     },
     {
       "id": 403,
@@ -9159,7 +9591,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "skip 可直接换具体餐名，如 skip breakfast/lunch/dinner，简洁干脆。",
       "tier": "scene",
-      "rank": 433
+      "rank": 433,
+      "nativeZh": "我最讨厌不按时吃饭了，不然脾气会变得特别暴躁。"
     },
     {
       "id": 404,
@@ -9180,7 +9613,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "也可用 live on，口语中 live off 更带点调侃感，v 与 off 连读顺滑。",
       "tier": "scene",
-      "rank": 434
+      "rank": 434,
+      "nativeZh": "期末考试那周，我基本全靠泡面续命。"
     },
     {
       "id": 405,
@@ -9201,7 +9635,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美餐厅打包最自然说法，也可以说 Could I get a to-go box?",
       "tier": "scene",
-      "rank": 435
+      "rank": 435,
+      "nativeZh": "麻烦帮我把剩下的打包好吗？"
     },
     {
       "id": 406,
@@ -9222,7 +9657,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "偏传统但仍常听见，强调各付各的；日常聚餐平摊更多说 split the bill。",
       "tier": "scene",
-      "rank": 436
+      "rank": 436,
+      "nativeZh": "我们第一次约会决定 AA 制。"
     },
     {
       "id": 407,
@@ -9243,7 +9679,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "极其短小精悍的抢买单金句，主语直接是东西，如 Coffee's on me。",
       "tier": "scene",
-      "rank": 437
+      "rank": 437,
+      "nativeZh": "把卡收起来，今晚我请客。"
     },
     {
       "id": 408,
@@ -9264,7 +9701,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "tab 指餐馆酒吧账单，pick up the tab 语气大气自然，比 pay the bill 生动。",
       "tier": "scene",
-      "rank": 438
+      "rank": 438,
+      "nativeZh": "我们老板把整个团队的午饭钱都包了。"
     },
     {
       "id": 409,
@@ -9285,7 +9723,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美酒吧必会表达！酒保常问 Open a tab?，走时说 Close out my tab。",
       "tier": "scene",
-      "rank": 439
+      "rank": 439,
+      "nativeZh": "我先挂个账，谢谢——这是我的卡。"
     },
     {
       "id": 410,
@@ -9306,7 +9745,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "不仅用于凑饭钱，也常用于合买礼物，chip-in 连读像 chi-pin。",
       "tier": "scene",
-      "rank": 440
+      "rank": 440,
+      "nativeZh": "咱们每人凑十块钱，就能吃上一顿丰盛的大餐了。"
     },
     {
       "id": 411,
@@ -9327,7 +9767,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "treat oneself to 还可表“犒劳自己”，比 invite 更明确是我买单。",
       "tier": "scene",
-      "rank": 441
+      "rank": 441,
+      "nativeZh": "你大老远跑过来一趟，我请你喝杯咖啡吧。"
     },
     {
       "id": 412,
@@ -9348,7 +9789,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "口语中 tip 也常直接作动词用，leave-a 连读听起来像 lee-va。",
       "tier": "scene",
-      "rank": 442
+      "rank": 442,
+      "nativeZh": "你是把小费放桌上了，还是直接刷在卡里了？"
     },
     {
       "id": 413,
@@ -9369,7 +9811,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "付现金买咖啡、打车或收外卖时非常顺手，keep 尾音 p 轻收，节奏干脆。",
       "tier": "scene",
-      "rank": 443
+      "rank": 443,
+      "nativeZh": "这是二十块钱，不用找了。"
     },
     {
       "id": 414,
@@ -9390,7 +9833,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "自带“轻松快捷、手艺熟练”的画面感，whip-up 连读像 whi-pup。",
       "tier": "scene",
-      "rank": 444
+      "rank": 444,
+      "nativeZh": "给我十分钟，我很快就能搞定一盘意面。"
     },
     {
       "id": 415,
@@ -9411,7 +9855,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "备菜高频动词短语，up 强调切完、切碎，chop-up 连读清脆利落。",
       "tier": "scene",
-      "rank": 445
+      "rank": 445,
+      "nativeZh": "我来烧水，你帮我把蒜切碎好吗？"
     },
     {
       "id": 416,
@@ -9432,7 +9877,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "美式发音中 heat up 的 t 浊化成轻快的 d，连读听起来像 hea-dup。",
       "tier": "scene",
-      "rank": 446
+      "rank": 446,
+      "nativeZh": "我晚饭就热一下剩菜吃算了。"
     },
     {
       "id": 417,
@@ -9453,7 +9899,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "厨房救急常用短语，也可引申为情绪爆发，boil-over 连读流畅。",
       "tier": "scene",
-      "rank": 447
+      "rank": 447,
+      "nativeZh": "小心——煮意面的水快溢出来了！"
     },
     {
       "id": 419,
@@ -9474,7 +9921,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "食物变质最自然说法，不用说 become rotten；英国也常说 go off。",
       "tier": "scene",
-      "rank": 448
+      "rank": 448,
+      "nativeZh": "闻闻这牛奶，我觉得好像坏了。"
     },
     {
       "id": 420,
@@ -9495,7 +9943,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "超市大采购高频短语，三个词连读顺滑，听起来像 sto-ku-pon。",
       "tier": "scene",
-      "rank": 449
+      "rank": 449,
+      "nativeZh": "趁咖啡豆打折，咱们多囤点。"
     },
     {
       "id": 422,
@@ -9516,7 +9965,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "超市和网购高频短语，out of 常弱读连成 ou-da，反义词是 in stock。",
       "tier": "scene",
-      "rank": 450
+      "rank": 450,
+      "nativeZh": "那个牌子的橄榄油现在缺货。"
     },
     {
       "id": 424,
@@ -9537,7 +9987,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "超市生鲜临期打折或商场清仓常用，反义词是 mark up（抬高标价）。",
       "tier": "scene",
-      "rank": 451
+      "rank": 451,
+      "nativeZh": "他们把所有烘焙点心都打五折了。"
     },
     {
       "id": 425,
@@ -9558,7 +10009,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "北美收银台高频词！说价格扫错了用 rang up wrong，极度实用地道。",
       "tier": "scene",
-      "rank": 452
+      "rank": 452,
+      "nativeZh": "来这边二号收银台，我帮您结账。"
     },
     {
       "id": 426,
@@ -9579,7 +10031,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美收银员常直接说 You can tap，tap to pay 里的 to 常弱读成 ta。",
       "tier": "scene",
-      "rank": 453
+      "rank": 453,
+      "nativeZh": "你们支持 Apple Pay 吗，还是可以直接刷卡感应支付？"
     },
     {
       "id": 427,
@@ -9600,7 +10053,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "店员问 Can I help you? 时礼貌婉拒的经典回答，比 only looking 更柔和。",
       "tier": "scene",
-      "rank": 454
+      "rank": 454,
+      "nativeZh": "不用了谢谢，我先随便逛逛。"
     },
     {
       "id": 428,
@@ -9621,7 +10075,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "买大件或办服务必用表达，shop-around 连读像 sha-pa-round。",
       "tier": "scene",
-      "rank": 455
+      "rank": 455,
+      "nativeZh": "别看到第一个就买，货比三家总是划算的。"
     },
     {
       "id": 429,
@@ -9642,7 +10097,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "夸衣服合身最形象的固定搭配，like a 连读轻快，听起来像 lie-ka。",
       "tier": "scene",
-      "rank": 456
+      "rank": 456,
+      "nativeZh": "我连裤脚都不用改，穿起来简直太合身了。"
     },
     {
       "id": 431,
@@ -9663,7 +10119,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "注意重音：名词 refund 重音在第一音节 RE-fund，for a 常连读弱化为 fer-a。",
       "tier": "scene",
-      "rank": 457
+      "rank": 457,
+      "nativeZh": "菜送到的时候冰凉冰凉的，所以我申请了退款。"
     },
     {
       "id": 432,
@@ -9684,7 +10141,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美大商超必备省钱口语，既可作名词也可直接作动词用。",
       "tier": "scene",
-      "rank": 458
+      "rank": 458,
+      "nativeZh": "你们能按网店的价格做同价匹配吗？"
     },
     {
       "id": 433,
@@ -9705,7 +10163,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "砍价或夸商家大方时超好用，过去式 threw in 连读自然滑入 in。",
       "tier": "scene",
-      "rank": 459
+      "rank": 459,
+      "nativeZh": "如果我买整套，能顺便送个手提袋吗？"
     },
     {
       "id": 436,
@@ -9726,7 +10185,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "常用于否定句 won't / without breaking the bank，夸东西性价比高超地道。",
       "tier": "scene",
-      "rank": 460
+      "rank": 460,
+      "nativeZh": "在那儿不用花大钱就能吃上一顿美餐。"
     },
     {
       "id": 437,
@@ -9747,7 +10207,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "表达去银行、寄快递、买菜等一连串杂事最地道的说法，run-errands 连读自然。",
       "tier": "scene",
-      "rank": 461
+      "rank": 461,
+      "nativeZh": "我周六上午要在城里到处跑腿办点事。"
     },
     {
       "id": 438,
@@ -9768,7 +10229,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "与 move out（搬走）成对记忆，move-in 也常作定语，如 move-in date（入住日）。",
       "tier": "scene",
-      "rank": 462
+      "rank": 462,
+      "nativeZh": "我们这周六终于要搬进去了！"
     },
     {
       "id": 439,
@@ -9789,7 +10251,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "v 与 out 连读清晰，听起来像 moo-vout；退房检查常叫 move-out inspection。",
       "tier": "scene",
-      "rank": 463
+      "rank": 463,
+      "nativeZh": "我们月底前必须搬出去。"
     },
     {
       "id": 440,
@@ -9810,7 +10273,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美租房合同统一叫 lease，不用 contract；sign-a 连读听起来像 sy-na。",
       "tier": "scene",
-      "rank": 464
+      "rank": 464,
+      "nativeZh": "我们刚签了一套两居室公寓的一年租约。"
     },
     {
       "id": 442,
@@ -9831,7 +10295,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "生活突发高频悲剧句，也可用在车门上：lock myself out of the car。",
       "tier": "scene",
-      "rank": 465
+      "rank": 465,
+      "nativeZh": "唉，我又把自己锁在公寓外面了！"
     },
     {
       "id": 443,
@@ -9852,7 +10317,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "北美说 take out the trash，英国多说 take out the rubbish。",
       "tier": "scene",
-      "rank": 466
+      "rank": 466,
+      "nativeZh": "垃圾车来之前，你能把垃圾倒一下吗？"
     },
     {
       "id": 446,
@@ -9873,7 +10339,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "家居报修高频词，状态常说 be clogged (up)，clogged up 连读像 clog-dup。",
       "tier": "scene",
-      "rank": 467
+      "rank": 467,
+      "nativeZh": "淋浴间的下水道又彻底堵死了。"
     },
     {
       "id": 447,
@@ -9894,7 +10361,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "spring 这里表示“突然裂开/冒出”，过去式 sprang，报修时说非常地道。",
       "tier": "scene",
-      "rank": 468
+      "rank": 468,
+      "nativeZh": "厨房水槽底下的水管刚才漏水了。"
     },
     {
       "id": 451,
@@ -9915,7 +10383,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比单纯说 pay 更强调“把一笔挂账或未结费用彻底了结”，酒店医院高频。",
       "tier": "scene",
-      "rank": 469
+      "rank": 469,
+      "nativeZh": "我去前台顺便把酒店账单结了。"
     },
     {
       "id": 452,
@@ -9936,7 +10405,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "北美日常刷卡账户叫 checking account，储蓄账户叫 savings account。",
       "tier": "scene",
-      "rank": 470
+      "rank": 470,
+      "nativeZh": "你好，我想开一个支票账户。"
     },
     {
       "id": 453,
@@ -9957,7 +10427,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "日常口语里 take out cash 比正式动词 withdraw 顺口自然得多。",
       "tier": "scene",
-      "rank": 471
+      "rank": 471,
+      "nativeZh": "等一下——我得去趟自动取款机取点现金。"
     },
     {
       "id": 454,
@@ -9978,7 +10449,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "名词叫 wire transfer；同城小额转账现在多直接说 Venmo/Zelle someone。",
       "tier": "scene",
-      "rank": 472
+      "rank": 472,
+      "nativeZh": "往海外电汇大概要多久？"
     },
     {
       "id": 455,
@@ -9999,7 +10471,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "丢卡或防盗刷高频操作，也常说 lock a card；冻结后解冻叫 unfreeze。",
       "tier": "scene",
-      "rank": 473
+      "rank": 473,
+      "nativeZh": "我找不到钱包了，赶紧在手机应用里把卡冻结了。"
     },
     {
       "id": 456,
@@ -10020,7 +10493,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "银行客服维权神级短语！遇到盗刷或重复扣款，直接说 I'd like to dispute a charge。",
       "tier": "scene",
-      "rank": 474
+      "rank": 474,
+      "nativeZh": "那笔交易我看着不对劲，所以我提出了争议申诉。"
     },
     {
       "id": 458,
@@ -10041,7 +10515,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "寄快递、寄材料都很自然，send 的尾音 d 与 off 连读听起来像 sen-doff。",
       "tier": "scene",
-      "rank": 475
+      "rank": 475,
+      "nativeZh": "我得在五点前把这个退货包裹寄出去。"
     },
     {
       "id": 459,
@@ -10062,7 +10537,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "收贵重包裹必听短语，快递提示常写 Signature required，口语就说 sign for it。",
       "tier": "scene",
-      "rank": 476
+      "rank": 476,
+      "nativeZh": "你今天下午能在家帮忙签收个快递吗？"
     },
     {
       "id": 461,
@@ -10083,7 +10559,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美邮寄卡片账单频繁，这是固定吐槽金句，lost-in 连读像 los-tin。",
       "tier": "scene",
-      "rank": 477
+      "rank": 477,
+      "nativeZh": "我觉得我的新借记卡好像在邮寄途中弄丢了。"
     },
     {
       "id": 463,
@@ -10104,7 +10581,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "客服或前台高频回复！也可说 transfer you to，put you 连读常带 /tʃ/ 音。",
       "tier": "scene",
-      "rank": 478
+      "rank": 478,
+      "nativeZh": "请稍等，我帮您转接到账单部门。"
     },
     {
       "id": 466,
@@ -10125,7 +10603,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "file 这里是“正式备案/提交”，维权办事比单纯说 complain 更有分量。",
       "tier": "scene",
-      "rank": 479
+      "rank": 479,
+      "nativeZh": "那个司机态度太恶劣了，我向公司投诉了他。"
     },
     {
       "id": 467,
@@ -10146,7 +10625,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "线下或电话维权常用句，前面加上 politely 或 I'm sorry 语气更体面有效。",
       "tier": "scene",
-      "rank": 480
+      "rank": 480,
+      "nativeZh": "不好意思，我能找你们经理谈谈这事吗？"
     },
     {
       "id": 469,
@@ -10167,7 +10647,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 physical examination 日常百倍，get-a 美音连读浊化听起来像 ge-da。",
       "tier": "scene",
-      "rank": 481
+      "rank": 481,
+      "nativeZh": "我早就该去医生那儿做年度体检了。"
     },
     {
       "id": 470,
@@ -10188,7 +10669,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "北美去 CVS/Walgreens 拿处方药必说短语，再次续配叫 refill a prescription。",
       "tier": "scene",
-      "rank": 482
+      "rank": 482,
+      "nativeZh": "我得顺路去趟药店把处方药拿了。"
     },
     {
       "id": 471,
@@ -10209,7 +10691,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美药店常简写为 OTC，字面意思是“隔着柜台直接买”，不需处方。",
       "tier": "scene",
-      "rank": 483
+      "rank": 483,
+      "nativeZh": "你们这儿有治顽固咳嗽的非处方药吗？"
     },
     {
       "id": 472,
@@ -10230,7 +10713,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "看牙医和吃止痛药高频短语！wear 尾音 r 自然滑向 off，过去式 wore off。",
       "tier": "scene",
-      "rank": 484
+      "rank": 484,
+      "nativeZh": "止痛药的药效过了，我的牙又开始一跳一跳地疼。"
     },
     {
       "id": 473,
@@ -10251,7 +10735,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "看急诊描述外伤超实用，形容状态常用 swollen，如 My ankle is really swollen。",
       "tier": "scene",
-      "rank": 485
+      "rank": 485,
+      "nativeZh": "趁脚踝还没肿起来，赶紧冰敷一下。"
     },
     {
       "id": 474,
@@ -10272,7 +10757,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 injure my muscle 地道得多，pulled-a 连读轻快，听起来像 pull-da。",
       "tier": "scene",
-      "rank": 486
+      "rank": 486,
+      "nativeZh": "我搬箱子的时候好像把下背部肌肉拉伤了。"
     },
     {
       "id": 475,
@@ -10293,7 +10779,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "看皮肤科或过敏必会表达，常接 a rash（皮疹）、hives（荨麻疹）或 sweat。",
       "tier": "scene",
-      "rank": 487
+      "rank": 487,
+      "nativeZh": "我试了款新洗衣液，结果起了一身疹子。"
     },
     {
       "id": 477,
@@ -10314,7 +10801,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "欧美人指路最常张口就是 Head down...，比 go straight along 轻松自然得多。",
       "tier": "scene",
-      "rank": 488
+      "rank": 488,
+      "nativeZh": "顺着主街往前走两个街区就到了，不会错过的。"
     },
     {
       "id": 478,
@@ -10335,7 +10823,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "比 turn left 更口语高频，右转就是 take a right，take-a 连读作 tay-ka。",
       "tier": "scene",
-      "rank": 489
+      "rank": 489,
+      "nativeZh": "在加油站左转，然后一直往前开。"
     },
     {
       "id": 479,
@@ -10356,7 +10845,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "问路指路高频实用词，cut 的尾音 t 常失爆，直接滑向 through。",
       "tier": "scene",
-      "rank": 490
+      "rank": 490,
+      "nativeZh": "咱们从公园穿过去吧，能省十分钟。"
     },
     {
       "id": 480,
@@ -10377,7 +10867,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "指走过头、漏东西或认错路后掉头返回，比 turn around and go back 精炼得多。",
       "tier": "scene",
-      "rank": 491
+      "rank": 491,
+      "nativeZh": "我们错过出口了，只好掉头开回去。"
     },
     {
       "id": 481,
@@ -10398,7 +10889,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "开车看导航常说的句子，也常说 miss the exit（错过高速出口）。",
       "tier": "scene",
-      "rank": 492
+      "rank": 492,
+      "nativeZh": "不好意思，刚才该转弯没转——导航正在重新规划路线。"
     },
     {
       "id": 483,
@@ -10419,7 +10911,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "美式说 wait in line（纽约人常说 wait on line），英式则多说 queue up。",
       "tier": "scene",
-      "rank": 493
+      "rank": 493,
+      "nativeZh": "我在银行排了四十分钟的队。"
     },
     {
       "id": 484,
@@ -10440,7 +10933,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "美式叫 cut in line，英式叫 jump the queue；cut-in 连读时 t 浊化成 d。",
       "tier": "scene",
-      "rank": 494
+      "rank": 494,
+      "nativeZh": "不好意思，这儿在排队呢，不能插队。"
     },
     {
       "id": 485,
@@ -10461,7 +10955,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "flat 是 flat tire 的口语简称，欧美老司机几乎都省略 tire 直接说 get a flat。",
       "tier": "scene",
-      "rank": 495
+      "rank": 495,
+      "nativeZh": "偏偏赶在今天瓢泼大雨的时候爆胎，真是倒霉透了！"
     },
     {
       "id": 486,
@@ -10482,7 +10977,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "车子电瓶亏电救急必会词！口语也可简说 give someone a jump，极为地道。",
       "tier": "scene",
-      "rank": 496
+      "rank": 496,
+      "nativeZh": "我电瓶没电了——你能帮我搭电启动一下车吗？"
     },
     {
       "id": 489,
@@ -10503,7 +10999,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "美式日常说洗衣服固定用 do the laundry，不是 wash the laundry。",
       "tier": "scene",
-      "rank": 497
+      "rank": 497,
+      "nativeZh": "这周日我真的得把衣服洗了。"
     },
     {
       "id": 490,
@@ -10524,7 +11021,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "后面接具体事项用介词 on（take the lead on sth），职场表达主动担当极加分。",
       "tier": "scene",
-      "rank": 498
+      "rank": 498,
+      "nativeZh": "我很乐意牵头负责这个项目。"
     },
     {
       "id": 492,
@@ -10545,7 +11043,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "除了饮料续杯，在北美药房“续开处方药”也常说 get a prescription refill。",
       "tier": "scene",
-      "rank": 499
+      "rank": 499,
+      "nativeZh": "麻烦能帮我续一杯咖啡吗？"
     },
     {
       "id": 494,
@@ -10566,7 +11065,8 @@ window.PHRASE_PACKS.en = {
       ],
       "tip": "打银行、航空或宽带客服电话几乎每次都会听到的高频句，注意连读 pu-ton-hold。",
       "tier": "scene",
-      "rank": 500
+      "rank": 500,
+      "nativeZh": "他们让我在线上干等了二十分钟！"
     }
   ]
 };
