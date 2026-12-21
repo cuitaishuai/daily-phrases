@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>日常高频词组 · 英语 & 葡萄牙语 & 中国超市实战</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261221" />
 </head>
 <body data-theme="home">
   <!-- ==================== 视图 1：多板块入口首页 ==================== -->
@@ -15,7 +15,7 @@
       <p class="home-desc">选择语言或实战板块开始听读练习，对照直译替换为当地人每天说的话。</p>
     </header>
 
-    <section class="lang-split" aria-label="常规双语入口">
+    <section class="lang-split lang-split-3" aria-label="三个独立学习板块">
       <button type="button" class="lang-card lang-card-en" data-enter-lang="en">
         <div class="lang-card-top">
           <span class="lang-badge lang-badge-en">ENGLISH · 欧美日常</span>
@@ -27,13 +27,12 @@
         <div class="lang-card-body">
           <h2 class="lang-card-title">英语高频</h2>
           <p class="lang-card-desc">
-            500 个欧美日常高频短语（万能高频 250 + 场景实用 250），支持盲听、连播磨耳朵与 AI 点评。
+            500 个欧美日常高频短语（万能高频 250 + 场景实用 250），支持盲听、连播与 AI 点评。
           </p>
           <div class="sample-pills" aria-hidden="true">
             <span>go on</span>
             <span>come up with</span>
             <span>figure out</span>
-            <span>make sense</span>
           </div>
         </div>
 
@@ -57,13 +56,12 @@
         <div class="lang-card-body">
           <h2 class="lang-card-title">葡语高频</h2>
           <p class="lang-card-desc">
-            500 个纯正葡萄牙本土日常短语（万能高频 250 + 场景实用 250），支持无重音检索与慢速跟读。
+            500 个葡萄牙本土日常短语（万能高频 250 + 场景实用 250），支持无重音检索与慢速跟读。
           </p>
           <div class="sample-pills" aria-hidden="true">
             <span>tudo bem?</span>
             <span>pois é</span>
             <span>se calhar</span>
-            <span>não faz mal</span>
           </div>
         </div>
 
@@ -75,33 +73,29 @@
           </svg>
         </div>
       </button>
-    </section>
 
-    <section class="special-entry" aria-label="超市实战专区">
-      <button type="button" class="lang-card lang-card-market lang-card-wide" data-enter-lang="market">
+      <button type="button" class="lang-card lang-card-market" data-enter-lang="market">
         <div class="lang-card-top">
-          <span class="lang-badge lang-badge-market">HELLO SUPERMERCADO · 葡萄牙看店实战</span>
+          <span class="lang-badge lang-badge-market">HELLO SUPERMERCADO</span>
           <div class="lang-metric">
             <span id="homeMarketMastered">0</span><span id="homeMarketTotal" class="lang-metric-total">/180</span>
           </div>
         </div>
 
         <div class="lang-card-body">
-          <h2 class="lang-card-title">中国超市实战（欧葡 PT）</h2>
+          <h2 class="lang-card-title">中国超市实战</h2>
           <p class="lang-card-desc">
-            专按 hellosupermercado.com 在售商品定制：90 个蔬果与热销品（顾客怎么问、店员怎么答）+ 40 个超市短语 + 50 句收银指路救急整句（含满 3 欧起刷卡规则）。
+            专为看店定制（欧葡 PT）：90 蔬果爆品词 + 40 短语 + 50 句收银找货救急整句（含满 3 欧刷卡）。
           </p>
           <div class="sample-pills" aria-hidden="true">
-            <span>pak choi / 蔬菜水果</span>
-            <span>mínimo de 3 euros</span>
-            <span>quer contribuinte?</span>
-            <span>quer saco?</span>
-            <span>está esgotado</span>
+            <span>pak choi / 蔬果</span>
+            <span>mínimo 3€</span>
+            <span>contribuinte</span>
           </div>
         </div>
 
         <div class="lang-card-foot">
-          <span>进入中国超市实战板块</span>
+          <span>进入超市实战</span>
           <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="5" y1="12" x2="19" y2="12"></line>
             <polyline points="12 5 19 12 12 19"></polyline>
@@ -224,9 +218,9 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="data-en.js"></script>
-  <script src="data-pt.js"></script>
-  <script src="data-market.js"></script>
-  <script src="app.js"></script>
+  <script src="data-en.js?v=20261221"></script>
+  <script src="data-pt.js?v=20261221"></script>
+  <script src="data-market.js?v=20261221"></script>
+  <script src="app.js?v=20261221"></script>
 </body>
 </html>

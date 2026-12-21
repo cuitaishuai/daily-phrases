@@ -124,6 +124,28 @@ button {
   gap: 28px;
 }
 
+.lang-split-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.lang-split-3 .lang-card {
+  padding: 28px 26px 26px;
+  min-height: 340px;
+}
+
+.lang-split-3 .lang-metric {
+  font-size: 40px;
+}
+
+.lang-split-3 .lang-metric-total {
+  font-size: 18px;
+}
+
+.lang-split-3 .lang-card-title {
+  font-size: 26px;
+}
+
 .lang-card {
   display: flex;
   flex-direction: column;
@@ -1174,6 +1196,17 @@ body[data-theme="market"] .card.is-mastered {
 }
 
 /* ==================== 移动端自适应 ==================== */
+@media (max-width: 960px) {
+  .lang-split-3 {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .lang-split-3 .lang-card {
+    min-height: 250px;
+  }
+}
+
 @media (max-width: 860px) {
   .lang-split,
   .phrase-grid {
