@@ -4,19 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>日常高频词组 · 英语 & 葡萄牙语 & 中国超市实战</title>
-  <link rel="stylesheet" href="styles.css?v=20261221b" />
+  <link rel="stylesheet" href="styles.css?v=20261221c" />
 </head>
 <body data-theme="home">
   <!-- ==================== 视图 1：多板块入口首页 ==================== -->
   <div id="homeView" class="home-page">
     <div class="home-top-actions">
-      <button type="button" class="vocab-open-btn" data-open-vocab>
+      <button type="button" class="vocab-open-btn" data-open-vocab="en">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
           <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
         </svg>
-        <span>生词库</span>
-        <span class="vocab-count-badge" data-vocab-count>0</span>
+        <span>英语生词</span>
+        <span class="vocab-count-badge vocab-badge-en" data-vocab-count="en">0</span>
+      </button>
+      <button type="button" class="vocab-open-btn" data-open-vocab="pt">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+        </svg>
+        <span>葡语生词</span>
+        <span class="vocab-count-badge vocab-badge-pt" data-vocab-count="pt">0</span>
       </button>
     </div>
 
@@ -138,13 +146,13 @@
           <button type="button" id="switchMarketBtn" class="seg-btn" data-switch-lang="market">超市实战</button>
         </div>
 
-        <button type="button" class="vocab-open-btn" data-open-vocab>
+        <button type="button" id="studyVocabBtn" class="vocab-open-btn" data-open-vocab="current">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
             <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
           </svg>
-          <span>生词库</span>
-          <span class="vocab-count-badge" data-vocab-count>0</span>
+          <span id="studyVocabLabel">英语生词</span>
+          <span id="studyVocabCount" class="vocab-count-badge">0</span>
         </button>
       </div>
     </nav>
@@ -242,18 +250,18 @@
   <button type="button" id="selectionFloatBtn" class="selection-float-btn" hidden>+ 加入生词库</button>
   <div id="selectionContextMenu" class="selection-context-menu" role="menu" hidden>
     <button type="button" id="contextAddVocabBtn" class="context-menu-item" role="menuitem">
-      <span>+ 加入生词库</span>
+      <span id="contextAddLabel">+ 加入生词库</span>
       <span id="contextSelectionPreview" class="context-preview"></span>
     </button>
   </div>
 
-  <!-- 独立「生词库」抽屉面板 -->
+  <!-- 独立「生词库」抽屉面板（英语 / 葡语严格分开） -->
   <div id="vocabBackdrop" class="vocab-backdrop" hidden></div>
   <aside id="vocabDrawer" class="vocab-drawer" role="dialog" aria-modal="true" aria-labelledby="vocabDrawerTitle" hidden>
     <div class="vocab-drawer-head">
       <div>
-        <p class="eyebrow">VOCABULARY · GEMINI AI</p>
-        <h2 id="vocabDrawerTitle" class="vocab-drawer-title">生词库</h2>
+        <p id="vocabDrawerBadge" class="eyebrow">VOCABULARY · ENGLISH</p>
+        <h2 id="vocabDrawerTitle" class="vocab-drawer-title">英语生词库</h2>
       </div>
       <button type="button" id="closeVocabBtn" class="vocab-close-btn" aria-label="关闭生词库">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -263,48 +271,40 @@
       </button>
     </div>
 
+    <div class="vocab-filter-bar">
+      <div class="segmented" id="vocabTabGroup" role="tablist" aria-label="切换英语或葡语生词库">
+        <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-vocab-tab="en">英语生词库 0</button>
+        <button type="button" class="seg-btn" role="tab" aria-selected="false" data-vocab-tab="pt">葡语生词库 0</button>
+      </div>
+    </div>
+
     <form id="vocabAddForm" class="vocab-add-form">
       <div class="vocab-input-row">
         <input
           type="text"
           id="vocabInput"
-          placeholder="输入英文或葡语单词、短语或句子…"
+          placeholder="输入英文单词、短语或句子…"
           maxlength="240"
           autocomplete="off"
         />
         <button type="submit" id="vocabSubmitBtn" class="vocab-submit-btn">+ 添加</button>
       </div>
-      <div class="vocab-form-meta">
-        <div class="segmented vocab-lang-pick" id="vocabAddLangGroup" role="group" aria-label="新词语言">
-          <button type="button" class="seg-btn is-active" data-vocab-add-lang="auto">自动识别</button>
-          <button type="button" class="seg-btn" data-vocab-add-lang="en">英语</button>
-          <button type="button" class="seg-btn" data-vocab-add-lang="pt">欧葡 PT</button>
-        </div>
-        <span class="vocab-form-hint">划选页面任意外语词句也可一键加入</span>
-      </div>
+      <span id="vocabFormHint" class="vocab-form-hint">当前添加到「英语生词库」，划选页面英文词句也可一键加入</span>
     </form>
-
-    <div class="vocab-filter-bar">
-      <div class="segmented" id="vocabFilterGroup" role="group" aria-label="筛选生词语言">
-        <button type="button" class="seg-btn is-active" data-vocab-filter="all">全部 0</button>
-        <button type="button" class="seg-btn" data-vocab-filter="en">英语 0</button>
-        <button type="button" class="seg-btn" data-vocab-filter="pt">葡语 0</button>
-      </div>
-    </div>
 
     <div id="vocabList" class="vocab-list" aria-live="polite"></div>
 
     <div id="vocabEmpty" class="vocab-empty" hidden>
-      <p class="vocab-empty-title">生词库还是空的</p>
-      <p class="vocab-empty-desc">在页面上用鼠标划选任意单词或句子，或在上方输入框手动添加，Gemini 会自动生成中文翻译与地道例句。</p>
+      <p id="vocabEmptyTitle" class="vocab-empty-title">英语生词库还是空的</p>
+      <p id="vocabEmptyDesc" class="vocab-empty-desc">在页面上用鼠标划选任意英文单词或句子，或在上方输入框手动添加，Gemini 会自动生成中文翻译与地道例句。</p>
     </div>
   </aside>
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="data-en.js?v=20261221b"></script>
-  <script src="data-pt.js?v=20261221b"></script>
-  <script src="data-market.js?v=20261221b"></script>
-  <script src="app.js?v=20261221b"></script>
+  <script src="data-en.js?v=20261221c"></script>
+  <script src="data-pt.js?v=20261221c"></script>
+  <script src="data-market.js?v=20261221c"></script>
+  <script src="app.js?v=20261221c"></script>
 </body>
 </html>

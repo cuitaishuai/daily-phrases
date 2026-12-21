@@ -101,6 +101,8 @@ button {
 .home-top-actions {
   display: flex;
   justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
   margin-bottom: 24px;
 }
 
@@ -143,6 +145,16 @@ button {
   font-size: 12px;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
+}
+
+.vocab-badge-en {
+  background: var(--en-bg);
+  color: var(--en-ink);
+}
+
+.vocab-badge-pt {
+  background: var(--pt-bg);
+  color: var(--pt-ink);
 }
 
 .home-header {
@@ -1407,23 +1419,6 @@ body[data-theme="market"] .card.is-mastered {
 
 .vocab-submit-btn:hover {
   opacity: 0.9;
-}
-
-.vocab-form-meta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  flex-wrap: wrap;
-}
-
-.vocab-lang-pick {
-  background: var(--surface-subtle);
-}
-
-.vocab-lang-pick .seg-btn {
-  padding: 4px 10px;
-  font-size: 12px;
 }
 
 .vocab-form-hint {
