@@ -409,7 +409,14 @@
     const pack = PACKS[state.currentLang];
     const currentAccent = accentByLang[state.currentLang];
     const accentMeta = pack.accents.find((a) => a.code === currentAccent) || pack.accents[0];
-    const rateLabel = state.rate === 1 ? '常速' : '0.75x 慢速';
+    const rateLabel =
+      state.rate === 1
+        ? '常速'
+        : state.rate === 0.75
+          ? '0.75x 慢速'
+          : state.rate === 0.5
+            ? '0.5x 极慢速'
+            : `${state.rate}x`;
     const { voice, exact } = pickBestVoice(currentAccent);
 
     if (voice) {
@@ -1185,9 +1192,11 @@
   document.querySelectorAll('[data-rate]').forEach((btn) => {
     btn.addEventListener('click', () => {
       state.rate = Number(btn.dataset.rate);
-      document.querySelectorAll('[data-rate]').forEach((b) =>
-        b.classList.toggle('is-active', b === btn)
-      );
+      document.querySelectorAll('[data-rate]').forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
       updateVoiceInfo();
     });
   });

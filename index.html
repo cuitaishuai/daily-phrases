@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>日常高频词组 · 英语 & 葡萄牙语 & 中国超市实战</title>
-  <link rel="stylesheet" href="styles.css?v=20261221c" />
+  <link rel="stylesheet" href="styles.css?v=20261222" />
 </head>
 <body data-theme="home">
   <!-- ==================== 视图 1：多板块入口首页 ==================== -->
@@ -130,7 +130,7 @@
 
   <!-- ==================== 视图 2：词组学习页 ==================== -->
   <div id="studyView" class="page" hidden>
-    <nav class="top-nav" aria-label="页面导航">
+    <nav class="top-nav glass" aria-label="页面导航">
       <button type="button" id="backHomeBtn" class="back-btn">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <line x1="19" y1="12" x2="5" y2="12"></line>
@@ -197,8 +197,9 @@
           <div id="accentGroup" class="segmented" role="group" aria-label="口音切换"></div>
 
           <div class="segmented" role="group" aria-label="语速切换">
-            <button type="button" class="seg-btn is-active" data-rate="1">1.0x</button>
-            <button type="button" class="seg-btn" data-rate="0.75">0.75x</button>
+            <button type="button" class="seg-btn is-active" data-rate="1" aria-pressed="true">1.0x</button>
+            <button type="button" class="seg-btn" data-rate="0.75" aria-pressed="false">0.75x</button>
+            <button type="button" class="seg-btn" data-rate="0.5" aria-pressed="false">0.5x</button>
           </div>
 
           <button type="button" id="blindToggle" class="toggle-btn" aria-pressed="false" title="遮挡全部文字，只听声音练听力，再点核对">
@@ -247,17 +248,18 @@
   </div>
 
   <!-- 划词悬浮按钮 & 右键快捷菜单 -->
-  <button type="button" id="selectionFloatBtn" class="selection-float-btn" hidden>+ 加入生词库</button>
-  <div id="selectionContextMenu" class="selection-context-menu" role="menu" hidden>
+  <button type="button" id="selectionFloatBtn" class="selection-float-btn glass" hidden>+ 加入生词库</button>
+  <div id="selectionContextMenu" class="selection-context-menu glass" role="menu" hidden>
     <button type="button" id="contextAddVocabBtn" class="context-menu-item" role="menuitem">
       <span id="contextAddLabel">+ 加入生词库</span>
       <span id="contextSelectionPreview" class="context-preview"></span>
     </button>
   </div>
 
-  <!-- 独立「生词库」抽屉面板（英语 / 葡语严格分开） -->
+  <!-- 独立「生词库」抽屉面板（Apple Sheet，英语 / 葡语严格分开） -->
   <div id="vocabBackdrop" class="vocab-backdrop" hidden></div>
   <aside id="vocabDrawer" class="vocab-drawer" role="dialog" aria-modal="true" aria-labelledby="vocabDrawerTitle" hidden>
+    <div class="sheet-grabber" aria-hidden="true"></div>
     <div class="vocab-drawer-head">
       <div>
         <p id="vocabDrawerBadge" class="eyebrow">VOCABULARY · ENGLISH</p>
@@ -302,9 +304,9 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="data-en.js?v=20261221c"></script>
-  <script src="data-pt.js?v=20261221c"></script>
-  <script src="data-market.js?v=20261221c"></script>
-  <script src="app.js?v=20261221c"></script>
+  <script src="data-en.js?v=20261222"></script>
+  <script src="data-pt.js?v=20261222"></script>
+  <script src="data-market.js?v=20261222"></script>
+  <script src="app.js?v=20261222"></script>
 </body>
 </html>
